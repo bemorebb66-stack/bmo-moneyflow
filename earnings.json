@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-02T11:29:45.667541+00:00",
+    "generatedAt": "2026-12-02T18:33:39.018859+00:00",
     "status": "ok",
     "from": "2026-10-18",
     "to": "2027-05-31",
-    "count": 9482,
+    "count": 9485,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
-      "trackedUniverseCount": 586,
-      "supplementalTickerCount": 146,
-      "supplementalEventCount": 844,
+      "trackedUniverseCount": 602,
+      "supplementalTickerCount": 150,
+      "supplementalEventCount": 835,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -54529,14 +54529,15 @@
       "ticker": "TSCO",
       "company": "트랙터 서플라이",
       "date": "2026-09-30",
-      "quarter": 3,
-      "year": 2026,
-      "dateKind": "provider-period",
+      "dateKind": "period-end",
       "epsActual": 0.43,
       "epsEstimate": 0.4159,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings"
+      "source": "Yahoo Finance quarterly fundamentals",
+      "periodEnd": "2026-09-30",
+      "netIncomeActual": 224671000.0,
+      "revenueActual": 3910455000.0
     },
     {
       "ticker": "TSLA",
@@ -54551,6 +54552,20 @@
       "periodEnd": "2026-09-30",
       "netIncomeActual": 787000000.0,
       "revenueActual": 28046000000.0
+    },
+    {
+      "ticker": "TSN",
+      "company": "타이슨 푸드",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -74000000.0,
+      "revenueActual": 14585000000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.61,
+      "epsEstimate": 0.5885
     },
     {
       "ticker": "TT",
@@ -54656,7 +54671,7 @@
       "date": "2026-09-30",
       "dateKind": "period-end",
       "epsActual": 0.25,
-      "epsEstimate": 0.9838,
+      "epsEstimate": 0.9817,
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals",
@@ -54675,21 +54690,22 @@
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals",
-      "epsActual": 0.65,
-      "epsEstimate": 0.1364
+      "epsActual": 0.67,
+      "epsEstimate": 0.1414
     },
     {
       "ticker": "UHS",
       "company": "유니버셜 헬스 서비스",
       "date": "2026-09-30",
-      "quarter": 3,
-      "year": 2026,
-      "dateKind": "provider-period",
+      "dateKind": "period-end",
       "epsActual": 5.22,
       "epsEstimate": 5.2068,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings"
+      "source": "Yahoo Finance quarterly fundamentals",
+      "periodEnd": "2026-09-30",
+      "netIncomeActual": 308684000.0,
+      "revenueActual": 4733352000.0
     },
     {
       "ticker": "ULTA",
@@ -54736,14 +54752,15 @@
       "ticker": "UPS",
       "company": "UPS(유나이티드 파셀 서비스)",
       "date": "2026-09-30",
-      "quarter": 3,
-      "year": 2026,
-      "dateKind": "provider-period",
+      "dateKind": "period-end",
       "epsActual": 1.69,
       "epsEstimate": 1.6417,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings"
+      "source": "Yahoo Finance quarterly fundamentals",
+      "periodEnd": "2026-09-30",
+      "netIncomeActual": 1163000000.0,
+      "revenueActual": 22853000000.0
     },
     {
       "ticker": "URI",
@@ -54763,14 +54780,15 @@
       "ticker": "USB",
       "company": "US 뱅코프",
       "date": "2026-09-30",
-      "quarter": 3,
-      "year": 2026,
-      "dateKind": "provider-period",
+      "dateKind": "period-end",
       "epsActual": 1.34,
       "epsEstimate": 1.3407,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings"
+      "source": "Yahoo Finance quarterly fundamentals",
+      "periodEnd": "2026-09-30",
+      "netIncomeActual": 2202000000.0,
+      "revenueActual": 7948000000.0
     },
     {
       "ticker": "V",
@@ -54870,6 +54888,20 @@
       "epsEstimate": 0.0442
     },
     {
+      "ticker": "VRSK",
+      "company": "베리스크 애널리틱스",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "revenueActual": 809000000.0,
+      "netIncomeActual": 219200000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 1.96,
+      "epsEstimate": 1.9648
+    },
+    {
       "ticker": "VRSN",
       "company": "베리사인",
       "date": "2026-09-30",
@@ -54921,7 +54953,9 @@
       "netIncomeActual": 1140000000.0,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals"
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 3.23,
+      "epsEstimate": 2.916
     },
     {
       "ticker": "VTR",
@@ -116566,7 +116600,7 @@
       "epsEstimate": -0.1462,
       "revenueEstimate": 0.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -116921,7 +116955,7 @@
       "epsEstimate": 0.635,
       "revenueEstimate": 414072396.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -117065,7 +117099,7 @@
       "epsEstimate": 0.5329,
       "revenueEstimate": 201529815.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118769,7 +118803,7 @@
       "epsEstimate": 1.428,
       "revenueEstimate": 2448000.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119603,7 +119637,7 @@
       "date": "2027-05-12",
       "quarter": 1,
       "year": 2027,
-      "epsEstimate": 2.0971,
+      "epsEstimate": 2.3154,
       "revenueEstimate": 1591038156.0,
       "status": "scheduled",
       "trackingTier": "calendar",
@@ -119676,7 +119710,7 @@
       "epsEstimate": -0.5814,
       "revenueEstimate": 1530000.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120106,7 +120140,7 @@
       "epsEstimate": -0.2425,
       "revenueEstimate": 76399224.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120236,8 +120270,8 @@
       "date": "2027-05-18",
       "quarter": 1,
       "year": 2028,
-      "epsEstimate": 1.4514,
-      "revenueEstimate": 1618262466.0,
+      "epsEstimate": 1.4068,
+      "revenueEstimate": 1608074002.0,
       "status": "scheduled",
       "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
@@ -120442,8 +120476,8 @@
       "date": "2027-05-19",
       "quarter": 4,
       "year": 2027,
-      "epsEstimate": 0.8642,
-      "revenueEstimate": 728849410.0,
+      "epsEstimate": 0.8175,
+      "revenueEstimate": 727048247.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -120454,8 +120488,8 @@
       "date": "2027-05-19",
       "quarter": 1,
       "year": 2028,
-      "epsEstimate": 0.7402,
-      "revenueEstimate": 186761737382.0,
+      "epsEstimate": 0.7359,
+      "revenueEstimate": 186425019674.0,
       "status": "scheduled",
       "trackingTier": "core-index",
       "source": "Finnhub Earnings Calendar"
@@ -120478,8 +120512,8 @@
       "date": "2027-05-19",
       "quarter": 1,
       "year": 2028,
-      "epsEstimate": 1.5765,
-      "revenueEstimate": 1335533596.0,
+      "epsEstimate": 1.5823,
+      "revenueEstimate": 1331777341.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -120675,7 +120709,7 @@
       "epsEstimate": 0.1909,
       "revenueEstimate": 254115996.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121061,7 +121095,7 @@
       "epsEstimate": -0.1591,
       "revenueEstimate": 3023307063.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121420,6 +121454,16 @@
       "revenueEstimate": 3376960195.0,
       "status": "scheduled",
       "trackingTier": "core-index",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "VLGEA",
+      "company": "빌리지 슈퍼 마켓 INC 클래스 A",
+      "date": "2027-05-31",
+      "quarter": 3,
+      "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
