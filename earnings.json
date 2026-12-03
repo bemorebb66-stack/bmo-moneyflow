@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-03T15:27:55.370417+00:00",
+    "generatedAt": "2026-12-03T22:22:18.638640+00:00",
     "status": "ok",
     "from": "2026-10-19",
     "to": "2027-06-01",
@@ -11,9 +11,9 @@
         "Nasdaq 100",
         "S&P 500"
       ],
-      "trackedUniverseCount": 604,
-      "supplementalTickerCount": 151,
-      "supplementalEventCount": 851,
+      "trackedUniverseCount": 601,
+      "supplementalTickerCount": 145,
+      "supplementalEventCount": 832,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -33201,7 +33201,7 @@
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals",
       "epsActual": 11.07,
-      "epsEstimate": 10.8333
+      "epsEstimate": 10.7978
     },
     {
       "ticker": "AMT",
@@ -35968,11 +35968,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals",
-      "dateKind": "period-end",
-      "periodEnd": "2026-06-30",
-      "revenueActual": 20338000000.0,
-      "netIncomeActual": 6628000000.0
+      "source": "Finnhub Company Earnings",
+      "dateKind": "provider-period",
+      "quarter": 2,
+      "year": 2026
     },
     {
       "ticker": "GWW",
@@ -48112,7 +48111,7 @@
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals",
       "epsActual": 2.82,
-      "epsEstimate": 2.7938
+      "epsEstimate": 2.7941
     },
     {
       "ticker": "ADSK",
@@ -116703,7 +116702,7 @@
       "epsEstimate": 0.635,
       "revenueEstimate": 414072396.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118264,7 +118263,7 @@
       "epsEstimate": -0.7391,
       "revenueEstimate": 0.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118407,7 +118406,7 @@
       "epsEstimate": -0.4095,
       "revenueEstimate": 0.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118551,7 +118550,7 @@
       "epsEstimate": 1.428,
       "revenueEstimate": 2448000.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120021,7 +120020,7 @@
       "epsEstimate": 1.4068,
       "revenueEstimate": 1608074002.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120457,7 +120456,7 @@
       "epsEstimate": 0.1909,
       "revenueEstimate": 254115996.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120735,7 +120734,7 @@
       "epsEstimate": 0.1021,
       "revenueEstimate": 226172647.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120819,7 +120818,7 @@
       "epsEstimate": 1.4132,
       "revenueEstimate": 386105830.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
