@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-04T21:19:46.953292+00:00",
+    "generatedAt": "2026-12-05T04:45:46.669560+00:00",
     "status": "ok",
-    "from": "2026-10-20",
-    "to": "2027-06-02",
-    "count": 9494,
+    "from": "2026-10-21",
+    "to": "2027-06-03",
+    "count": 9497,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
-      "trackedUniverseCount": 600,
-      "supplementalTickerCount": 151,
-      "supplementalEventCount": 863,
+      "trackedUniverseCount": 603,
+      "supplementalTickerCount": 156,
+      "supplementalEventCount": 888,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -34722,10 +34722,11 @@
       "epsEstimate": 0.6887,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "revenueActual": 4480000000.0,
+      "netIncomeActual": 340000000.0
     },
     {
       "ticker": "DAL",
@@ -34763,10 +34764,11 @@
       "epsEstimate": 1.8127,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 143000000.0,
+      "revenueActual": 1819000000.0
     },
     {
       "ticker": "DDOG",
@@ -35300,10 +35302,11 @@
       "epsEstimate": 3.1015,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "revenueActual": 8531000000.0,
+      "netIncomeActual": 821000000.0
     },
     {
       "ticker": "ETR",
@@ -35965,10 +35968,11 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "revenueActual": 20338000000.0,
+      "netIncomeActual": 6628000000.0
     },
     {
       "ticker": "GWW",
@@ -118236,7 +118240,7 @@
       "epsEstimate": -0.7391,
       "revenueEstimate": 0.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119326,7 +119330,7 @@
       "epsEstimate": -0.0935,
       "revenueEstimate": 22879620.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120670,7 +120674,7 @@
       "epsEstimate": 0.1485,
       "revenueEstimate": 1243800688.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120791,7 +120795,7 @@
       "epsEstimate": 1.4132,
       "revenueEstimate": 386105830.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120982,7 +120986,7 @@
       "epsEstimate": -0.4223,
       "revenueEstimate": 1294497300.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121161,7 +121165,7 @@
       "epsEstimate": 1.991,
       "revenueEstimate": 1601159898.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121231,7 +121235,7 @@
       "epsEstimate": -0.4386,
       "revenueEstimate": 126658500.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121591,6 +121595,42 @@
       "revenueEstimate": 198777600.0,
       "status": "scheduled",
       "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "ABM",
+      "company": "ABM 인더스트리즈",
+      "date": "2027-06-03",
+      "quarter": 2,
+      "year": 2027,
+      "epsEstimate": 0.9646,
+      "revenueEstimate": 2360826691.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "GIII",
+      "company": "G III 의류 그룹 LTD",
+      "date": "2027-06-03",
+      "quarter": 1,
+      "year": 2028,
+      "epsEstimate": -0.2244,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "NTAP",
+      "company": "넷앱",
+      "date": "2027-06-03",
+      "hour": "amc",
+      "quarter": 4,
+      "year": 2027,
+      "epsEstimate": 2.5178,
+      "revenueEstimate": 2092814396.0,
+      "status": "scheduled",
+      "trackingTier": "core-index",
       "source": "Finnhub Earnings Calendar"
     }
   ]
