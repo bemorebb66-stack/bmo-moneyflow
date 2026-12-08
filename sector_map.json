@@ -2227,7 +2227,7 @@
   "name": "Fiserv",
   "sector": "기타",
   "industry": "기타",
-  "mcap": 28735895552,
+  "mcap": 29108330496,
   "name_ko": "파이서브",
   "universe": [
    "Russell 1000",
@@ -9767,7 +9767,7 @@
   "name": "LIONSGATE STUDIOS",
   "sector": "기타",
   "industry": "기타",
-  "mcap": 4119368448,
+  "mcap": 4047882752,
   "name_ko": "라이온스게이트 스튜디오스",
   "universe": [
    "Russell 2000"
@@ -11015,7 +11015,7 @@
   "name_ko": "사렙타 테라퓨틱스"
  },
  "NG": {
-  "name": "NOVAGOLD INC",
+  "name": "NOVAGOLD",
   "sector": "Basic Materials",
   "industry": "Gold",
   "mcap": 2619520256,
@@ -12824,13 +12824,14 @@
   ]
  },
  "RKT": {
-  "name": "ROCKET COMPANIES INC CLASS A",
+  "name": "Rocket Companies",
   "sector": "Financial Services",
   "industry": "Mortgage Finance",
   "mcap": 41210642432,
   "name_ko": "로켓 컴퍼니스",
   "universe": [
-   "Russell 1000"
+   "Russell 1000",
+   "S&P 500"
   ]
  },
  "SSNC": {
@@ -13074,13 +13075,14 @@
   ]
  },
  "SN": {
-  "name": "SHARKNINJA",
+  "name": "SharkNinja",
   "sector": "Consumer Cyclical",
   "industry": "Furnishings, Fixtures & Appliances",
   "mcap": 21059647488,
   "name_ko": "샤크닌자",
   "universe": [
-   "Russell 1000"
+   "Russell 1000",
+   "S&P 500"
   ]
  },
  "EVR": {
@@ -17311,7 +17313,7 @@
   "name": "NIQ GLOBAL INTELLIGENCE PLC",
   "sector": "기타",
   "industry": "기타",
-  "mcap": 5194881536,
+  "mcap": 5138768384,
   "universe": [
    "Russell 1000"
   ],
@@ -19571,7 +19573,7 @@
   "metadata_attempted": true
  },
  "AZTA": {
-  "name": "AZENTA",
+  "name": "AZENTA INC",
   "sector": "Healthcare",
   "industry": "Medical Instruments & Supplies",
   "mcap": 1261560064,
@@ -24926,7 +24928,7 @@
   "metadata_attempted": true
  },
  "GLRE": {
-  "name": "GREENLIGHT CAPITAL LTD CLASS A",
+  "name": "GREENLIGHT CAPITAL CLASS A",
   "sector": "Financial Services",
   "industry": "Insurance - Reinsurance",
   "mcap": 570131264,
@@ -25525,7 +25527,7 @@
   "metadata_attempted": true
  },
  "CWCO": {
-  "name": "CONSOLIDATED WATER LTD",
+  "name": "CONSOLIDATED WATER",
   "sector": "Utilities",
   "industry": "Utilities - Regulated Water",
   "mcap": 472325632,
@@ -25533,7 +25535,8 @@
    "Russell 2000"
   ],
   "translation_attempted": true,
-  "metadata_attempted": true
+  "metadata_attempted": true,
+  "name_ko": "통합된 물"
  },
  "IHRT": {
   "name": "IHEARTMEDIA CLASS A",
@@ -28140,7 +28143,7 @@
   "metadata_attempted": true
  },
  "OSUR": {
-  "name": "ORASURE TECHNOLOGIES INC",
+  "name": "ORASURE TECHNOLOGIES",
   "sector": "Healthcare",
   "industry": "Medical Instruments & Supplies",
   "mcap": 276771168,
@@ -29684,7 +29687,7 @@
   "name": "SHOULDER INNOVATIONS",
   "sector": "기타",
   "industry": "기타",
-  "mcap": 555494720,
+  "mcap": 520135552,
   "universe": [
    "Russell 2000"
   ],
@@ -30004,7 +30007,7 @@
   "metadata_attempted": true
  },
  "WBTN": {
-  "name": "WEBTOON ENTERTAINMENT INC",
+  "name": "WEBTOON ENTERTAINMENT",
   "sector": "Communication Services",
   "industry": "Internet Content & Information",
   "mcap": 1252273664,
@@ -34222,6 +34225,18 @@
   "translation_attempted": true,
   "universe": [
    "Russell 2000"
+  ]
+ },
+ "SMDS": {
+  "name": "DS SMITH AMERICAN DEPOSITARY SHARE",
+  "sector": "Consumer Cyclical",
+  "industry": "Packaging & Containers",
+  "mcap": 0,
+  "metadata_attempted": true,
+  "name_ko": "DS 스미스 아메리칸 예탁 주식",
+  "translation_attempted": true,
+  "universe": [
+   "Russell 1000"
   ]
  }
 }

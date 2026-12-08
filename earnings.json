@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-08T02:45:16.650247+00:00",
+    "generatedAt": "2026-12-08T08:35:42.031237+00:00",
     "status": "ok",
     "from": "2026-10-24",
     "to": "2027-06-06",
@@ -11,9 +11,9 @@
         "Nasdaq 100",
         "S&P 500"
       ],
-      "trackedUniverseCount": 603,
-      "supplementalTickerCount": 144,
-      "supplementalEventCount": 826,
+      "trackedUniverseCount": 605,
+      "supplementalTickerCount": 149,
+      "supplementalEventCount": 848,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -35968,10 +35968,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 6628000000.0
     },
     {
       "ticker": "GWW",
@@ -115849,7 +115849,7 @@
     },
     {
       "ticker": "CWCO",
-      "company": "CONSOLIDATED WATER LTD",
+      "company": "통합된 물",
       "date": "2027-05-10",
       "quarter": 1,
       "year": 2027,
@@ -116012,7 +116012,7 @@
       "epsEstimate": -0.1462,
       "revenueEstimate": 0.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -117928,7 +117928,7 @@
       "epsEstimate": -0.7391,
       "revenueEstimate": 0.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118627,7 +118627,7 @@
       "epsEstimate": -0.0632,
       "revenueEstimate": 12290490.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119685,7 +119685,7 @@
       "epsEstimate": 1.4068,
       "revenueEstimate": 1608074002.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120483,7 +120483,7 @@
       "epsEstimate": 1.4132,
       "revenueEstimate": 386105830.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120507,7 +120507,7 @@
       "epsEstimate": -0.1591,
       "revenueEstimate": 3023307063.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120853,7 +120853,7 @@
       "epsEstimate": 1.991,
       "revenueEstimate": 1601159898.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
