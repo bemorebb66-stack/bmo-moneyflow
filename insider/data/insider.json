@@ -5,24 +5,24 @@
     "universeSize": null,
     "filedDate": "2026-12-04",
     "dateRange": {
-      "from": "2026-11-29",
-      "to": "2026-12-09"
+      "from": "2026-11-30",
+      "to": "2026-12-10"
     },
-    "generatedAt": "2026-12-09T16:06:41.087Z",
+    "generatedAt": "2026-12-10T17:53:53.312Z",
     "filingsScanned": 6986,
     "monthlyRowCap": 3000,
     "daysPerMonthCap": 999,
     "rowsPerIndexDayCap": 1000,
     "note": "공개시장 매수(P)/매도(S)만 집계, $10k 미만 제외",
-    "validatedAt": "2026-12-09T17:56:38.269687+00:00",
+    "validatedAt": "2026-12-10T19:31:15.794671+00:00",
     "validationVersion": 1,
     "validationStatus": "passed",
-    "acceptedCount": 19501,
-    "pendingCount": 609,
-    "uniqueAccessionCount": 15526,
-    "marketCoverage": 0.982632,
+    "acceptedCount": 19517,
+    "pendingCount": 592,
+    "uniqueAccessionCount": 15525,
+    "marketCoverage": 0.981972,
     "validationRule": "Form 4/A transaction replacement, accession dedupe, exact amount cross-check, transaction-date market range",
-    "dataSha256": "5d8cbeb84d215b6dbdd4203564523a4350359bd66779a3135ddc1968abb3f1ef"
+    "dataSha256": "8c50703ffdc8ee664914dc915e0c8245209266175525b6029ed6b2464be02d70"
   },
   "trades": [
     {
@@ -101524,7 +101524,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
-      "clusterCount": 4
+      "clusterCount": 3
     },
     {
       "ticker": "TRV",
@@ -103699,6 +103699,34 @@
       "marketValidationStatus": "verified",
       "transactionCount": 2,
       "clusterCount": 7
+    },
+    {
+      "ticker": "LAB",
+      "company": "STANDARD BIOTOOLS INC.",
+      "filer": "Casdin Partners Master Fund, L.P.",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 3361393,
+      "price": 0.59,
+      "value": 1985910.98,
+      "ownBefore": 73988607,
+      "filedDate": "2026-11-27",
+      "txDate": "2026-11-24",
+      "ownAfter": 77350000,
+      "ownChangePct": 4.5,
+      "id": "f4-0000919574-26-008286-e09224435b",
+      "accession": "0000919574-26-008286",
+      "sourceAccessions": [
+        "0000919574-26-008286"
+      ],
+      "transactionIds": [
+        "0000919574-26-008286:nonDerivative:0"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008286/ownership.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
     },
     {
       "ticker": "WBD",
@@ -107381,7 +107409,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
-      "clusterCount": 4
+      "clusterCount": 3
     },
     {
       "ticker": "TEAM",
@@ -111895,7 +111923,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 5,
-      "clusterCount": 4
+      "clusterCount": 3
     },
     {
       "ticker": "TRAX",
@@ -150357,40 +150385,6 @@
       "clusterCount": 4
     },
     {
-      "ticker": "PVLA",
-      "company": "PALVELLA THERAPEUTICS, INC.",
-      "filer": "Martini Jeffrey S",
-      "role": "Chief Scientific Officer",
-      "txType": "매도",
-      "shares": 6250,
-      "price": 166.98,
-      "value": 1043608.99,
-      "ownBefore": 6250,
-      "filedDate": "2026-11-12",
-      "txDate": "2026-11-10",
-      "ownAfter": 0,
-      "ownChangePct": -100.0,
-      "id": "f4-0001104659-26-126376-d60398ab46",
-      "accession": "0001104659-26-126376",
-      "sourceAccessions": [
-        "0001104659-26-126376"
-      ],
-      "transactionIds": [
-        "0001104659-26-126376:nonDerivative:2",
-        "0001104659-26-126376:nonDerivative:3",
-        "0001104659-26-126376:nonDerivative:4",
-        "0001104659-26-126376:nonDerivative:5",
-        "0001104659-26-126376:nonDerivative:6",
-        "0001104659-26-126376:nonDerivative:7",
-        "0001104659-26-126376:nonDerivative:8"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1914560/000110465926126376/tm2629696-1_4seq1.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 7,
-      "clusterCount": 4
-    },
-    {
       "ticker": "BJ",
       "company": "BJ's Wholesale Club Holdings, Inc.",
       "filer": "Werner William C.",
@@ -150842,39 +150836,6 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
-      "clusterCount": 4
-    },
-    {
-      "ticker": "PVLA",
-      "company": "PALVELLA THERAPEUTICS, INC.",
-      "filer": "Martini Jeffrey S",
-      "role": "Chief Scientific Officer",
-      "txType": "매도",
-      "shares": 6250,
-      "price": 166.31,
-      "value": 1039467.38,
-      "ownBefore": 6250,
-      "filedDate": "2026-11-12",
-      "txDate": "2026-11-11",
-      "ownAfter": 0,
-      "ownChangePct": -100.0,
-      "id": "f4-0001104659-26-126376-640f8485db",
-      "accession": "0001104659-26-126376",
-      "sourceAccessions": [
-        "0001104659-26-126376"
-      ],
-      "transactionIds": [
-        "0001104659-26-126376:nonDerivative:10",
-        "0001104659-26-126376:nonDerivative:11",
-        "0001104659-26-126376:nonDerivative:12",
-        "0001104659-26-126376:nonDerivative:13",
-        "0001104659-26-126376:nonDerivative:14",
-        "0001104659-26-126376:nonDerivative:15"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1914560/000110465926126376/tm2629696-1_4seq1.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 6,
       "clusterCount": 4
     },
     {
@@ -162804,7 +162765,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 6,
-      "clusterCount": 4
+      "clusterCount": 3
     },
     {
       "ticker": "AYI",
@@ -167219,7 +167180,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 6,
-      "clusterCount": 4
+      "clusterCount": 3
     },
     {
       "ticker": "PINS",
@@ -181188,7 +181149,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008336/ownership.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 1
     },
@@ -181934,6 +181895,34 @@
       "marketValidationStatus": "verified",
       "transactionCount": 2,
       "clusterCount": 11
+    },
+    {
+      "ticker": "LAB",
+      "company": "STANDARD BIOTOOLS INC.",
+      "filer": "Casdin Partners Master Fund, L.P.",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1214586,
+      "price": 0.61,
+      "value": 739197.04,
+      "ownBefore": 72435414,
+      "filedDate": "2026-11-23",
+      "txDate": "2026-11-20",
+      "ownAfter": 73650000,
+      "ownChangePct": 1.7,
+      "id": "f4-0000919574-26-008232-bd4c91381f",
+      "accession": "0000919574-26-008232",
+      "sourceAccessions": [
+        "0000919574-26-008232"
+      ],
+      "transactionIds": [
+        "0000919574-26-008232:nonDerivative:1"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008232/ownership.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
     },
     {
       "ticker": "MX",
@@ -190432,7 +190421,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926111063/tm2626176-3_4seq1.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 3
     },
@@ -191173,7 +191162,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
-      "clusterCount": 4
+      "clusterCount": 3
     },
     {
       "ticker": "SYRE",
@@ -191236,7 +191225,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 5,
-      "clusterCount": 4
+      "clusterCount": 3
     },
     {
       "ticker": "LUXE",
@@ -209817,7 +209806,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
-      "clusterCount": 4
+      "clusterCount": 3
     },
     {
       "ticker": "DAR",
@@ -256066,7 +256055,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008336/ownership.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 1
     },
@@ -283839,7 +283828,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
-      "clusterCount": 4
+      "clusterCount": 3
     },
     {
       "ticker": "NXDR",
@@ -298569,7 +298558,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008336/ownership.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 1
     },
@@ -311441,6 +311430,34 @@
       "clusterCount": 7
     },
     {
+      "ticker": "LAB",
+      "company": "STANDARD BIOTOOLS INC.",
+      "filer": "Casdin Partners Master Fund, L.P.",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 338607,
+      "price": 0.61,
+      "value": 205703.75,
+      "ownBefore": 73650000,
+      "filedDate": "2026-11-23",
+      "txDate": "2026-11-23",
+      "ownAfter": 73988607,
+      "ownChangePct": 0.5,
+      "id": "f4-0000919574-26-008232-b158de5103",
+      "accession": "0000919574-26-008232",
+      "sourceAccessions": [
+        "0000919574-26-008232"
+      ],
+      "transactionIds": [
+        "0000919574-26-008232:nonDerivative:2"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008232/ownership.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
       "ticker": "RNG",
       "company": "RingCentral, Inc.",
       "filer": "Agarwal Vaibhav",
@@ -311691,6 +311708,34 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 3
+    },
+    {
+      "ticker": "LAB",
+      "company": "STANDARD BIOTOOLS INC.",
+      "filer": "Casdin Partners Master Fund, L.P.",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 335414,
+      "price": 0.61,
+      "value": 205172.74,
+      "ownBefore": 72100000,
+      "filedDate": "2026-11-23",
+      "txDate": "2026-11-19",
+      "ownAfter": 72435414,
+      "ownChangePct": 0.5,
+      "id": "f4-0000919574-26-008232-3465aac023",
+      "accession": "0000919574-26-008232",
+      "sourceAccessions": [
+        "0000919574-26-008232"
+      ],
+      "transactionIds": [
+        "0000919574-26-008232:nonDerivative:0"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008232/ownership.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
     },
     {
       "ticker": "GLP",
@@ -319338,7 +319383,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926111061/tm2626176-2_4seq1.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 3
     },
@@ -415023,6 +415068,34 @@
       "clusterCount": 9
     },
     {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 54256,
+      "price": 1.3,
+      "value": 70445.99,
+      "ownBefore": 829505,
+      "filedDate": "2026-09-16",
+      "txDate": "2026-09-15",
+      "ownAfter": 883761,
+      "ownChangePct": 6.5,
+      "id": "f4-0001940272-26-000021-af0a841476",
+      "accession": "0001940272-26-000021",
+      "sourceAccessions": [
+        "0001940272-26-000021"
+      ],
+      "transactionIds": [
+        "0001940272-26-000021:nonDerivative:1"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
       "ticker": "OCUL",
       "company": "OCULAR THERAPEUTIX, INC",
       "filer": "Kaiser Peter",
@@ -423117,6 +423190,34 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 3
+    },
+    {
+      "ticker": "LAB",
+      "company": "STANDARD BIOTOOLS INC.",
+      "filer": "Casdin Partners Master Fund, L.P.",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 100000,
+      "price": 0.62,
+      "value": 62170,
+      "ownBefore": 77350000,
+      "filedDate": "2026-11-27",
+      "txDate": "2026-11-25",
+      "ownAfter": 77450000,
+      "ownChangePct": 0.1,
+      "id": "f4-0000919574-26-008286-3d1c69b7ba",
+      "accession": "0000919574-26-008286",
+      "sourceAccessions": [
+        "0000919574-26-008286"
+      ],
+      "transactionIds": [
+        "0000919574-26-008286:nonDerivative:1"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008286/ownership.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
     },
     {
       "ticker": "WIX",
@@ -432692,6 +432793,34 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 2
+    },
+    {
+      "ticker": "LAB",
+      "company": "STANDARD BIOTOOLS INC.",
+      "filer": "Casdin Partners Master Fund, L.P.",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 85000,
+      "price": 0.64,
+      "value": 54357.5,
+      "ownBefore": 77450000,
+      "filedDate": "2026-11-27",
+      "txDate": "2026-11-27",
+      "ownAfter": 77535000,
+      "ownChangePct": 0.1,
+      "id": "f4-0000919574-26-008286-067387faf2",
+      "accession": "0000919574-26-008286",
+      "sourceAccessions": [
+        "0000919574-26-008286"
+      ],
+      "transactionIds": [
+        "0000919574-26-008286:nonDerivative:2"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008286/ownership.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
     },
     {
       "ticker": "BOLD",
@@ -442767,7 +442896,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
-      "clusterCount": 4
+      "clusterCount": 3
     },
     {
       "ticker": "CLBT",
@@ -466017,6 +466146,34 @@
       "clusterCount": 5
     },
     {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 28505,
+      "price": 1.29,
+      "value": 36879.77,
+      "ownBefore": 801000,
+      "filedDate": "2026-09-16",
+      "txDate": "2026-09-14",
+      "ownAfter": 829505,
+      "ownChangePct": 3.6,
+      "id": "f4-0001940272-26-000021-c446ed1b17",
+      "accession": "0001940272-26-000021",
+      "sourceAccessions": [
+        "0001940272-26-000021"
+      ],
+      "transactionIds": [
+        "0001940272-26-000021:nonDerivative:0"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
       "ticker": "FVRR",
       "company": "Fiverr International Ltd.",
       "filer": "Qian Jinjin",
@@ -471012,7 +471169,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926102467/tm2624205-1_4seq1.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 3
     },
@@ -495743,6 +495900,34 @@
       "clusterCount": 1
     },
     {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 18182,
+      "price": 1.33,
+      "value": 24182.06,
+      "ownBefore": 916839,
+      "filedDate": "2026-10-05",
+      "txDate": "2026-10-05",
+      "ownAfter": 935021,
+      "ownChangePct": 2.0,
+      "id": "f4-0001940272-26-000022-fc43267a99",
+      "accession": "0001940272-26-000022",
+      "sourceAccessions": [
+        "0001940272-26-000022"
+      ],
+      "transactionIds": [
+        "0001940272-26-000022:nonDerivative:2"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
       "ticker": "PINS",
       "company": "PINTEREST, INC.",
       "filer": "Rajaram Gokul",
@@ -501558,6 +501743,34 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 11
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 16431,
+      "price": 1.33,
+      "value": 21849.94,
+      "ownBefore": 892101,
+      "filedDate": "2026-10-05",
+      "txDate": "2026-10-01",
+      "ownAfter": 908532,
+      "ownChangePct": 1.8,
+      "id": "f4-0001940272-26-000022-3c58003d41",
+      "accession": "0001940272-26-000022",
+      "sourceAccessions": [
+        "0001940272-26-000022"
+      ],
+      "transactionIds": [
+        "0001940272-26-000022:nonDerivative:0"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
     },
     {
       "ticker": "FERG",
@@ -536446,6 +536659,34 @@
       "clusterCount": 1
     },
     {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 8307,
+      "price": 1.33,
+      "value": 11048.31,
+      "ownBefore": 908532,
+      "filedDate": "2026-10-05",
+      "txDate": "2026-10-02",
+      "ownAfter": 916839,
+      "ownChangePct": 0.9,
+      "id": "f4-0001940272-26-000022-fe8e67fe83",
+      "accession": "0001940272-26-000022",
+      "sourceAccessions": [
+        "0001940272-26-000022"
+      ],
+      "transactionIds": [
+        "0001940272-26-000022:nonDerivative:1"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
       "ticker": "VTEX",
       "company": "VTEX",
       "filer": "Gomes Andre Spolidoro Ferreira",
@@ -537779,6 +538020,34 @@
       "clusterCount": 1
     },
     {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 8340,
+      "price": 1.29,
+      "value": 10750.26,
+      "ownBefore": 883761,
+      "filedDate": "2026-09-16",
+      "txDate": "2026-09-16",
+      "ownAfter": 892101,
+      "ownChangePct": 0.9,
+      "id": "f4-0001940272-26-000021-daa931051f",
+      "accession": "0001940272-26-000021",
+      "sourceAccessions": [
+        "0001940272-26-000021"
+      ],
+      "transactionIds": [
+        "0001940272-26-000021:nonDerivative:2"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
       "ticker": "CARL",
       "company": "CARLSMED, INC.",
       "filer": "Bertolini Jeffrey",
@@ -538421,6 +538690,34 @@
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1089872/000119312526354800/ownership.xml",
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 8021,
+      "price": 1.33,
+      "value": 10667.93,
+      "ownBefore": 946488,
+      "filedDate": "2026-10-15",
+      "txDate": "2026-10-14",
+      "ownAfter": 954509,
+      "ownChangePct": 0.8,
+      "id": "f4-0001940272-26-000025-9b9d494103",
+      "accession": "0001940272-26-000025",
+      "sourceAccessions": [
+        "0001940272-26-000025"
+      ],
+      "transactionIds": [
+        "0001940272-26-000025:nonDerivative:1"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 1
     },
@@ -546244,6 +546541,34 @@
       "clusterCount": 1
     },
     {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 5601,
+      "price": 1.33,
+      "value": 7436.45,
+      "ownBefore": 935021,
+      "filedDate": "2026-10-08",
+      "txDate": "2026-10-06",
+      "ownAfter": 940622,
+      "ownChangePct": 0.6,
+      "id": "f4-0001940272-26-000023-39d69e21ae",
+      "accession": "0001940272-26-000023",
+      "sourceAccessions": [
+        "0001940272-26-000023"
+      ],
+      "transactionIds": [
+        "0001940272-26-000023:nonDerivative:0"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
       "ticker": "PETV",
       "company": "PetVivo Holdings, Inc.",
       "filer": "A.L. Sarroff Fund, LLC",
@@ -552887,6 +553212,34 @@
       "clusterCount": 1
     },
     {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 3046,
+      "price": 1.33,
+      "value": 4051.18,
+      "ownBefore": 940622,
+      "filedDate": "2026-10-08",
+      "txDate": "2026-10-07",
+      "ownAfter": 943668,
+      "ownChangePct": 0.3,
+      "id": "f4-0001940272-26-000023-85b346bd92",
+      "accession": "0001940272-26-000023",
+      "sourceAccessions": [
+        "0001940272-26-000023"
+      ],
+      "transactionIds": [
+        "0001940272-26-000023:nonDerivative:1"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
       "ticker": "VTSI",
       "company": "VirTra, Inc",
       "filer": "BARBER GRANT",
@@ -555560,6 +555913,34 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 8
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 2256,
+      "price": 1.33,
+      "value": 2996.64,
+      "ownBefore": 943668,
+      "filedDate": "2026-10-08",
+      "txDate": "2026-10-08",
+      "ownAfter": 945924,
+      "ownChangePct": 0.2,
+      "id": "f4-0001940272-26-000023-4b8e1353ea",
+      "accession": "0001940272-26-000023",
+      "sourceAccessions": [
+        "0001940272-26-000023"
+      ],
+      "transactionIds": [
+        "0001940272-26-000023:nonDerivative:2"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
     },
     {
       "ticker": "CLPR",
@@ -558989,6 +559370,34 @@
       "clusterCount": 2
     },
     {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 984,
+      "price": 1.32,
+      "value": 1300.75,
+      "ownBefore": 954509,
+      "filedDate": "2026-10-15",
+      "txDate": "2026-10-15",
+      "ownAfter": 955493,
+      "ownChangePct": 0.1,
+      "id": "f4-0001940272-26-000025-173b0482f3",
+      "accession": "0001940272-26-000025",
+      "sourceAccessions": [
+        "0001940272-26-000025"
+      ],
+      "transactionIds": [
+        "0001940272-26-000025:nonDerivative:2"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
       "ticker": "LPA",
       "company": "Logistic Properties of the Americas",
       "filer": "McDonald Thomas",
@@ -560335,6 +560744,34 @@
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1024672/000117891326005303/ownership.xml",
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
+      "transactionCount": 1,
+      "clusterCount": 1
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 564,
+      "price": 1.33,
+      "value": 750.12,
+      "ownBefore": 945924,
+      "filedDate": "2026-10-15",
+      "txDate": "2026-10-13",
+      "ownAfter": 946488,
+      "ownChangePct": 0.1,
+      "id": "f4-0001940272-26-000025-57e03ec59a",
+      "accession": "0001940272-26-000025",
+      "sourceAccessions": [
+        "0001940272-26-000025"
+      ],
+      "transactionIds": [
+        "0001940272-26-000025:nonDerivative:0"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 1
     },
@@ -565338,87 +565775,6 @@
       "severity": "review"
     },
     {
-      "ticker": "LAB",
-      "company": "STANDARD BIOTOOLS INC.",
-      "filer": "Casdin Partners Master Fund, L.P.",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 3361393,
-      "price": 0.5908,
-      "txDate": "2026-11-24",
-      "filedDate": "2026-11-27",
-      "accession": "0000919574-26-008286",
-      "sourceAccessions": [
-        "0000919574-26-008286"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008286/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "19.600000381469727",
-          "marketHigh": "23.450000762939453"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "LAB",
-      "company": "STANDARD BIOTOOLS INC.",
-      "filer": "Casdin Partners Master Fund, L.P.",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 100000,
-      "price": 0.6217,
-      "txDate": "2026-11-25",
-      "filedDate": "2026-11-27",
-      "accession": "0000919574-26-008286",
-      "sourceAccessions": [
-        "0000919574-26-008286"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008286/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "18.899999618530273",
-          "marketHigh": "22.75"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "LAB",
-      "company": "STANDARD BIOTOOLS INC.",
-      "filer": "Casdin Partners Master Fund, L.P.",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 85000,
-      "price": 0.6395,
-      "txDate": "2026-11-27",
-      "filedDate": "2026-11-27",
-      "accession": "0000919574-26-008286",
-      "sourceAccessions": [
-        "0000919574-26-008286"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008286/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "21.350000381469727",
-          "marketHigh": "23.100000381469727"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "TTAN",
       "company": "ServiceTitan, Inc.",
       "filer": "Mahdessian Ara",
@@ -567014,87 +567370,6 @@
           "severity": "critical",
           "marketLow": "3.4200000762939453",
           "marketHigh": "3.4800000190734863"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "LAB",
-      "company": "STANDARD BIOTOOLS INC.",
-      "filer": "Casdin Partners Master Fund, L.P.",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 335414,
-      "price": 0.6117,
-      "txDate": "2026-11-19",
-      "filedDate": "2026-11-23",
-      "accession": "0000919574-26-008232",
-      "sourceAccessions": [
-        "0000919574-26-008232"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008232/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "19.600000381469727",
-          "marketHigh": "22.049999237060547"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "LAB",
-      "company": "STANDARD BIOTOOLS INC.",
-      "filer": "Casdin Partners Master Fund, L.P.",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 1214586,
-      "price": 0.6086,
-      "txDate": "2026-11-20",
-      "filedDate": "2026-11-23",
-      "accession": "0000919574-26-008232",
-      "sourceAccessions": [
-        "0000919574-26-008232"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008232/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "19.950000762939453",
-          "marketHigh": "22.75"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "LAB",
-      "company": "STANDARD BIOTOOLS INC.",
-      "filer": "Casdin Partners Master Fund, L.P.",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 338607,
-      "price": 0.6075,
-      "txDate": "2026-11-23",
-      "filedDate": "2026-11-23",
-      "accession": "0000919574-26-008232",
-      "sourceAccessions": [
-        "0000919574-26-008232"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1864554/000091957426008232/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "20.649999618530273",
-          "marketHigh": "22.049999237060547"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -572176,87 +572451,6 @@
       "severity": "critical"
     },
     {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 28505,
-      "price": 1.2938,
-      "txDate": "2026-09-14",
-      "filedDate": "2026-09-16",
-      "accession": "0001940272-26-000021",
-      "sourceAccessions": [
-        "0001940272-26-000021"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "12.699999809265137",
-          "marketHigh": "13.199999809265137"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 54256,
-      "price": 1.2984,
-      "txDate": "2026-09-15",
-      "filedDate": "2026-09-16",
-      "accession": "0001940272-26-000021",
-      "sourceAccessions": [
-        "0001940272-26-000021"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "12.5",
-          "marketHigh": "13.100000381469727"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 8340,
-      "price": 1.289,
-      "txDate": "2026-09-16",
-      "filedDate": "2026-09-16",
-      "accession": "0001940272-26-000021",
-      "sourceAccessions": [
-        "0001940272-26-000021"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "12.600000381469727",
-          "marketHigh": "13.100000381469727"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "TSM",
       "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "filer": "Yuan Lipen",
@@ -575102,87 +575296,6 @@
       "severity": "critical"
     },
     {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 16431,
-      "price": 1.3298,
-      "txDate": "2026-10-01",
-      "filedDate": "2026-10-05",
-      "accession": "0001940272-26-000022",
-      "sourceAccessions": [
-        "0001940272-26-000022"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.199999809265137",
-          "marketHigh": "13.699000358581543"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 8307,
-      "price": 1.33,
-      "txDate": "2026-10-02",
-      "filedDate": "2026-10-05",
-      "accession": "0001940272-26-000022",
-      "sourceAccessions": [
-        "0001940272-26-000022"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.300000190734863",
-          "marketHigh": "13.850000381469727"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 18182,
-      "price": 1.33,
-      "txDate": "2026-10-05",
-      "filedDate": "2026-10-05",
-      "accession": "0001940272-26-000022",
-      "sourceAccessions": [
-        "0001940272-26-000022"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.300000190734863",
-          "marketHigh": "13.899999618530273"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "CRESY",
       "company": "CRESUD INC",
       "filer": "Elsztain Alejandro Gustavo",
@@ -575823,8 +575936,8 @@
         {
           "code": "MARKET_PRICE_EXTREME",
           "severity": "critical",
-          "marketLow": "21.0",
-          "marketHigh": "22.049999237060547"
+          "marketLow": "20.999998092651367",
+          "marketHigh": "22.05699920654297"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -577722,87 +577835,6 @@
       "severity": "review"
     },
     {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 5601,
-      "price": 1.3277,
-      "txDate": "2026-10-06",
-      "filedDate": "2026-10-08",
-      "accession": "0001940272-26-000023",
-      "sourceAccessions": [
-        "0001940272-26-000023"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.199999809265137",
-          "marketHigh": "13.800000190734863"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 3046,
-      "price": 1.33,
-      "txDate": "2026-10-07",
-      "filedDate": "2026-10-08",
-      "accession": "0001940272-26-000023",
-      "sourceAccessions": [
-        "0001940272-26-000023"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.300000190734863",
-          "marketHigh": "13.5"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 2256,
-      "price": 1.3283,
-      "txDate": "2026-10-08",
-      "filedDate": "2026-10-08",
-      "accession": "0001940272-26-000023",
-      "sourceAccessions": [
-        "0001940272-26-000023"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.199999809265137",
-          "marketHigh": "13.550000190734863"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "VTMX",
       "company": "Vesta Real Estate Corporation, S.A.B. de C.V.",
       "filer": "Berho Carranza Diego",
@@ -578179,87 +578211,6 @@
       ],
       "reasonCode": "MARKET_PRICE_REVIEW",
       "severity": "review"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 564,
-      "price": 1.33,
-      "txDate": "2026-10-13",
-      "filedDate": "2026-10-15",
-      "accession": "0001940272-26-000025",
-      "sourceAccessions": [
-        "0001940272-26-000025"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.300000190734863",
-          "marketHigh": "13.649999618530273"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 8021,
-      "price": 1.33,
-      "txDate": "2026-10-14",
-      "filedDate": "2026-10-15",
-      "accession": "0001940272-26-000025",
-      "sourceAccessions": [
-        "0001940272-26-000025"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.100000381469727",
-          "marketHigh": "13.600000381469727"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 984,
-      "price": 1.3219,
-      "txDate": "2026-10-15",
-      "filedDate": "2026-10-15",
-      "accession": "0001940272-26-000025",
-      "sourceAccessions": [
-        "0001940272-26-000025"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.100000381469727",
-          "marketHigh": "13.399999618530273"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
     },
     {
       "ticker": "TIMB",
@@ -579205,6 +579156,26 @@
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
       "severity": "critical"
+    },
+    {
+      "ticker": "PVLA",
+      "company": "PALVELLA THERAPEUTICS, INC.",
+      "filer": "Martini Jeffrey S",
+      "role": "Chief Scientific Officer",
+      "txType": "매도",
+      "shares": 25000,
+      "price": 166.65,
+      "txDate": "2026-11-11",
+      "filedDate": "2026-11-12",
+      "accession": "0001104659-26-126376",
+      "sourceAccessions": [
+        null
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1914560/000110465926126376/tm2629696-1_4seq1.xml",
+      "qualityStatus": "pending",
+      "reasonCode": "SOURCE_REFETCH_FAILED",
+      "severity": "critical",
+      "error": "504 Server Error: Gateway Time-out for url: https://www.sec.gov/Archives/edgar/data/1914560/000110465926126376/tm2629696-1_4seq1.xml?output=1"
     },
     {
       "ticker": "BSBR",
