@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-10T11:44:41.336625+00:00",
+    "generatedAt": "2026-12-11T06:20:11.219918+00:00",
     "status": "ok",
-    "from": "2026-10-26",
-    "to": "2027-06-08",
-    "count": 9475,
+    "from": "2026-10-27",
+    "to": "2027-06-09",
+    "count": 9493,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
       "trackedUniverseCount": 604,
-      "supplementalTickerCount": 149,
-      "supplementalEventCount": 867,
+      "supplementalTickerCount": 151,
+      "supplementalEventCount": 866,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -13456,6 +13456,17 @@
       "revenueActual": 5017790000.0
     },
     {
+      "ticker": "SN",
+      "company": "샤크닌자",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 188729000.0,
+      "status": "awaiting-results",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals"
+    },
+    {
       "ticker": "SNA",
       "company": "스냅-온",
       "date": "2025-09-30",
@@ -13917,7 +13928,7 @@
       "dateKind": "period-end",
       "periodEnd": "2025-09-30",
       "revenueActual": 1704600000.0,
-      "netIncomeActual": 274800000.0
+      "netIncomeActual": 275000000.0
     },
     {
       "ticker": "TRGP",
@@ -21909,6 +21920,19 @@
       "periodEnd": "2025-12-31",
       "netIncomeActual": 400564000.0,
       "revenueActual": 12682491000.0
+    },
+    {
+      "ticker": "SN",
+      "company": "샤크닌자",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": 255212000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 1.93,
+      "epsEstimate": 1.8581
     },
     {
       "ticker": "SNA",
@@ -30457,6 +30481,19 @@
       "revenueActual": 10243014000.0
     },
     {
+      "ticker": "SN",
+      "company": "샤크닌자",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": 121462000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 1.09,
+      "epsEstimate": 1.0618
+    },
+    {
       "ticker": "SNA",
       "company": "스냅-온",
       "date": "2026-03-31",
@@ -38975,6 +39012,19 @@
       "periodEnd": "2026-06-30",
       "netIncomeActual": 1178217000.0,
       "revenueActual": 11119777000.0
+    },
+    {
+      "ticker": "SN",
+      "company": "샤크닌자",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 129816000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 1.26,
+      "epsEstimate": 1.1382
     },
     {
       "ticker": "SNA",
@@ -54067,6 +54117,19 @@
       "revenueActual": 19945832000.0
     },
     {
+      "ticker": "SN",
+      "company": "샤크닌자",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 338361000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 2.34,
+      "epsEstimate": 1.927
+    },
+    {
       "ticker": "SNA",
       "company": "스냅-온",
       "date": "2026-09-30",
@@ -54445,14 +54508,14 @@
       "ticker": "TFC",
       "company": "트루이스트 파이낸셜",
       "date": "2026-09-30",
-      "quarter": 3,
-      "year": 2026,
-      "dateKind": "provider-period",
+      "dateKind": "period-end",
       "epsActual": 1.16,
       "epsEstimate": 1.1183,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings"
+      "source": "Yahoo Finance quarterly fundamentals",
+      "periodEnd": "2026-09-30",
+      "netIncomeActual": 799000000.0
     },
     {
       "ticker": "TGT",
@@ -54481,6 +54544,19 @@
       "source": "Finnhub Company Earnings"
     },
     {
+      "ticker": "TKO",
+      "company": "TKO 그룹 홀딩스",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 98692000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 1.33,
+      "epsEstimate": 1.162
+    },
+    {
       "ticker": "TMO",
       "company": "써모 피셔 사이언티픽",
       "date": "2026-09-30",
@@ -54507,6 +54583,84 @@
       "periodEnd": "2026-09-30",
       "netIncomeActual": 3455000000.0,
       "revenueActual": 23584000000.0
+    },
+    {
+      "ticker": "TPL",
+      "company": "텍사스 퍼시픽 랜드",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 167368000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 2.42,
+      "epsEstimate": 2.3483
+    },
+    {
+      "ticker": "TPR",
+      "company": "태피스트리",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 360000000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 1.82,
+      "epsEstimate": 1.582
+    },
+    {
+      "ticker": "TRGP",
+      "company": "타르가 리소스",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 658200000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 3.04,
+      "epsEstimate": 2.8039
+    },
+    {
+      "ticker": "TRI",
+      "company": "톰슨 로이터",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 339000000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.81,
+      "epsEstimate": 0.8962
+    },
+    {
+      "ticker": "TRMB",
+      "company": "트림블",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 59100000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.86,
+      "epsEstimate": 0.8791
+    },
+    {
+      "ticker": "TROW",
+      "company": "티 로웨 프라이스 그룹",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 612300000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 2.86,
+      "epsEstimate": 2.7033
     },
     {
       "ticker": "TRV",
@@ -55404,30 +55558,6 @@
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals"
-    },
-    {
-      "ticker": "JOUT",
-      "company": "JOHNSON OUTDOORS INC 클래스 A",
-      "date": "2026-12-10",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": -0.5508,
-      "revenueEstimate": 133185480.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "PPIH",
-      "company": "퍼마 파이프 인터내셔널 홀딩스",
-      "date": "2026-12-10",
-      "quarter": 3,
-      "year": 2027,
-      "epsEstimate": 0.6834,
-      "revenueEstimate": 61200000.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
     },
     {
       "ticker": "FWDI",
@@ -115716,7 +115846,7 @@
       "epsEstimate": -0.1462,
       "revenueEstimate": 0.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -117632,7 +117762,7 @@
       "epsEstimate": -0.7391,
       "revenueEstimate": 0.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -117919,7 +118049,7 @@
       "epsEstimate": 1.428,
       "revenueEstimate": 2448000.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119521,7 +119651,7 @@
       "epsEstimate": 0.102,
       "revenueEstimate": 962514503.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119692,7 +119822,7 @@
       "epsEstimate": 0.3976,
       "revenueEstimate": 336053118.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119825,7 +119955,7 @@
       "epsEstimate": 0.1909,
       "revenueEstimate": 254115996.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120066,7 +120196,7 @@
       "epsEstimate": 0.1485,
       "revenueEstimate": 1243800688.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120187,7 +120317,7 @@
       "epsEstimate": 1.4132,
       "revenueEstimate": 386105830.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120211,7 +120341,7 @@
       "epsEstimate": -0.1591,
       "revenueEstimate": 3023307063.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120295,7 +120425,7 @@
       "epsEstimate": 0.5253,
       "revenueEstimate": 223374900.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120794,7 +120924,7 @@
       "epsEstimate": 3.2825,
       "revenueEstimate": 382993515.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121262,7 +121392,7 @@
       "epsEstimate": -0.0556,
       "revenueEstimate": 13508750.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121357,6 +121487,100 @@
       "date": "2027-06-08",
       "quarter": 1,
       "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "ADBE",
+      "company": "어도비",
+      "date": "2027-06-09",
+      "quarter": 2,
+      "year": 2027,
+      "epsEstimate": 6.9147,
+      "revenueEstimate": 7327187829.0,
+      "status": "scheduled",
+      "trackingTier": "core-index",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "DRVN",
+      "company": "주도적인 브랜드 보유",
+      "date": "2027-06-09",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": 0.3263,
+      "revenueEstimate": 538208242.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "FRD",
+      "company": "프리드먼 인더스트리 INC",
+      "date": "2027-06-09",
+      "quarter": 4,
+      "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "LEN",
+      "company": "레나 Class A",
+      "date": "2027-06-09",
+      "quarter": 2,
+      "year": 2027,
+      "epsEstimate": 1.1893,
+      "revenueEstimate": 7952369905.0,
+      "status": "scheduled",
+      "trackingTier": "core-index",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "LOVE",
+      "company": "러브삭컴퍼니",
+      "date": "2027-06-09",
+      "quarter": 1,
+      "year": 2028,
+      "epsEstimate": -0.8619,
+      "revenueEstimate": 149481000.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "MH",
+      "company": "맥그로 힐",
+      "date": "2027-06-09",
+      "quarter": 4,
+      "year": 2027,
+      "epsEstimate": 0.4655,
+      "revenueEstimate": 558239492.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "RH",
+      "company": "알에이치",
+      "date": "2027-06-09",
+      "quarter": 1,
+      "year": 2028,
+      "epsEstimate": -0.2137,
+      "revenueEstimate": 931205232.0,
+      "status": "scheduled",
+      "trackingTier": "popular-small-cap",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "SENEA",
+      "company": "SENECA 식품 회사 클래스 A",
+      "date": "2027-06-09",
+      "quarter": 4,
+      "year": 2027,
+      "epsEstimate": 0.482,
+      "revenueEstimate": 445990000.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
