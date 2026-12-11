@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-10T19:31:15.794671+00:00",
-    "count": 592
+    "generatedAt": "2026-12-11T20:50:33.496882+00:00",
+    "count": 594
   },
   "pendingTrades": [
     {
@@ -6497,6 +6497,33 @@
       "severity": "critical"
     },
     {
+      "ticker": "CYPH",
+      "company": "CYPHERPUNK TECHNOLOGIES INC.",
+      "filer": "Oei Khing Djien",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 168750,
+      "price": 3.92,
+      "txDate": "2026-09-25",
+      "filedDate": "2026-09-25",
+      "accession": "0001104659-26-111063",
+      "sourceAccessions": [
+        "0001104659-26-111063"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926111063/tm2626176-3_4seq1.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "38.20000076293945",
+          "marketHigh": "41.900001525878906"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
       "ticker": "ENHA",
       "company": "Enhanced Group Inc.",
       "filer": "Apeiron Investment Group Ltd.",
@@ -9043,6 +9070,33 @@
       ],
       "reasonCode": "MARKET_PRICE_REVIEW",
       "severity": "review"
+    },
+    {
+      "ticker": "CYPH",
+      "company": "CYPHERPUNK TECHNOLOGIES INC.",
+      "filer": "Martin Patricia A.",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 50000,
+      "price": 3.86,
+      "txDate": "2026-09-23",
+      "filedDate": "2026-09-25",
+      "accession": "0001104659-26-111061",
+      "sourceAccessions": [
+        "0001104659-26-111061"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926111061/tm2626176-2_4seq1.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "34.900001525878906",
+          "marketHigh": "39.79999923706055"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "VTMX",
@@ -13565,6 +13619,33 @@
       "severity": "critical"
     },
     {
+      "ticker": "CYPH",
+      "company": "CYPHERPUNK TECHNOLOGIES INC.",
+      "filer": "Dietz Thomas John",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 20000,
+      "price": 1.72,
+      "txDate": "2026-08-26",
+      "filedDate": "2026-08-27",
+      "accession": "0001104659-26-102467",
+      "sourceAccessions": [
+        "0001104659-26-102467"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926102467/tm2624205-1_4seq1.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "15.399999618530273",
+          "marketHigh": "18.100000381469727"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
       "ticker": "YYAI",
       "company": "AIRWA INC.",
       "filer": "HRT FINANCIAL LP",
@@ -16021,26 +16102,6 @@
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
       "severity": "critical"
-    },
-    {
-      "ticker": "PVLA",
-      "company": "PALVELLA THERAPEUTICS, INC.",
-      "filer": "Martini Jeffrey S",
-      "role": "Chief Scientific Officer",
-      "txType": "매도",
-      "shares": 25000,
-      "price": 166.65,
-      "txDate": "2026-11-11",
-      "filedDate": "2026-11-12",
-      "accession": "0001104659-26-126376",
-      "sourceAccessions": [
-        null
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1914560/000110465926126376/tm2629696-1_4seq1.xml",
-      "qualityStatus": "pending",
-      "reasonCode": "SOURCE_REFETCH_FAILED",
-      "severity": "critical",
-      "error": "504 Server Error: Gateway Time-out for url: https://www.sec.gov/Archives/edgar/data/1914560/000110465926126376/tm2629696-1_4seq1.xml?output=1"
     },
     {
       "ticker": "BSBR",

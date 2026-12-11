@@ -14,15 +14,15 @@
     "daysPerMonthCap": 999,
     "rowsPerIndexDayCap": 1000,
     "note": "공개시장 매수(P)/매도(S)만 집계, $10k 미만 제외",
-    "validatedAt": "2026-12-10T19:31:15.794671+00:00",
+    "validatedAt": "2026-12-11T20:50:33.496882+00:00",
     "validationVersion": 1,
     "validationStatus": "passed",
-    "acceptedCount": 19517,
-    "pendingCount": 592,
-    "uniqueAccessionCount": 15525,
-    "marketCoverage": 0.981972,
+    "acceptedCount": 19516,
+    "pendingCount": 594,
+    "uniqueAccessionCount": 15526,
+    "marketCoverage": 0.98206,
     "validationRule": "Form 4/A transaction replacement, accession dedupe, exact amount cross-check, transaction-date market range",
-    "dataSha256": "8c50703ffdc8ee664914dc915e0c8245209266175525b6029ed6b2464be02d70"
+    "dataSha256": "883e4c571b855e4cbdb63aa3ecb1c803ffc7d578abe9c31934c66b1459f4e105"
   },
   "trades": [
     {
@@ -101524,7 +101524,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "TRV",
@@ -107409,7 +107409,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "TEAM",
@@ -111923,7 +111923,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 5,
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "TRAX",
@@ -150385,6 +150385,40 @@
       "clusterCount": 4
     },
     {
+      "ticker": "PVLA",
+      "company": "PALVELLA THERAPEUTICS, INC.",
+      "filer": "Martini Jeffrey S",
+      "role": "Chief Scientific Officer",
+      "txType": "매도",
+      "shares": 6250,
+      "price": 166.98,
+      "value": 1043608.99,
+      "ownBefore": 6250,
+      "filedDate": "2026-11-12",
+      "txDate": "2026-11-10",
+      "ownAfter": 0,
+      "ownChangePct": -100.0,
+      "id": "f4-0001104659-26-126376-d60398ab46",
+      "accession": "0001104659-26-126376",
+      "sourceAccessions": [
+        "0001104659-26-126376"
+      ],
+      "transactionIds": [
+        "0001104659-26-126376:nonDerivative:2",
+        "0001104659-26-126376:nonDerivative:3",
+        "0001104659-26-126376:nonDerivative:4",
+        "0001104659-26-126376:nonDerivative:5",
+        "0001104659-26-126376:nonDerivative:6",
+        "0001104659-26-126376:nonDerivative:7",
+        "0001104659-26-126376:nonDerivative:8"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1914560/000110465926126376/tm2629696-1_4seq1.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "verified",
+      "transactionCount": 7,
+      "clusterCount": 4
+    },
+    {
       "ticker": "BJ",
       "company": "BJ's Wholesale Club Holdings, Inc.",
       "filer": "Werner William C.",
@@ -150836,6 +150870,39 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
+      "clusterCount": 4
+    },
+    {
+      "ticker": "PVLA",
+      "company": "PALVELLA THERAPEUTICS, INC.",
+      "filer": "Martini Jeffrey S",
+      "role": "Chief Scientific Officer",
+      "txType": "매도",
+      "shares": 6250,
+      "price": 166.31,
+      "value": 1039467.38,
+      "ownBefore": 6250,
+      "filedDate": "2026-11-12",
+      "txDate": "2026-11-11",
+      "ownAfter": 0,
+      "ownChangePct": -100.0,
+      "id": "f4-0001104659-26-126376-640f8485db",
+      "accession": "0001104659-26-126376",
+      "sourceAccessions": [
+        "0001104659-26-126376"
+      ],
+      "transactionIds": [
+        "0001104659-26-126376:nonDerivative:10",
+        "0001104659-26-126376:nonDerivative:11",
+        "0001104659-26-126376:nonDerivative:12",
+        "0001104659-26-126376:nonDerivative:13",
+        "0001104659-26-126376:nonDerivative:14",
+        "0001104659-26-126376:nonDerivative:15"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1914560/000110465926126376/tm2629696-1_4seq1.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "verified",
+      "transactionCount": 6,
       "clusterCount": 4
     },
     {
@@ -162765,7 +162832,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 6,
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "AYI",
@@ -167180,7 +167247,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 6,
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "PINS",
@@ -190398,34 +190465,6 @@
       "clusterCount": 2
     },
     {
-      "ticker": "CYPH",
-      "company": "CYPHERPUNK TECHNOLOGIES INC.",
-      "filer": "Oei Khing Djien",
-      "role": "이사",
-      "txType": "매도",
-      "shares": 168750,
-      "price": 3.92,
-      "value": 661500,
-      "ownBefore": 168750,
-      "filedDate": "2026-09-25",
-      "txDate": "2026-09-25",
-      "ownAfter": 0,
-      "ownChangePct": -100.0,
-      "id": "f4-0001104659-26-111063-956bb6c368",
-      "accession": "0001104659-26-111063",
-      "sourceAccessions": [
-        "0001104659-26-111063"
-      ],
-      "transactionIds": [
-        "0001104659-26-111063:nonDerivative:0"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926111063/tm2626176-3_4seq1.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "unverified",
-      "transactionCount": 1,
-      "clusterCount": 3
-    },
-    {
       "ticker": "DHT",
       "company": "DHT Holdings, Inc.",
       "filer": "Rossini Sophie",
@@ -191162,7 +191201,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "SYRE",
@@ -191225,7 +191264,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 5,
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "LUXE",
@@ -209806,7 +209845,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "DAR",
@@ -283828,7 +283867,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "NXDR",
@@ -319358,34 +319397,6 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 7
-    },
-    {
-      "ticker": "CYPH",
-      "company": "CYPHERPUNK TECHNOLOGIES INC.",
-      "filer": "Martin Patricia A.",
-      "role": "이사",
-      "txType": "매도",
-      "shares": 50000,
-      "price": 3.86,
-      "value": 193000,
-      "ownBefore": 168750,
-      "filedDate": "2026-09-25",
-      "txDate": "2026-09-23",
-      "ownAfter": 118750,
-      "ownChangePct": -29.6,
-      "id": "f4-0001104659-26-111061-43063e3627",
-      "accession": "0001104659-26-111061",
-      "sourceAccessions": [
-        "0001104659-26-111061"
-      ],
-      "transactionIds": [
-        "0001104659-26-111061:nonDerivative:0"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926111061/tm2626176-2_4seq1.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "unverified",
-      "transactionCount": 1,
-      "clusterCount": 3
     },
     {
       "ticker": "SE",
@@ -442896,7 +442907,7 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "CLBT",
@@ -471144,34 +471155,6 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 1
-    },
-    {
-      "ticker": "CYPH",
-      "company": "CYPHERPUNK TECHNOLOGIES INC.",
-      "filer": "Dietz Thomas John",
-      "role": "이사",
-      "txType": "매도",
-      "shares": 20000,
-      "price": 1.72,
-      "value": 34400,
-      "ownBefore": 152500,
-      "filedDate": "2026-08-27",
-      "txDate": "2026-08-26",
-      "ownAfter": 132500,
-      "ownChangePct": -13.1,
-      "id": "f4-0001104659-26-102467-95678c9cf6",
-      "accession": "0001104659-26-102467",
-      "sourceAccessions": [
-        "0001104659-26-102467"
-      ],
-      "transactionIds": [
-        "0001104659-26-102467:nonDerivative:0"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926102467/tm2624205-1_4seq1.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "unverified",
-      "transactionCount": 1,
-      "clusterCount": 3
     },
     {
       "ticker": "IRD",
@@ -569632,6 +569615,33 @@
       "severity": "critical"
     },
     {
+      "ticker": "CYPH",
+      "company": "CYPHERPUNK TECHNOLOGIES INC.",
+      "filer": "Oei Khing Djien",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 168750,
+      "price": 3.92,
+      "txDate": "2026-09-25",
+      "filedDate": "2026-09-25",
+      "accession": "0001104659-26-111063",
+      "sourceAccessions": [
+        "0001104659-26-111063"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926111063/tm2626176-3_4seq1.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "38.20000076293945",
+          "marketHigh": "41.900001525878906"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
       "ticker": "ENHA",
       "company": "Enhanced Group Inc.",
       "filer": "Apeiron Investment Group Ltd.",
@@ -572178,6 +572188,33 @@
       ],
       "reasonCode": "MARKET_PRICE_REVIEW",
       "severity": "review"
+    },
+    {
+      "ticker": "CYPH",
+      "company": "CYPHERPUNK TECHNOLOGIES INC.",
+      "filer": "Martin Patricia A.",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 50000,
+      "price": 3.86,
+      "txDate": "2026-09-23",
+      "filedDate": "2026-09-25",
+      "accession": "0001104659-26-111061",
+      "sourceAccessions": [
+        "0001104659-26-111061"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926111061/tm2626176-2_4seq1.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "34.900001525878906",
+          "marketHigh": "39.79999923706055"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "VTMX",
@@ -576700,6 +576737,33 @@
       "severity": "critical"
     },
     {
+      "ticker": "CYPH",
+      "company": "CYPHERPUNK TECHNOLOGIES INC.",
+      "filer": "Dietz Thomas John",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 20000,
+      "price": 1.72,
+      "txDate": "2026-08-26",
+      "filedDate": "2026-08-27",
+      "accession": "0001104659-26-102467",
+      "sourceAccessions": [
+        "0001104659-26-102467"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1509745/000110465926102467/tm2624205-1_4seq1.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "15.399999618530273",
+          "marketHigh": "18.100000381469727"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
       "ticker": "YYAI",
       "company": "AIRWA INC.",
       "filer": "HRT FINANCIAL LP",
@@ -579156,26 +579220,6 @@
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
       "severity": "critical"
-    },
-    {
-      "ticker": "PVLA",
-      "company": "PALVELLA THERAPEUTICS, INC.",
-      "filer": "Martini Jeffrey S",
-      "role": "Chief Scientific Officer",
-      "txType": "매도",
-      "shares": 25000,
-      "price": 166.65,
-      "txDate": "2026-11-11",
-      "filedDate": "2026-11-12",
-      "accession": "0001104659-26-126376",
-      "sourceAccessions": [
-        null
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1914560/000110465926126376/tm2629696-1_4seq1.xml",
-      "qualityStatus": "pending",
-      "reasonCode": "SOURCE_REFETCH_FAILED",
-      "severity": "critical",
-      "error": "504 Server Error: Gateway Time-out for url: https://www.sec.gov/Archives/edgar/data/1914560/000110465926126376/tm2629696-1_4seq1.xml?output=1"
     },
     {
       "ticker": "BSBR",
