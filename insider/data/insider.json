@@ -5,24 +5,24 @@
     "universeSize": null,
     "filedDate": "2026-12-04",
     "dateRange": {
-      "from": "2026-11-30",
-      "to": "2026-12-10"
+      "from": "2026-12-02",
+      "to": "2026-12-12"
     },
-    "generatedAt": "2026-12-10T17:53:53.312Z",
-    "filingsScanned": 6986,
+    "generatedAt": "2026-12-12T17:39:36.347Z",
+    "filingsScanned": 4874,
     "monthlyRowCap": 3000,
     "daysPerMonthCap": 999,
     "rowsPerIndexDayCap": 1000,
     "note": "공개시장 매수(P)/매도(S)만 집계, $10k 미만 제외",
-    "validatedAt": "2026-12-11T20:50:33.496882+00:00",
+    "validatedAt": "2026-12-12T19:21:52.997940+00:00",
     "validationVersion": 1,
     "validationStatus": "passed",
-    "acceptedCount": 19516,
-    "pendingCount": 594,
-    "uniqueAccessionCount": 15526,
-    "marketCoverage": 0.98206,
+    "acceptedCount": 19515,
+    "pendingCount": 595,
+    "uniqueAccessionCount": 15520,
+    "marketCoverage": 0.98187,
     "validationRule": "Form 4/A transaction replacement, accession dedupe, exact amount cross-check, transaction-date market range",
-    "dataSha256": "883e4c571b855e4cbdb63aa3ecb1c803ffc7d578abe9c31934c66b1459f4e105"
+    "dataSha256": "3d562c4badbc799e106ec9e1d900b1f7a73ef86ec30ece23ba7fc58fe3b8dd07"
   },
   "trades": [
     {
@@ -73644,35 +73644,6 @@
       "clusterCount": 1
     },
     {
-      "ticker": "LOOP",
-      "company": "Loop Industries, Inc.",
-      "filer": "GEYGAN JEFFREY RICHART",
-      "role": "이사",
-      "txType": "매수",
-      "shares": 15893835,
-      "price": 0.2,
-      "value": 3226448.51,
-      "ownBefore": 3319894,
-      "filedDate": "2026-11-30",
-      "txDate": "2026-11-25",
-      "ownAfter": 19213729,
-      "ownChangePct": 478.7,
-      "id": "f4-0001733547-26-000006-000499e3a6",
-      "accession": "0001733547-26-000006",
-      "sourceAccessions": [
-        "0001733547-26-000004",
-        "0001733547-26-000006"
-      ],
-      "transactionIds": [
-        "0001733547-26-000006:nonDerivative:0"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1733547/000173354726000006/ownership.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 1,
-      "clusterCount": 2
-    },
-    {
       "ticker": "SE",
       "company": "Sea Ltd",
       "filer": "Chen Jingye",
@@ -103107,16 +103078,15 @@
       "txDate": "2026-11-27",
       "ownAfter": 3781170,
       "ownChangePct": -5.0,
-      "id": "f4-0002018307-26-000007-1e6e652207",
-      "accession": "0002018307-26-000007",
+      "id": "f4-0002018307-26-000006-8fdd7fe299",
+      "accession": "0002018307-26-000006",
       "sourceAccessions": [
-        "0002018307-26-000006",
-        "0002018307-26-000007"
+        "0002018307-26-000006"
       ],
       "transactionIds": [
-        "0002018307-26-000007:nonDerivative:0"
+        "0002018307-26-000006:nonDerivative:0"
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1076378/000201830726000007/primary_doc.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1076378/000201830726000006/primary_doc.xml",
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
@@ -255263,7 +255233,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/2001557/000162828026058332/wk-form4_1787318256.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 4
     },
@@ -258080,7 +258050,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/2032141/000162828026058331/wk-form4_1787318246.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 4
     },
@@ -262010,21 +261980,20 @@
       "price": 38.02,
       "value": 325558.62,
       "ownBefore": 63417,
-      "filedDate": "2026-12-01",
+      "filedDate": "2026-11-30",
       "txDate": "2026-11-27",
       "ownAfter": 54855,
       "ownChangePct": -13.5,
-      "id": "f4-0001215503-26-000018-b5b6a32766",
-      "accession": "0001215503-26-000018",
+      "id": "f4-0001215503-26-000016-db6f0defaa",
+      "accession": "0001215503-26-000016",
       "sourceAccessions": [
-        "0001215503-26-000016",
-        "0001215503-26-000018"
+        "0001215503-26-000016"
       ],
       "transactionIds": [
-        "0001215503-26-000018:nonDerivative:3",
-        "0001215503-26-000018:nonDerivative:4"
+        "0001215503-26-000016:nonDerivative:3",
+        "0001215503-26-000016:nonDerivative:4"
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/352825/000121550326000018/wk-form4a_1796155635.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/352825/000121550326000016/wk-form4_1796071729.xml",
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 2,
@@ -294444,22 +294413,21 @@
       "price": 37.12,
       "value": 243893.1,
       "ownBefore": 69987,
-      "filedDate": "2026-12-01",
+      "filedDate": "2026-11-30",
       "txDate": "2026-11-25",
       "ownAfter": 63417,
       "ownChangePct": -9.4,
-      "id": "f4-0001215503-26-000018-6ecb633f2a",
-      "accession": "0001215503-26-000018",
+      "id": "f4-0001215503-26-000016-7de7e90bd0",
+      "accession": "0001215503-26-000016",
       "sourceAccessions": [
-        "0001215503-26-000016",
-        "0001215503-26-000018"
+        "0001215503-26-000016"
       ],
       "transactionIds": [
-        "0001215503-26-000018:nonDerivative:0",
-        "0001215503-26-000018:nonDerivative:1",
-        "0001215503-26-000018:nonDerivative:2"
+        "0001215503-26-000016:nonDerivative:0",
+        "0001215503-26-000016:nonDerivative:1",
+        "0001215503-26-000016:nonDerivative:2"
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/352825/000121550326000018/wk-form4a_1796155635.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/352825/000121550326000016/wk-form4_1796071729.xml",
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 3,
@@ -313593,6 +313561,34 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 4
+    },
+    {
+      "ticker": "VANI",
+      "company": "Vivani Medical, Inc.",
+      "filer": "Williams Gregg",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 148805,
+      "price": 1.36,
+      "value": 202374.8,
+      "ownBefore": 42466260,
+      "filedDate": "2026-12-02",
+      "txDate": "2026-11-30",
+      "ownAfter": 42615065,
+      "ownChangePct": 0.4,
+      "id": "f4-0001753926-26-002303-bb99243b39",
+      "accession": "0001753926-26-002303",
+      "sourceAccessions": [
+        "0001753926-26-002303"
+      ],
+      "transactionIds": [
+        "0001753926-26-002303:nonDerivative:0"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002303/form4.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "verified",
+      "transactionCount": 1,
+      "clusterCount": 2
     },
     {
       "ticker": "BETA",
@@ -401900,6 +401896,34 @@
       "clusterCount": 1
     },
     {
+      "ticker": "VANI",
+      "company": "Vivani Medical, Inc.",
+      "filer": "Williams Gregg",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 63675,
+      "price": 1.32,
+      "value": 84051,
+      "ownBefore": 42615065,
+      "filedDate": "2026-12-02",
+      "txDate": "2026-11-27",
+      "ownAfter": 42678740,
+      "ownChangePct": 0.1,
+      "id": "f4-0001753926-26-002303-c46a3c1e54",
+      "accession": "0001753926-26-002303",
+      "sourceAccessions": [
+        "0001753926-26-002303"
+      ],
+      "transactionIds": [
+        "0001753926-26-002303:nonDerivative:1"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002303/form4.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "verified",
+      "transactionCount": 1,
+      "clusterCount": 2
+    },
+    {
       "ticker": "MNPR",
       "company": "Monopar Therapeutics",
       "filer": "Tsuchimoto Kim R",
@@ -409379,7 +409403,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/2032516/000162828026058333/wk-form4_1787318267.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 4
     },
@@ -422185,21 +422209,20 @@
       "shares": 2000,
       "price": 31.78,
       "value": 63554,
-      "ownBefore": 104021,
-      "filedDate": "2026-12-01",
+      "ownBefore": 21073,
+      "filedDate": "2026-11-27",
       "txDate": "2026-11-24",
-      "ownAfter": 102021,
-      "ownChangePct": -1.9,
-      "id": "f4-0000863110-26-000122-dfb5217f1d",
-      "accession": "0000863110-26-000122",
+      "ownAfter": 19073,
+      "ownChangePct": -9.5,
+      "id": "f4-0000863110-26-000119-7f87c85df0",
+      "accession": "0000863110-26-000119",
       "sourceAccessions": [
-        "0000863110-26-000119",
-        "0000863110-26-000122"
+        "0000863110-26-000119"
       ],
       "transactionIds": [
-        "0000863110-26-000122:nonDerivative:1"
+        "0000863110-26-000119:nonDerivative:0"
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/863110/000086311026000122/form4a.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/863110/000086311026000119/form4.xml",
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
@@ -448823,7 +448846,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1436840/000200155726000156/wk-form4_1787318569.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 4
     },
@@ -477934,7 +477957,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1781174/000090514826003968/form4.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 1
     },
@@ -488705,34 +488728,6 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 7
-    },
-    {
-      "ticker": "VANI",
-      "company": "Vivani Medical, Inc.",
-      "filer": "Williams Gregg",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 20104,
-      "price": 1.32,
-      "value": 26537.28,
-      "ownBefore": 42444486,
-      "filedDate": "2026-11-30",
-      "txDate": "2026-11-25",
-      "ownAfter": 42464590,
-      "ownChangePct": 0.0,
-      "id": "f4-0001753926-26-002260-946f19b642",
-      "accession": "0001753926-26-002260",
-      "sourceAccessions": [
-        "0001753926-26-002260"
-      ],
-      "transactionIds": [
-        "0001753926-26-002260:nonDerivative:0"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002260/form4.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 1,
-      "clusterCount": 2
     },
     {
       "ticker": "KMPR",
@@ -511121,25 +511116,24 @@
       "company": "DocGo Inc.",
       "filer": "Burdiek Michael J",
       "role": "이사",
-      "txType": "매수",
+      "txType": "매도",
       "shares": 70000,
       "price": 0.27,
       "value": 19047,
       "ownBefore": 791560,
       "filedDate": "2026-11-30",
       "txDate": "2026-11-25",
-      "ownAfter": 861560,
-      "ownChangePct": 8.8,
-      "id": "f4-0001628280-26-076310-cb38933dc9",
-      "accession": "0001628280-26-076310",
+      "ownAfter": 721560,
+      "ownChangePct": -8.8,
+      "id": "f4-0001628280-26-076264-5933f19d92",
+      "accession": "0001628280-26-076264",
       "sourceAccessions": [
-        "0001628280-26-076264",
-        "0001628280-26-076310"
+        "0001628280-26-076264"
       ],
       "transactionIds": [
-        "0001628280-26-076310:nonDerivative:0"
+        "0001628280-26-076264:nonDerivative:0"
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1324293/000162828026076310/wk-form4a_1796081065.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1324293/000162828026076264/wk-form4_1796075034.xml",
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
@@ -517450,7 +517444,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1781174/000090514826005176/form4.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 1
     },
@@ -541997,20 +541991,19 @@
       "price": 55.35,
       "value": 9963,
       "ownBefore": 16195,
-      "filedDate": "2026-11-30",
+      "filedDate": "2026-11-27",
       "txDate": "2026-11-24",
       "ownAfter": 16375,
       "ownChangePct": 1.1,
-      "id": "f4-0001628280-26-076229-c08578c6a5",
-      "accession": "0001628280-26-076229",
+      "id": "f4-0001628280-26-076084-af79c16d96",
+      "accession": "0001628280-26-076084",
       "sourceAccessions": [
-        "0001628280-26-076084",
-        "0001628280-26-076229"
+        "0001628280-26-076084"
       ],
       "transactionIds": [
-        "0001628280-26-076229:nonDerivative:0"
+        "0001628280-26-076084:nonDerivative:0"
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026076229/wk-form4a_1796073683.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1697500/000162828026076084/wk-form4_1795813445.xml",
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
@@ -549193,7 +549186,7 @@
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1781174/000090514826005176/form4.xml",
       "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
+      "marketValidationStatus": "unverified",
       "transactionCount": 1,
       "clusterCount": 1
     },
@@ -557272,34 +557265,6 @@
       "clusterCount": 4
     },
     {
-      "ticker": "VANI",
-      "company": "Vivani Medical, Inc.",
-      "filer": "Williams Gregg",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 1670,
-      "price": 1.32,
-      "value": 2204.4,
-      "ownBefore": 42464590,
-      "filedDate": "2026-11-30",
-      "txDate": "2026-11-27",
-      "ownAfter": 42466260,
-      "ownChangePct": 0.0,
-      "id": "f4-0001753926-26-002260-19fa70aa66",
-      "accession": "0001753926-26-002260",
-      "sourceAccessions": [
-        "0001753926-26-002260"
-      ],
-      "transactionIds": [
-        "0001753926-26-002260:nonDerivative:1"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002260/form4.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 1,
-      "clusterCount": 2
-    },
-    {
       "ticker": "ELTK",
       "company": "ELTEK LTD",
       "filer": "Nissan Yitzhak",
@@ -563306,6 +563271,33 @@
           "severity": "critical",
           "marketLow": "2.575000047683716",
           "marketHigh": "2.799999952316284"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "LOOP",
+      "company": "Loop Industries, Inc.",
+      "filer": "GEYGAN JEFFREY RICHART",
+      "role": "이사",
+      "txType": "매수",
+      "shares": 15893835,
+      "price": 203,
+      "txDate": "2026-11-25",
+      "filedDate": "2026-11-30",
+      "accession": "0001733547-26-000004",
+      "sourceAccessions": [
+        "0001733547-26-000004"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1733547/000173354726000004/ownership.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "0.10999999940395355",
+          "marketHigh": "0.1599999964237213"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
