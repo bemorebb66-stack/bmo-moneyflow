@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-12T06:18:27.679159+00:00",
+    "generatedAt": "2026-12-12T12:32:09.636227+00:00",
     "status": "ok",
     "from": "2026-10-28",
     "to": "2027-06-10",
-    "count": 9491,
+    "count": 9507,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
-      "trackedUniverseCount": 604,
-      "supplementalTickerCount": 151,
-      "supplementalEventCount": 861,
+      "trackedUniverseCount": 605,
+      "supplementalTickerCount": 152,
+      "supplementalEventCount": 858,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -8659,6 +8659,17 @@
       "revenueActual": 169708000.0
     },
     {
+      "ticker": "BTSG",
+      "company": "브라이트스프링 헬스 서비스",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 55836000.0,
+      "status": "awaiting-results",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals"
+    },
+    {
       "ticker": "BX",
       "company": "블랙스톤",
       "date": "2025-09-30",
@@ -10338,6 +10349,17 @@
       "netIncomeActual": 599000000.0
     },
     {
+      "ticker": "FROG",
+      "company": "제이프로그",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -16431000.0,
+      "status": "awaiting-results",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals"
+    },
+    {
       "ticker": "FRT",
       "company": "페더럴 리얼티 인베스트먼트 트러스트",
       "date": "2025-09-30",
@@ -10903,6 +10925,17 @@
       "periodEnd": "2025-09-30",
       "netIncomeActual": 385000000.0,
       "revenueActual": 2089000000.0
+    },
+    {
+      "ticker": "HZN",
+      "company": "밝은 지평선 에너지",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 24900000.0,
+      "status": "awaiting-results",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "IBKR",
@@ -16798,6 +16831,19 @@
       "revenueActual": 224835000.0
     },
     {
+      "ticker": "BTSG",
+      "company": "브라이트스프링 헬스 서비스",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": 77080000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.33,
+      "epsEstimate": 0.357
+    },
+    {
       "ticker": "BX",
       "company": "블랙스톤",
       "date": "2025-12-31",
@@ -18441,10 +18487,10 @@
       "epsEstimate": 0.2565,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals",
-      "dateKind": "period-end",
-      "periodEnd": "2025-12-31",
-      "revenueActual": 2716000000.0
+      "source": "Finnhub Company Earnings",
+      "dateKind": "provider-period",
+      "quarter": 4,
+      "year": 2025
     },
     {
       "ticker": "FERG",
@@ -18584,6 +18630,19 @@
       "periodEnd": "2025-12-31",
       "revenueActual": 5182000000.0,
       "netIncomeActual": 229000000.0
+    },
+    {
+      "ticker": "FROG",
+      "company": "제이프로그",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -15210000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.22,
+      "epsEstimate": 0.1928
     },
     {
       "ticker": "FRT",
@@ -19205,6 +19264,19 @@
       "periodEnd": "2025-12-31",
       "netIncomeActual": 372000000.0,
       "revenueActual": 2168000000.0
+    },
+    {
+      "ticker": "HZN",
+      "company": "밝은 지평선 에너지",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": 105000000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 1.41,
+      "epsEstimate": 1.4241
     },
     {
       "ticker": "IBKR",
@@ -25354,6 +25426,19 @@
       "revenueActual": 188930000.0
     },
     {
+      "ticker": "BTSG",
+      "company": "브라이트스프링 헬스 서비스",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": 148767000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.39,
+      "epsEstimate": 0.3162
+    },
+    {
       "ticker": "BX",
       "company": "블랙스톤",
       "date": "2026-03-31",
@@ -26993,14 +27078,14 @@
       "ticker": "FER",
       "company": "페로비알",
       "date": "2026-03-31",
-      "periodEnd": "2026-03-31",
-      "dateKind": "period-end",
-      "revenueActual": 2098000000.0,
+      "dateKind": "provider-period",
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals",
+      "source": "Finnhub Company Earnings",
       "epsActual": 0.11,
-      "epsEstimate": 0.1909
+      "epsEstimate": 0.1909,
+      "quarter": 1,
+      "year": 2026
     },
     {
       "ticker": "FERG",
@@ -27141,6 +27226,19 @@
       "periodEnd": "2026-03-31",
       "revenueActual": 3994000000.0,
       "netIncomeActual": 166000000.0
+    },
+    {
+      "ticker": "FROG",
+      "company": "제이프로그",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -8267000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.27,
+      "epsEstimate": 0.2177
     },
     {
       "ticker": "FRT",
@@ -27762,6 +27860,19 @@
       "periodEnd": "2026-03-31",
       "netIncomeActual": 580000000.0,
       "revenueActual": 2313000000.0
+    },
+    {
+      "ticker": "HZN",
+      "company": "밝은 지평선 에너지",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": 131000000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 1.79,
+      "epsEstimate": 1.8584
     },
     {
       "ticker": "IBKR",
@@ -33903,6 +34014,19 @@
       "revenueActual": 228784000.0
     },
     {
+      "ticker": "BTSG",
+      "company": "브라이트스프링 헬스 서비스",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 84290000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.45,
+      "epsEstimate": 0.4046
+    },
+    {
       "ticker": "BX",
       "company": "블랙스톤",
       "date": "2026-06-30",
@@ -35529,14 +35653,14 @@
       "ticker": "FER",
       "company": "페로비알",
       "date": "2026-06-30",
-      "periodEnd": "2026-06-30",
-      "dateKind": "period-end",
-      "revenueActual": 2603000000.0,
+      "dateKind": "provider-period",
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals",
+      "source": "Finnhub Company Earnings",
       "epsActual": 0.3,
-      "epsEstimate": 0.2798
+      "epsEstimate": 0.2798,
+      "quarter": 2,
+      "year": 2026
     },
     {
       "ticker": "FERG",
@@ -35676,6 +35800,19 @@
       "periodEnd": "2026-06-30",
       "revenueActual": 4212000000.0,
       "netIncomeActual": 691000000.0
+    },
+    {
+      "ticker": "FROG",
+      "company": "제이프로그",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -4165000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.27,
+      "epsEstimate": 0.245
     },
     {
       "ticker": "FRT",
@@ -35992,10 +36129,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 6628000000.0
     },
     {
       "ticker": "GWW",
@@ -36298,6 +36435,19 @@
       "periodEnd": "2026-06-30",
       "netIncomeActual": 534000000.0,
       "revenueActual": 2547000000.0
+    },
+    {
+      "ticker": "HZN",
+      "company": "밝은 지평선 에너지",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 38200000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.54,
+      "epsEstimate": 0.404
     },
     {
       "ticker": "IBKR",
@@ -49092,6 +49242,19 @@
       "revenueActual": 320746000.0
     },
     {
+      "ticker": "BTSG",
+      "company": "브라이트스프링 헬스 서비스",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 100138000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.54,
+      "epsEstimate": 0.4813
+    },
+    {
       "ticker": "BX",
       "company": "블랙스톤",
       "date": "2026-09-30",
@@ -50743,14 +50906,14 @@
       "ticker": "FER",
       "company": "페로비알",
       "date": "2026-09-30",
-      "periodEnd": "2026-09-30",
-      "dateKind": "period-end",
-      "revenueActual": 2701000000.0,
+      "dateKind": "provider-period",
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals",
+      "source": "Finnhub Company Earnings",
       "epsActual": 0.28,
-      "epsEstimate": 0.3399
+      "epsEstimate": 0.3399,
+      "quarter": 3,
+      "year": 2026
     },
     {
       "ticker": "FERG",
@@ -50890,6 +51053,19 @@
       "source": "Yahoo Finance quarterly fundamentals",
       "epsActual": 2.54,
       "epsEstimate": 2.1369
+    },
+    {
+      "ticker": "FROG",
+      "company": "제이프로그",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 6553000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.32,
+      "epsEstimate": 0.2368
     },
     {
       "ticker": "FRT",
@@ -51513,6 +51689,19 @@
       "periodEnd": "2026-09-30",
       "netIncomeActual": 567000000.0,
       "revenueActual": 2703000000.0
+    },
+    {
+      "ticker": "HZN",
+      "company": "밝은 지평선 에너지",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 41000000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.57,
+      "epsEstimate": 0.4722
     },
     {
       "ticker": "IBKR",
@@ -54748,6 +54937,19 @@
       "periodEnd": "2026-09-30",
       "revenueActual": 1559536000.0,
       "netIncomeActual": 161157000.0
+    },
+    {
+      "ticker": "TWST",
+      "company": "트위스트 바이오사이언스",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -20623000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.32,
+      "epsEstimate": -0.3767
     },
     {
       "ticker": "TXN",
@@ -117727,7 +117929,7 @@
       "epsEstimate": -0.7391,
       "revenueEstimate": 0.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118014,7 +118216,7 @@
       "epsEstimate": 1.428,
       "revenueEstimate": 2448000.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118426,7 +118628,7 @@
       "epsEstimate": -0.0632,
       "revenueEstimate": 12290490.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119484,7 +119686,7 @@
       "epsEstimate": 1.4068,
       "revenueEstimate": 1608074002.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119616,7 +119818,7 @@
       "epsEstimate": 0.102,
       "revenueEstimate": 962514503.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120161,7 +120363,7 @@
       "epsEstimate": 0.1485,
       "revenueEstimate": 1243800688.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120282,7 +120484,7 @@
       "epsEstimate": 1.4132,
       "revenueEstimate": 386105830.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120889,7 +121091,7 @@
       "epsEstimate": 3.2825,
       "revenueEstimate": 382993515.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121129,7 +121331,7 @@
       "epsEstimate": 0.9979,
       "revenueEstimate": 1512893473.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121357,7 +121559,7 @@
       "epsEstimate": -0.0556,
       "revenueEstimate": 13508750.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
