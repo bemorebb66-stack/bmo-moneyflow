@@ -1,11 +1,11 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-11T12:29:21.608126+00:00",
+    "generatedAt": "2026-12-12T06:18:27.679159+00:00",
     "status": "ok",
-    "from": "2026-10-27",
-    "to": "2027-06-09",
-    "count": 9493,
+    "from": "2026-10-28",
+    "to": "2027-06-10",
+    "count": 9491,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
@@ -13,7 +13,7 @@
       ],
       "trackedUniverseCount": 604,
       "supplementalTickerCount": 151,
-      "supplementalEventCount": 867,
+      "supplementalEventCount": 861,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -13454,17 +13454,6 @@
       "periodEnd": "2025-09-30",
       "netIncomeActual": 168285000.0,
       "revenueActual": 5017790000.0
-    },
-    {
-      "ticker": "SN",
-      "company": "샤크닌자",
-      "date": "2025-09-30",
-      "periodEnd": "2025-09-30",
-      "dateKind": "period-end",
-      "netIncomeActual": 188729000.0,
-      "status": "awaiting-results",
-      "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "SNA",
@@ -55558,30 +55547,6 @@
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals"
-    },
-    {
-      "ticker": "FWDI",
-      "company": "앞으로 산업 INC",
-      "date": "2026-12-11",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": 0.034,
-      "revenueEstimate": 13008396.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "KMTS",
-      "company": "케스트라 메디컬 테크놀로지스",
-      "date": "2026-12-11",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": -0.614,
-      "revenueEstimate": 32078275.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
     },
     {
       "ticker": "LEN",
@@ -121581,6 +121546,18 @@
       "year": 2027,
       "epsEstimate": 0.482,
       "revenueEstimate": 445990000.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "GENC",
+      "company": "GENCOR 산업 INC",
+      "date": "2027-06-10",
+      "quarter": 2,
+      "year": 2027,
+      "epsEstimate": 0.357,
+      "revenueEstimate": 41412000.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
