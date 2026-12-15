@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-15T10:28:52.826714+00:00",
+    "generatedAt": "2026-12-15T17:06:30.405571+00:00",
     "status": "ok",
     "from": "2026-10-31",
     "to": "2027-06-13",
-    "count": 9503,
+    "count": 9533,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
       "trackedUniverseCount": 605,
-      "supplementalTickerCount": 152,
-      "supplementalEventCount": 877,
+      "supplementalTickerCount": 151,
+      "supplementalEventCount": 855,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -7647,6 +7647,17 @@
       "revenueActual": 4095000000.0
     },
     {
+      "ticker": "ABSI",
+      "company": "ABSCI 주식회사",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -28706000.0,
+      "status": "awaiting-results",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals"
+    },
+    {
       "ticker": "ABT",
       "company": "애보트 래보라토리",
       "date": "2025-09-30",
@@ -8657,17 +8668,6 @@
       "periodEnd": "2025-09-30",
       "netIncomeActual": -30104000.0,
       "revenueActual": 169708000.0
-    },
-    {
-      "ticker": "BTSG",
-      "company": "브라이트스프링 헬스 서비스",
-      "date": "2025-09-30",
-      "periodEnd": "2025-09-30",
-      "dateKind": "period-end",
-      "netIncomeActual": 55836000.0,
-      "status": "awaiting-results",
-      "trackingTier": "popular-small-cap",
-      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "BX",
@@ -10349,17 +10349,6 @@
       "netIncomeActual": 599000000.0
     },
     {
-      "ticker": "FROG",
-      "company": "제이프로그",
-      "date": "2025-09-30",
-      "periodEnd": "2025-09-30",
-      "dateKind": "period-end",
-      "netIncomeActual": -16431000.0,
-      "status": "awaiting-results",
-      "trackingTier": "popular-small-cap",
-      "source": "Yahoo Finance quarterly fundamentals"
-    },
-    {
       "ticker": "FRT",
       "company": "페더럴 리얼티 인베스트먼트 트러스트",
       "date": "2025-09-30",
@@ -10925,17 +10914,6 @@
       "periodEnd": "2025-09-30",
       "netIncomeActual": 385000000.0,
       "revenueActual": 2089000000.0
-    },
-    {
-      "ticker": "HZN",
-      "company": "밝은 지평선 에너지",
-      "date": "2025-09-30",
-      "periodEnd": "2025-09-30",
-      "dateKind": "period-end",
-      "netIncomeActual": 24900000.0,
-      "status": "awaiting-results",
-      "trackingTier": "popular-small-cap",
-      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "IBKR",
@@ -13367,6 +13345,17 @@
       "netIncomeActual": 46652000.0
     },
     {
+      "ticker": "RYTM",
+      "company": "리듬 파머수티컬스",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -52904000.0,
+      "status": "awaiting-results",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals"
+    },
+    {
       "ticker": "SBAC",
       "company": "SBA 커뮤니케이션스",
       "date": "2025-09-30",
@@ -15749,6 +15738,19 @@
       "periodEnd": "2025-12-31",
       "netIncomeActual": 341000000.0,
       "revenueActual": 2778000000.0
+    },
+    {
+      "ticker": "ABSI",
+      "company": "ABSCI 주식회사",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -29562000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.2,
+      "epsEstimate": -0.1982
     },
     {
       "ticker": "ABT",
@@ -21831,6 +21833,19 @@
       "netIncomeActual": 98364000.0
     },
     {
+      "ticker": "RYTM",
+      "company": "리듬 파머수티컬스",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -47505000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.73,
+      "epsEstimate": -0.838
+    },
+    {
       "ticker": "SBAC",
       "company": "SBA 커뮤니케이션스",
       "date": "2025-12-31",
@@ -24344,6 +24359,19 @@
       "periodEnd": "2026-03-31",
       "netIncomeActual": 160000000.0,
       "revenueActual": 2678000000.0
+    },
+    {
+      "ticker": "ABSI",
+      "company": "ABSCI 주식회사",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -29599000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.19,
+      "epsEstimate": -0.2142
     },
     {
       "ticker": "ABT",
@@ -30428,6 +30456,19 @@
       "netIncomeActual": 40718000.0
     },
     {
+      "ticker": "RYTM",
+      "company": "리듬 파머수티컬스",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -55639000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.83,
+      "epsEstimate": -0.8697
+    },
+    {
       "ticker": "SBAC",
       "company": "SBA 커뮤니케이션스",
       "date": "2026-03-31",
@@ -32944,6 +32985,19 @@
       "revenueActual": 3608000000.0
     },
     {
+      "ticker": "ABSI",
+      "company": "ABSCI 주식회사",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -33210000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.21,
+      "epsEstimate": -0.2053
+    },
+    {
       "ticker": "ABT",
       "company": "애보트 래보라토리",
       "date": "2026-06-30",
@@ -34872,10 +34926,10 @@
       "epsEstimate": 0.6887,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 340000000.0
     },
     {
       "ticker": "DAL",
@@ -34913,10 +34967,10 @@
       "epsEstimate": 1.8127,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 143000000.0
     },
     {
       "ticker": "DDOG",
@@ -35157,10 +35211,10 @@
       "epsEstimate": 1.318,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 1092000000.0
     },
     {
       "ticker": "DVA",
@@ -35170,10 +35224,10 @@
       "epsEstimate": 3.9212,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 265397000.0
     },
     {
       "ticker": "DVN",
@@ -35281,10 +35335,10 @@
       "epsEstimate": 14.8252,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 559000000.0
     },
     {
       "ticker": "EIX",
@@ -35350,10 +35404,10 @@
       "epsEstimate": 1.6931,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 3,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 718000000.0
     },
     {
       "ticker": "EOG",
@@ -35363,10 +35417,10 @@
       "epsEstimate": 5.0287,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 2724000000.0
     },
     {
       "ticker": "EQIX",
@@ -36124,10 +36178,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 6628000000.0
     },
     {
       "ticker": "GWW",
@@ -38993,6 +39047,19 @@
       "periodEnd": "2026-06-30",
       "revenueActual": 729688000.0,
       "netIncomeActual": 51820000.0
+    },
+    {
+      "ticker": "RYTM",
+      "company": "리듬 파머수티컬스",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -49298000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.73,
+      "epsEstimate": -0.8376
     },
     {
       "ticker": "SBAC",
@@ -48201,6 +48268,19 @@
       "revenueActual": 4869000000.0
     },
     {
+      "ticker": "ABSI",
+      "company": "ABSCI 주식회사",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -33300000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.19,
+      "epsEstimate": -0.2055
+    },
+    {
       "ticker": "ABT",
       "company": "애보트 래보라토리",
       "date": "2026-09-30",
@@ -54149,6 +54229,19 @@
       "periodEnd": "2026-09-30",
       "revenueActual": 728899000.0,
       "netIncomeActual": 62299000.0
+    },
+    {
+      "ticker": "RYTM",
+      "company": "리듬 파머수티컬스",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -41369000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.61,
+      "epsEstimate": -0.7242
     },
     {
       "ticker": "SBAC",
@@ -115259,7 +115352,7 @@
       "epsEstimate": -0.3338,
       "revenueEstimate": 8232083.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -115756,6 +115849,18 @@
       "year": 2027,
       "epsEstimate": -0.1666,
       "revenueEstimate": 9860003.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "COOK",
+      "company": "트레이거",
+      "date": "2027-05-10",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": 1.598,
+      "revenueEstimate": 107291250.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -117587,6 +117692,18 @@
       "source": "Finnhub Earnings Calendar"
     },
     {
+      "ticker": "BTGO",
+      "company": "비트고 홀딩스 INC 클래스 A",
+      "date": "2027-05-11",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": -0.0571,
+      "revenueEstimate": 50030775.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
       "ticker": "CMDB",
       "company": "COSTAMARE 벌커스 홀딩스 LTD",
       "date": "2027-05-11",
@@ -117710,6 +117827,18 @@
       "year": 2027,
       "epsEstimate": 0.4995,
       "revenueEstimate": 568116516.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "FATE",
+      "company": "FATE THERAPEUTICS INC",
+      "date": "2027-05-11",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": -0.2629,
+      "revenueEstimate": 364282.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -117889,6 +118018,16 @@
       "year": 2027,
       "epsEstimate": 1.3602,
       "revenueEstimate": 354623695.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "PDSB",
+      "company": "PDS 생명공학 주식회사",
+      "date": "2027-05-11",
+      "quarter": 1,
+      "year": 2027,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -118156,6 +118295,16 @@
       "source": "Finnhub Earnings Calendar"
     },
     {
+      "ticker": "ANNA",
+      "company": "ALEANNA INC 클래스 A",
+      "date": "2027-05-12",
+      "quarter": 1,
+      "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
       "ticker": "ASST",
       "company": "STRIVE INC 클래스 A",
       "date": "2027-05-12",
@@ -118259,7 +118408,7 @@
       "epsEstimate": -0.1122,
       "revenueEstimate": 19515660.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118345,6 +118494,16 @@
       "source": "Finnhub Earnings Calendar"
     },
     {
+      "ticker": "CUE",
+      "company": "큐 바이오파마",
+      "date": "2027-05-12",
+      "quarter": 1,
+      "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
       "ticker": "CURI",
       "company": "CURIOSITYSTREAM INC 클래스 A",
       "date": "2027-05-12",
@@ -118364,6 +118523,18 @@
       "year": 2027,
       "epsEstimate": -0.1288,
       "revenueEstimate": 3961380.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "CYPH",
+      "company": "사이퍼펑크 테크놀로지스 INC",
+      "date": "2027-05-12",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": 1.02,
+      "revenueEstimate": 38046000.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -118551,6 +118722,18 @@
       "year": 2027,
       "epsEstimate": 0.303,
       "revenueEstimate": 12019000.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "IMSR",
+      "company": "지상 에너지 INC",
+      "date": "2027-05-12",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": -0.1652,
+      "revenueEstimate": 0.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -118784,6 +118967,42 @@
       "source": "Finnhub Earnings Calendar"
     },
     {
+      "ticker": "PED",
+      "company": "페데브코(주)",
+      "date": "2027-05-12",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": 0.2879,
+      "revenueEstimate": 34542000.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "PYXS",
+      "company": "픽시스 온콜로지 INC",
+      "date": "2027-05-12",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": -0.202,
+      "revenueEstimate": 0.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "RCEL",
+      "company": "아비타메디칼(주)",
+      "date": "2027-05-12",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": -0.1938,
+      "revenueEstimate": 25023996.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
       "ticker": "RCMT",
       "company": "RCM 기술 INC",
       "date": "2027-05-12",
@@ -118915,6 +119134,16 @@
     {
       "ticker": "SVIA",
       "company": "실비아 INC",
+      "date": "2027-05-12",
+      "quarter": 1,
+      "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "SWRD",
+      "company": "스튜어드 INC",
       "date": "2027-05-12",
       "quarter": 1,
       "year": 2027,
@@ -119075,8 +119304,40 @@
       "source": "Finnhub Earnings Calendar"
     },
     {
+      "ticker": "FIRY",
+      "company": "FIRY INC 클래스 A",
+      "date": "2027-05-13",
+      "quarter": 1,
+      "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "FTH",
+      "company": "FAETH THERAPEUTICS INC",
+      "date": "2027-05-13",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": -0.8195,
+      "revenueEstimate": 0.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
       "ticker": "GALT",
       "company": "갈렉틴 테라퓨틱스 INC",
+      "date": "2027-05-13",
+      "quarter": 1,
+      "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "INDP",
+      "company": "INDAPTUS THERAPEUTICS INC",
       "date": "2027-05-13",
       "quarter": 1,
       "year": 2027,
@@ -119103,7 +119364,7 @@
       "epsEstimate": -0.1496,
       "revenueEstimate": 109650.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119181,6 +119442,18 @@
       "date": "2027-05-13",
       "quarter": 1,
       "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "YARW",
+      "company": "야로우 생명과학",
+      "date": "2027-05-13",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": -0.9741,
+      "revenueEstimate": 0.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -119375,11 +119648,35 @@
       "source": "Finnhub Earnings Calendar"
     },
     {
+      "ticker": "MOVE",
+      "company": "(주)코벡스",
+      "date": "2027-05-17",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": -0.2142,
+      "revenueEstimate": 10534560.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
       "ticker": "ORMP",
       "company": "오라메드 파마슈티컬즈 INC",
       "date": "2027-05-17",
       "quarter": 1,
       "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "RRGB",
+      "company": "레드 로빈 고메 버거 INC",
+      "date": "2027-05-17",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": -0.051,
+      "revenueEstimate": 251226000.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -119901,6 +120198,17 @@
       "year": 2028,
       "epsEstimate": 1.2704,
       "revenueEstimate": 6269911511.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "OPI",
+      "company": "사무실 부동산 소득 신탁 COM",
+      "date": "2027-05-20",
+      "hour": "amc",
+      "quarter": 4,
+      "year": 2026,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -120625,7 +120933,7 @@
       "epsEstimate": -0.4223,
       "revenueEstimate": 1294497300.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121041,7 +121349,7 @@
       "epsEstimate": 3.4003,
       "revenueEstimate": 362879536.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121282,7 +121590,7 @@
       "epsEstimate": 0.9875,
       "revenueEstimate": 1514725704.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121346,6 +121654,18 @@
       "source": "Finnhub Earnings Calendar"
     },
     {
+      "ticker": "DLTH",
+      "company": "덜루스 홀딩스 INC 클래스 B",
+      "date": "2027-06-07",
+      "quarter": 1,
+      "year": 2028,
+      "epsEstimate": -0.0918,
+      "revenueEstimate": 102091800.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
       "ticker": "FCEL",
       "company": "퓨얼셀 에너지 INC",
       "date": "2027-06-07",
@@ -121366,6 +121686,18 @@
       "year": 2027,
       "epsEstimate": 0.509,
       "revenueEstimate": 83421667.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "GLOO",
+      "company": "글루홀딩스 ORS 클래스 A",
+      "date": "2027-06-07",
+      "quarter": 1,
+      "year": 2028,
+      "epsEstimate": -0.1061,
+      "revenueEstimate": 58665708.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
@@ -121644,6 +121976,18 @@
       "source": "Finnhub Earnings Calendar"
     },
     {
+      "ticker": "HOFT",
+      "company": "후커 가구 공사",
+      "date": "2027-06-09",
+      "quarter": 1,
+      "year": 2028,
+      "epsEstimate": 0.2193,
+      "revenueEstimate": 78399750.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
       "ticker": "LEN",
       "company": "레나 Class A",
       "date": "2027-06-09",
@@ -121699,6 +122043,16 @@
       "year": 2027,
       "epsEstimate": 0.482,
       "revenueEstimate": 445990000.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "VRA",
+      "company": "베라 브래들리 INC",
+      "date": "2027-06-09",
+      "quarter": 1,
+      "year": 2028,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
