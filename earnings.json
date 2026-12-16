@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-15T17:17:59.174716+00:00",
+    "generatedAt": "2026-12-16T06:15:24.500402+00:00",
     "status": "ok",
-    "from": "2026-10-31",
-    "to": "2027-06-13",
-    "count": 9533,
+    "from": "2026-11-01",
+    "to": "2027-06-14",
+    "count": 9527,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
       "trackedUniverseCount": 605,
-      "supplementalTickerCount": 151,
-      "supplementalEventCount": 864,
+      "supplementalTickerCount": 153,
+      "supplementalEventCount": 858,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -7645,17 +7645,6 @@
       "periodEnd": "2025-09-30",
       "netIncomeActual": 1374000000.0,
       "revenueActual": 4095000000.0
-    },
-    {
-      "ticker": "ABSI",
-      "company": "ABSCI 주식회사",
-      "date": "2025-09-30",
-      "periodEnd": "2025-09-30",
-      "dateKind": "period-end",
-      "netIncomeActual": -28706000.0,
-      "status": "awaiting-results",
-      "trackingTier": "popular-small-cap",
-      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "ABT",
@@ -35499,10 +35488,10 @@
       "epsEstimate": 3.1015,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 821000000.0
     },
     {
       "ticker": "ETR",
@@ -36177,10 +36166,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 6628000000.0
     },
     {
       "ticker": "GWW",
@@ -51265,7 +51254,7 @@
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals",
       "epsActual": 0.74,
-      "epsEstimate": 0.7265
+      "epsEstimate": 0.7236
     },
     {
       "ticker": "GEV",
@@ -55836,105 +55825,6 @@
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals"
-    },
-    {
-      "ticker": "ABM",
-      "company": "ABM 인더스트리즈",
-      "date": "2026-12-15",
-      "hour": "bmo",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": 1.2611,
-      "revenueEstimate": 2391596745.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "EPAC",
-      "company": "에너팩 툴 그룹",
-      "date": "2026-12-15",
-      "quarter": 1,
-      "year": 2027,
-      "epsEstimate": 0.4233,
-      "revenueEstimate": 154438200.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "GIS",
-      "company": "제너럴 밀즈",
-      "date": "2026-12-15",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 0.9954,
-      "revenueEstimate": 4844802774.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "JBL",
-      "company": "자빌",
-      "date": "2026-12-15",
-      "quarter": 1,
-      "year": 2027,
-      "epsEstimate": 3.6209,
-      "revenueEstimate": 9980665470.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "MLKN",
-      "company": "밀러놀 INC",
-      "date": "2026-12-15",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 0.5075,
-      "revenueEstimate": 1035402000.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "MU",
-      "company": "마이크론 테크놀로지",
-      "date": "2026-12-15",
-      "hour": "amc",
-      "quarter": 1,
-      "year": 2027,
-      "epsEstimate": 35.8939,
-      "revenueEstimate": 58174349148.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "TTC",
-      "company": "토로",
-      "date": "2026-12-15",
-      "hour": "amc",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": 0.9744,
-      "revenueEstimate": 1119746600.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "WS",
-      "company": "워싱턴 스틸 INC",
-      "date": "2026-12-15",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 0.4944,
-      "revenueEstimate": 997143000.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
     },
     {
       "ticker": "ACN",
@@ -115351,7 +115241,7 @@
       "epsEstimate": -0.3338,
       "revenueEstimate": 8232083.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118312,7 +118202,7 @@
       "epsEstimate": 1.428,
       "revenueEstimate": 2448000.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118758,7 +118648,7 @@
       "epsEstimate": -0.0663,
       "revenueEstimate": 12382392.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119363,7 +119253,7 @@
       "epsEstimate": -0.1496,
       "revenueEstimate": 109650.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119930,7 +119820,7 @@
       "epsEstimate": 1.395,
       "revenueEstimate": 1606716240.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121348,7 +121238,7 @@
       "epsEstimate": 3.4003,
       "revenueEstimate": 362879536.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -122064,6 +121954,43 @@
       "year": 2027,
       "epsEstimate": 0.357,
       "revenueEstimate": 41412000.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "AIOT",
+      "company": "파워플릿 INC",
+      "date": "2027-06-14",
+      "quarter": 4,
+      "year": 2027,
+      "epsEstimate": 0.0184,
+      "revenueEstimate": 125999722.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "LZB",
+      "company": "LA-Z-BOY INC",
+      "date": "2027-06-14",
+      "hour": "amc",
+      "quarter": 4,
+      "year": 2027,
+      "epsEstimate": 0.8888,
+      "revenueEstimate": 562772000.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "PLAY",
+      "company": "데이브 앤 버스터즈 엔터테인먼트 INC",
+      "date": "2027-06-14",
+      "quarter": 1,
+      "year": 2028,
+      "epsEstimate": 0.3142,
+      "revenueEstimate": 588134550.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
