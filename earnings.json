@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-16T10:27:06.646705+00:00",
+    "generatedAt": "2026-12-16T21:31:52.968824+00:00",
     "status": "ok",
     "from": "2026-11-01",
     "to": "2027-06-14",
-    "count": 9527,
+    "count": 9531,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
       "trackedUniverseCount": 605,
-      "supplementalTickerCount": 153,
-      "supplementalEventCount": 858,
+      "supplementalTickerCount": 154,
+      "supplementalEventCount": 879,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -12932,6 +12932,17 @@
       "revenueActual": 2239000000.0
     },
     {
+      "ticker": "PRAX",
+      "company": "프락시스 프리시젼 메디신",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -73934000.0,
+      "status": "awaiting-results",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals"
+    },
+    {
       "ticker": "PRU",
       "company": "푸르덴셜 파이낸셜",
       "date": "2025-09-30",
@@ -13332,17 +13343,6 @@
       "periodEnd": "2025-09-30",
       "revenueActual": 698949000.0,
       "netIncomeActual": 46652000.0
-    },
-    {
-      "ticker": "RYTM",
-      "company": "리듬 파머수티컬스",
-      "date": "2025-09-30",
-      "periodEnd": "2025-09-30",
-      "dateKind": "period-end",
-      "netIncomeActual": -52904000.0,
-      "status": "awaiting-results",
-      "trackingTier": "popular-small-cap",
-      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "SBAC",
@@ -21416,6 +21416,19 @@
       "periodEnd": "2025-12-31",
       "netIncomeActual": 266000000.0,
       "revenueActual": 2274000000.0
+    },
+    {
+      "ticker": "PRAX",
+      "company": "프락시스 프리시젼 메디신",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -88911000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -3.5,
+      "epsEstimate": -3.1625
     },
     {
       "ticker": "PRU",
@@ -30040,6 +30053,19 @@
       "revenueActual": 2774000000.0
     },
     {
+      "ticker": "PRAX",
+      "company": "프락시스 프리시젼 메디신",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -92561000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -3.2,
+      "epsEstimate": -3.5815
+    },
+    {
       "ticker": "PRU",
       "company": "푸르덴셜 파이낸셜",
       "date": "2026-03-31",
@@ -35488,10 +35514,10 @@
       "epsEstimate": 3.1015,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals",
-      "dateKind": "period-end",
-      "periodEnd": "2026-06-30",
-      "netIncomeActual": 821000000.0
+      "source": "Finnhub Company Earnings",
+      "dateKind": "provider-period",
+      "quarter": 2,
+      "year": 2026
     },
     {
       "ticker": "ETR",
@@ -36166,10 +36192,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals",
-      "dateKind": "period-end",
-      "periodEnd": "2026-06-30",
-      "netIncomeActual": 6628000000.0
+      "source": "Finnhub Company Earnings",
+      "dateKind": "provider-period",
+      "quarter": 2,
+      "year": 2026
     },
     {
       "ticker": "GWW",
@@ -38631,6 +38657,19 @@
       "periodEnd": "2026-06-30",
       "netIncomeActual": 230000000.0,
       "revenueActual": 2111000000.0
+    },
+    {
+      "ticker": "PRAX",
+      "company": "프락시스 프리시젼 메디신",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -83720000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -2.87,
+      "epsEstimate": -3.7339
     },
     {
       "ticker": "PRU",
@@ -53828,6 +53867,19 @@
       "source": "Yahoo Finance quarterly fundamentals",
       "epsActual": 0.54,
       "epsEstimate": 0.5368
+    },
+    {
+      "ticker": "PRAX",
+      "company": "프락시스 프리시젼 메디신",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -94234000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -3.23,
+      "epsEstimate": -3.8509
     },
     {
       "ticker": "PRU",
@@ -118202,7 +118254,7 @@
       "epsEstimate": 1.428,
       "revenueEstimate": 2448000.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118648,7 +118700,7 @@
       "epsEstimate": -0.0663,
       "revenueEstimate": 12382392.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119400,7 +119452,7 @@
       "epsEstimate": -0.0076,
       "revenueEstimate": 104939505.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119820,7 +119872,7 @@
       "epsEstimate": 1.395,
       "revenueEstimate": 1606716240.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120136,7 +120188,7 @@
       "epsEstimate": 0.3839,
       "revenueEstimate": 340457001.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120655,7 +120707,7 @@
       "epsEstimate": -0.1591,
       "revenueEstimate": 3023307063.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121035,7 +121087,7 @@
       "epsEstimate": 0.7002,
       "revenueEstimate": 1681547183.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
