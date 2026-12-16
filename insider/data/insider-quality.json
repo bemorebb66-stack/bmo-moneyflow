@@ -2,6 +2,8 @@
   "status": "passed",
   "fatalErrors": [],
   "reviewWarnings": [
+    "AMENDMENT_TRANSACTION_NOT_FOUND",
+    "AMENDMENT_UNRESOLVED_ORIGINAL",
     "INVALID_PRICE",
     "INVALID_SHARES",
     "MARKET_PRICE_EXTREME",
@@ -9,13 +11,13 @@
     "SOURCE_REFETCH_FAILED",
     "TRANSACTION_AFTER_FILING"
   ],
-  "acceptedCount": 19497,
-  "pendingCount": 615,
-  "pendingRate": 0.016742,
-  "candidateCount": 36735,
-  "uniqueAccessionCount": 15520,
-  "marketEligibleCount": 36734,
-  "marketVerifiedCount": 36005,
-  "marketCoverage": 0.9801546251429194,
-  "dataSha256": "f1e51d10f308c2d711f3c9a23d859d0d8932933a4afe947dabaeb4492f67837a"
+  "acceptedCount": 18880,
+  "pendingCount": 601,
+  "pendingRate": 0.017112,
+  "candidateCount": 35122,
+  "uniqueAccessionCount": 15021,
+  "marketEligibleCount": 35114,
+  "marketVerifiedCount": 34498,
+  "marketCoverage": 0.9824571396024377,
+  "dataSha256": "4e81ec1a882f135445193de5e0834b5207fb4b877ae2a3817f980663a5b697dc"
 }
