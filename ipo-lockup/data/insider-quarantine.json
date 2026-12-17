@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-16T15:41:45.054594+00:00",
-    "count": 601
+    "generatedAt": "2026-12-17T10:58:43.733051+00:00",
+    "count": 616
   },
   "pendingTrades": [
     {
@@ -2778,6 +2778,33 @@
           "severity": "review",
           "marketLow": "359.3900146484375",
           "marketHigh": "378.1600036621094"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_REVIEW",
+      "severity": "review"
+    },
+    {
+      "ticker": "BH",
+      "company": "Biglari Holdings Inc.",
+      "filer": "BIGLARI, SARDAR",
+      "role": "Chairman and CEO",
+      "txType": "매수",
+      "shares": 2000,
+      "price": 1991,
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-15",
+      "accession": "0000921895-26-003344",
+      "sourceAccessions": [
+        "0000921895-26-003344"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1334429/000092189526003344/form408106003_12152026.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_REVIEW",
+          "severity": "review",
+          "marketLow": "396.3900146484375",
+          "marketHigh": "417.69000244140625"
         }
       ],
       "reasonCode": "MARKET_PRICE_REVIEW",
@@ -9371,6 +9398,87 @@
       "severity": "critical"
     },
     {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 28505,
+      "price": 1.2938,
+      "txDate": "2026-09-14",
+      "filedDate": "2026-09-16",
+      "accession": "0001940272-26-000021",
+      "sourceAccessions": [
+        "0001940272-26-000021"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "12.699999809265137",
+          "marketHigh": "13.199999809265137"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 54256,
+      "price": 1.2984,
+      "txDate": "2026-09-15",
+      "filedDate": "2026-09-16",
+      "accession": "0001940272-26-000021",
+      "sourceAccessions": [
+        "0001940272-26-000021"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "12.5",
+          "marketHigh": "13.100000381469727"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 8340,
+      "price": 1.289,
+      "txDate": "2026-09-16",
+      "filedDate": "2026-09-16",
+      "accession": "0001940272-26-000021",
+      "sourceAccessions": [
+        "0001940272-26-000021"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "12.600000381469727",
+          "marketHigh": "13.100000381469727"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
       "ticker": "TSM",
       "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
       "filer": "Yuan Lipen",
@@ -11073,6 +11181,33 @@
       "severity": "critical"
     },
     {
+      "ticker": "BHR",
+      "company": "Braemar Hotels & Resorts Inc.",
+      "filer": "Haggerty Stephen G",
+      "role": "이사",
+      "txType": "매수",
+      "shares": 1000,
+      "price": 17.68,
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-15",
+      "accession": "0001104659-26-137336",
+      "sourceAccessions": [
+        "0001104659-26-137336"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926137336/tm2632002-1_4seq1.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "1.6100000143051147",
+          "marketHigh": "1.7699999809265137"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
       "ticker": "PCMC",
       "company": "PUBLIC CO MANAGEMENT CORP",
       "filer": "REPOSITORY SERVICES LLC",
@@ -12241,7 +12376,7 @@
         {
           "code": "MARKET_PRICE_EXTREME",
           "severity": "critical",
-          "marketLow": "84.66000366210938",
+          "marketLow": "84.76000213623047",
           "marketHigh": "86.125"
         }
       ],
@@ -12459,6 +12594,87 @@
           "severity": "critical",
           "marketLow": "10.850000381469727",
           "marketHigh": "11.369999885559082"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 16431,
+      "price": 1.3298,
+      "txDate": "2026-10-01",
+      "filedDate": "2026-10-05",
+      "accession": "0001940272-26-000022",
+      "sourceAccessions": [
+        "0001940272-26-000022"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.199999809265137",
+          "marketHigh": "13.699999809265137"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 8307,
+      "price": 1.33,
+      "txDate": "2026-10-02",
+      "filedDate": "2026-10-05",
+      "accession": "0001940272-26-000022",
+      "sourceAccessions": [
+        "0001940272-26-000022"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.300000190734863",
+          "marketHigh": "13.850000381469727"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 18182,
+      "price": 1.33,
+      "txDate": "2026-10-05",
+      "filedDate": "2026-10-05",
+      "accession": "0001940272-26-000022",
+      "sourceAccessions": [
+        "0001940272-26-000022"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.300000190734863",
+          "marketHigh": "13.899999618530273"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -14842,6 +15058,87 @@
       "severity": "review"
     },
     {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 5601,
+      "price": 1.3277,
+      "txDate": "2026-10-06",
+      "filedDate": "2026-10-08",
+      "accession": "0001940272-26-000023",
+      "sourceAccessions": [
+        "0001940272-26-000023"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.199999809265137",
+          "marketHigh": "13.800000190734863"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 3046,
+      "price": 1.33,
+      "txDate": "2026-10-07",
+      "filedDate": "2026-10-08",
+      "accession": "0001940272-26-000023",
+      "sourceAccessions": [
+        "0001940272-26-000023"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.300000190734863",
+          "marketHigh": "13.5"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 2256,
+      "price": 1.3283,
+      "txDate": "2026-10-08",
+      "filedDate": "2026-10-08",
+      "accession": "0001940272-26-000023",
+      "sourceAccessions": [
+        "0001940272-26-000023"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.199999809265137",
+          "marketHigh": "13.550000190734863"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
       "ticker": "VTMX",
       "company": "Vesta Real Estate Corporation, S.A.B. de C.V.",
       "filer": "Berho Carranza Diego",
@@ -15218,6 +15515,87 @@
       ],
       "reasonCode": "MARKET_PRICE_REVIEW",
       "severity": "review"
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 564,
+      "price": 1.33,
+      "txDate": "2026-10-13",
+      "filedDate": "2026-10-15",
+      "accession": "0001940272-26-000025",
+      "sourceAccessions": [
+        "0001940272-26-000025"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.300000190734863",
+          "marketHigh": "13.649999618530273"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 8021,
+      "price": 1.33,
+      "txDate": "2026-10-14",
+      "filedDate": "2026-10-15",
+      "accession": "0001940272-26-000025",
+      "sourceAccessions": [
+        "0001940272-26-000025"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.100000381469727",
+          "marketHigh": "13.600000381469727"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "INM",
+      "company": "InMed Pharmaceuticals Inc.",
+      "filer": "ADAR1 Capital Management, LLC",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 984,
+      "price": 1.3219,
+      "txDate": "2026-10-15",
+      "filedDate": "2026-10-15",
+      "accession": "0001940272-26-000025",
+      "sourceAccessions": [
+        "0001940272-26-000025"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.100000381469727",
+          "marketHigh": "13.399999618530273"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "TIMB",
@@ -15677,6 +16055,33 @@
       ],
       "reasonCode": "MARKET_PRICE_REVIEW",
       "severity": "review"
+    },
+    {
+      "ticker": "VNET",
+      "company": "VNET Group, Inc.",
+      "filer": "Shao Sean",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 81252,
+      "price": 0.3334,
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-15",
+      "accession": "0001104659-26-137211",
+      "sourceAccessions": [
+        "0001104659-26-137211"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1432657/000110465926137211/tm2631973-1_4seq1.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "1.9500000476837158",
+          "marketHigh": "2.0899999141693115"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "LFT",
@@ -16192,24 +16597,24 @@
       "severity": "critical"
     },
     {
-      "ticker": "HGBL",
-      "company": "Heritage Global Inc.",
-      "filer": "Burnham William L",
-      "role": "이사",
+      "ticker": "LBTY",
+      "company": "Liberty Global Ltd.",
+      "filer": "Fries Michael T",
+      "role": "CEO",
       "txType": "매수",
-      "shares": 600000,
-      "price": 1.33,
-      "txDate": "2026-09-25",
-      "filedDate": "2026-09-29",
-      "accession": "0001193125-26-407271",
+      "shares": 220000,
+      "price": 9.37,
+      "txDate": "2026-11-04",
+      "filedDate": "2026-11-05",
+      "accession": "0001058725-26-000011",
       "sourceAccessions": [
         null
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1248150/000119312526407271/ownership.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1058725/000105872526000011/wk-form4_1793888402.xml",
       "qualityStatus": "pending",
       "reasonCode": "SOURCE_REFETCH_FAILED",
       "severity": "critical",
-      "error": "504 Server Error: Gateway Time-out for url: https://www.sec.gov/Archives/edgar/data/1248150/000119312526407271/ownership.xml?output=1"
+      "error": "504 Server Error: Gateway Time-out for url: https://www.sec.gov/Archives/edgar/data/1058725/000105872526000011/wk-form4_1793888402.xml?output=1"
     },
     {
       "ticker": "BSBR",
