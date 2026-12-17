@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-16T21:31:52.968824+00:00",
+    "generatedAt": "2026-12-17T03:32:47.737620+00:00",
     "status": "ok",
-    "from": "2026-11-01",
-    "to": "2027-06-14",
-    "count": 9531,
+    "from": "2026-11-02",
+    "to": "2027-06-15",
+    "count": 9520,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
       "trackedUniverseCount": 605,
-      "supplementalTickerCount": 154,
-      "supplementalEventCount": 879,
+      "supplementalTickerCount": 150,
+      "supplementalEventCount": 859,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -12930,17 +12930,6 @@
       "periodEnd": "2025-09-30",
       "netIncomeActual": 318000000.0,
       "revenueActual": 2239000000.0
-    },
-    {
-      "ticker": "PRAX",
-      "company": "프락시스 프리시젼 메디신",
-      "date": "2025-09-30",
-      "periodEnd": "2025-09-30",
-      "dateKind": "period-end",
-      "netIncomeActual": -73934000.0,
-      "status": "awaiting-results",
-      "trackingTier": "popular-small-cap",
-      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "PRU",
@@ -36784,11 +36773,10 @@
       "epsEstimate": 3.8652,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals",
-      "dateKind": "period-end",
-      "periodEnd": "2026-06-30",
-      "revenueActual": 1675943000.0,
-      "netIncomeActual": 275498000.0
+      "source": "Finnhub Company Earnings",
+      "dateKind": "provider-period",
+      "quarter": 2,
+      "year": 2026
     },
     {
       "ticker": "ITW",
@@ -55877,177 +55865,6 @@
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals"
-    },
-    {
-      "ticker": "ACN",
-      "company": "액센추어",
-      "date": "2026-12-16",
-      "quarter": 1,
-      "year": 2027,
-      "epsEstimate": 4.0288,
-      "revenueEstimate": 19589688441.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "AVO",
-      "company": "미션 프로듀스 INC",
-      "date": "2026-12-16",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": 0.3459,
-      "revenueEstimate": 443794000.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "BIRK",
-      "company": "버컨스톡 홀딩",
-      "date": "2026-12-16",
-      "hour": "bmo",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": 0.4961,
-      "revenueEstimate": 614194560.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "CTAS",
-      "company": "신타스",
-      "date": "2026-12-16",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 1.38,
-      "revenueEstimate": 3080536884.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "DRI",
-      "company": "다든 레스토랑",
-      "date": "2026-12-16",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 2.3145,
-      "revenueEstimate": 3299497199.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "FCEL",
-      "company": "퓨얼셀 에너지 INC",
-      "date": "2026-12-16",
-      "hour": "amc",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": -0.4191,
-      "revenueEstimate": 50797275.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "FDS",
-      "company": "팩트셋 리서치 시스템즈",
-      "date": "2026-12-16",
-      "quarter": 1,
-      "year": 2027,
-      "epsEstimate": 4.9714,
-      "revenueEstimate": 649317587.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "FDX",
-      "company": "페덱스",
-      "date": "2026-12-16",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 5.2957,
-      "revenueEstimate": 24149157570.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "HEI",
-      "company": "헤이코",
-      "date": "2026-12-16",
-      "hour": "amc",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": 1.5934,
-      "revenueEstimate": 1403782112.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "ISSC",
-      "company": "혁신적인 솔루션 및 지원 I",
-      "date": "2026-12-16",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": 0.2312,
-      "revenueEstimate": 25750236.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "KMX",
-      "company": "카맥스",
-      "date": "2026-12-16",
-      "quarter": 3,
-      "year": 2027,
-      "epsEstimate": 0.4126,
-      "revenueEstimate": 6151406555.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "NKE",
-      "company": "나이키",
-      "date": "2026-12-16",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 0.5455,
-      "revenueEstimate": 12025004490.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "NNE",
-      "company": "나노원자력에너지(주)",
-      "date": "2026-12-16",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": -0.3203,
-      "revenueEstimate": 740663.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "SCHL",
-      "company": "스콜라스틱 코퍼레이션",
-      "date": "2026-12-16",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 3.8046,
-      "revenueEstimate": 572028750.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
     },
     {
       "ticker": "CAG",
@@ -118254,7 +118071,7 @@
       "epsEstimate": 1.428,
       "revenueEstimate": 2448000.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118700,7 +118517,7 @@
       "epsEstimate": -0.0663,
       "revenueEstimate": 12382392.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119872,7 +119689,7 @@
       "epsEstimate": 1.395,
       "revenueEstimate": 1606716240.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120188,7 +120005,7 @@
       "epsEstimate": 0.3839,
       "revenueEstimate": 340457001.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120707,7 +120524,7 @@
       "epsEstimate": -0.1591,
       "revenueEstimate": 3023307063.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -122043,6 +121860,54 @@
       "year": 2028,
       "epsEstimate": 0.3142,
       "revenueEstimate": 588134550.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "JBL",
+      "company": "자빌",
+      "date": "2027-06-15",
+      "quarter": 3,
+      "year": 2027,
+      "epsEstimate": 4.5966,
+      "revenueEstimate": 11289256193.0,
+      "status": "scheduled",
+      "trackingTier": "core-index",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "KMX",
+      "company": "카맥스",
+      "date": "2027-06-15",
+      "quarter": 1,
+      "year": 2028,
+      "epsEstimate": 1.4066,
+      "revenueEstimate": 8549097025.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "SB",
+      "company": "세이프 벌커스 INC",
+      "date": "2027-06-15",
+      "quarter": 1,
+      "year": 2027,
+      "epsEstimate": 0.1888,
+      "revenueEstimate": 78692000.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "SWBI",
+      "company": "스미스 웨슨 브랜드 INC",
+      "date": "2027-06-15",
+      "quarter": 4,
+      "year": 2027,
+      "epsEstimate": 0.3417,
+      "revenueEstimate": 225211410.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"

@@ -1,11 +1,11 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-16T17:29:39+00:00",
+  "updated_at": "2026-12-17T03:39:01+00:00",
   "first_date": "2026-03-10",
   "last_date": "2026-12-16",
   "snapshot_count": 191,
-  "revision_count": 156,
-  "selectable_revision_count": 155,
+  "revision_count": 157,
+  "selectable_revision_count": 156,
   "first_selectable_date": "2026-07-29",
   "last_selectable_date": "2026-12-16",
   "dates": [
@@ -2222,6 +2222,19 @@
       "replay_rule_version": "bvt-replay/2.0.0",
       "calendar_version": "XNYS-regular/2026.2",
       "path": "revisions/2026-12-15/f44b44c39ef8836c620efb0f760d3fd0e5a54279a5ccfa044259b093c3894bbb.json",
+      "selectable": true
+    },
+    {
+      "trading_date": "2026-12-16",
+      "available_at": "2026-12-17T03:39:01+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:43b01634c8c7415aac9d8703aeef06e1505a22a7376e215f16cc7c1fa92080ff",
+      "file_hash": "sha256:9785882a2a30183fb8c32d001df8b43322d283d8d19e302e6de5a6bf2dd1b25c",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-12-16/43b01634c8c7415aac9d8703aeef06e1505a22a7376e215f16cc7c1fa92080ff.json",
       "selectable": true
     },
     {
