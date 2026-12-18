@@ -1,10 +1,10 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-17T18:11:58.730934+00:00",
+    "generatedAt": "2026-12-18T02:46:31.317255+00:00",
     "status": "ok",
-    "from": "2026-11-02",
-    "to": "2027-06-15",
+    "from": "2026-11-03",
+    "to": "2027-06-16",
     "count": 9520,
     "coverage": {
       "coreIndices": [
@@ -12,8 +12,8 @@
         "S&P 500"
       ],
       "trackedUniverseCount": 605,
-      "supplementalTickerCount": 150,
-      "supplementalEventCount": 857,
+      "supplementalTickerCount": 145,
+      "supplementalEventCount": 837,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -36181,10 +36181,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Yahoo Finance quarterly fundamentals",
-      "dateKind": "period-end",
-      "periodEnd": "2026-06-30",
-      "netIncomeActual": 6628000000.0
+      "source": "Finnhub Company Earnings",
+      "dateKind": "provider-period",
+      "quarter": 2,
+      "year": 2026
     },
     {
       "ticker": "GWW",
@@ -55865,42 +55865,6 @@
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals"
-    },
-    {
-      "ticker": "CAG",
-      "company": "콘아그라 브랜즈",
-      "date": "2026-12-17",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 0.4126,
-      "revenueEstimate": 2976651062.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "LW",
-      "company": "램 웨스턴 홀딩스",
-      "date": "2026-12-17",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 0.7957,
-      "revenueEstimate": 1665406546.0,
-      "status": "scheduled",
-      "trackingTier": "calendar",
-      "source": "Finnhub Earnings Calendar"
-    },
-    {
-      "ticker": "PAYX",
-      "company": "페이첵스",
-      "date": "2026-12-17",
-      "quarter": 2,
-      "year": 2027,
-      "epsEstimate": 1.3905,
-      "revenueEstimate": 1670607683.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
     },
     {
       "ticker": "CCL",
@@ -121908,6 +121872,43 @@
       "year": 2027,
       "epsEstimate": 0.3417,
       "revenueEstimate": 225211410.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "ACN",
+      "company": "액센추어",
+      "date": "2027-06-16",
+      "quarter": 3,
+      "year": 2027,
+      "epsEstimate": 4.0377,
+      "revenueEstimate": 19839860684.0,
+      "status": "scheduled",
+      "trackingTier": "core-index",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "KR",
+      "company": "크로거",
+      "date": "2027-06-16",
+      "quarter": 1,
+      "year": 2028,
+      "epsEstimate": 1.7243,
+      "revenueEstimate": 47713305136.0,
+      "status": "scheduled",
+      "trackingTier": "core-index",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "WLY",
+      "company": "존 윌리 앤 손 Class A",
+      "date": "2027-06-16",
+      "hour": "amc",
+      "quarter": 4,
+      "year": 2027,
+      "epsEstimate": 1.7776,
+      "revenueEstimate": 480457000.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
