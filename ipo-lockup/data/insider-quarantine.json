@@ -1,7 +1,7 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T10:58:43.733051+00:00",
-    "count": 616
+    "generatedAt": "2026-12-18T10:40:42.143796+00:00",
+    "count": 612
   },
   "pendingTrades": [
     {
@@ -5119,33 +5119,6 @@
       "severity": "critical"
     },
     {
-      "ticker": "MDXH",
-      "company": "MDxHealth SA",
-      "filer": "MVM Partners, LLC",
-      "role": "이사",
-      "txType": "매수",
-      "shares": 2202643,
-      "price": 0.454,
-      "txDate": "2026-08-13",
-      "filedDate": "2026-08-17",
-      "accession": "0001193125-26-354021",
-      "sourceAccessions": [
-        "0001193125-26-354021"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1897581/000119312526354021/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "8.899999618530273",
-          "marketHigh": "9.819999694824219"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "DGNX",
       "company": "Diginex Ltd",
       "filer": "Pelham Miles Christian",
@@ -6228,34 +6201,6 @@
       "severity": "critical"
     },
     {
-      "ticker": "TTAN",
-      "company": "ServiceTitan, Inc.",
-      "filer": "Sherry David",
-      "role": "Chief Financial Officer",
-      "txType": "매도",
-      "shares": 46,
-      "price": 90.83,
-      "txDate": "2026-08-14",
-      "filedDate": "2026-08-17",
-      "accession": "0001638826-26-000083",
-      "sourceAccessions": [
-        "0001638826-26-000083"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1638826/000163882626000083/form4.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "SEC_FOOTNOTE_PRICE_CONFLICT",
-          "severity": "critical",
-          "observedPrice": "90.83",
-          "expectedLow": "92.02",
-          "expectedHigh": "92.82"
-        }
-      ],
-      "reasonCode": "SEC_FOOTNOTE_PRICE_CONFLICT",
-      "severity": "critical"
-    },
-    {
       "ticker": "BBD",
       "company": "BANK BRADESCO",
       "filer": "Panico Alexandre",
@@ -6956,33 +6901,6 @@
       ],
       "reasonCode": "MARKET_PRICE_REVIEW",
       "severity": "review"
-    },
-    {
-      "ticker": "ENHA",
-      "company": "Enhanced Group Inc.",
-      "filer": "Apeiron Investment Group Ltd.",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 150000,
-      "price": 1.9708,
-      "txDate": "2026-08-14",
-      "filedDate": "2026-08-17",
-      "accession": "0001193125-26-353161",
-      "sourceAccessions": [
-        "0001193125-26-353161"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1845872/000119312526353161/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "16.600000381469727",
-          "marketHigh": "23.100000381469727"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
     },
     {
       "ticker": "ENHA",
@@ -15787,33 +15705,6 @@
       "severity": "critical"
     },
     {
-      "ticker": "VTMX",
-      "company": "Vesta Real Estate Corporation, S.A.B. de C.V.",
-      "filer": "Cuevas Argueta Fernando Alberto",
-      "role": "COMPTROLLER",
-      "txType": "매도",
-      "shares": 4500,
-      "price": 3.42,
-      "txDate": "2026-08-13",
-      "filedDate": "2026-08-17",
-      "accession": "0002117102-26-000004",
-      "sourceAccessions": [
-        "0002117102-26-000004"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2117102/000211710226000004/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "33.5",
-          "marketHigh": "34.68000030517578"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "DRD",
       "company": "DRDGOLD LTD",
       "filer": "Bornman Ryno",
@@ -16597,24 +16488,24 @@
       "severity": "critical"
     },
     {
-      "ticker": "LBTY",
-      "company": "Liberty Global Ltd.",
-      "filer": "Fries Michael T",
+      "ticker": "HGBL",
+      "company": "Heritage Global Inc.",
+      "filer": "Dove Ross",
       "role": "CEO",
-      "txType": "매수",
-      "shares": 220000,
-      "price": 9.37,
-      "txDate": "2026-11-04",
-      "filedDate": "2026-11-05",
-      "accession": "0001058725-26-000011",
+      "txType": "매도",
+      "shares": 600000,
+      "price": 1.33,
+      "txDate": "2026-09-25",
+      "filedDate": "2026-09-29",
+      "accession": "0001193125-26-407272",
       "sourceAccessions": [
         null
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1058725/000105872526000011/wk-form4_1793888402.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1245119/000119312526407272/ownership.xml",
       "qualityStatus": "pending",
       "reasonCode": "SOURCE_REFETCH_FAILED",
       "severity": "critical",
-      "error": "504 Server Error: Gateway Time-out for url: https://www.sec.gov/Archives/edgar/data/1058725/000105872526000011/wk-form4_1793888402.xml?output=1"
+      "error": "502 Server Error: Bad Gateway for url: https://www.sec.gov/Archives/edgar/data/1245119/000119312526407272/ownership.xml?output=1"
     },
     {
       "ticker": "BSBR",
