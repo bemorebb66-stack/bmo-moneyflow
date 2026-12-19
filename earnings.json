@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-18T17:59:13.920061+00:00",
+    "generatedAt": "2026-12-19T02:39:28.738397+00:00",
     "status": "ok",
-    "from": "2026-11-03",
-    "to": "2027-06-16",
-    "count": 9520,
+    "from": "2026-11-04",
+    "to": "2027-06-17",
+    "count": 9519,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
       "trackedUniverseCount": 605,
-      "supplementalTickerCount": 145,
-      "supplementalEventCount": 836,
+      "supplementalTickerCount": 150,
+      "supplementalEventCount": 856,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -53658,7 +53658,7 @@
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals",
       "epsActual": 2.22,
-      "epsEstimate": 2.4361
+      "epsEstimate": 2.4362
     },
     {
       "ticker": "PG",
@@ -53915,14 +53915,14 @@
       "ticker": "PTC",
       "company": "피티씨",
       "date": "2026-09-30",
-      "quarter": 4,
-      "year": 2026,
-      "dateKind": "provider-period",
+      "dateKind": "period-end",
       "epsActual": 2.03,
       "epsEstimate": 1.9818,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings"
+      "source": "Yahoo Finance quarterly fundamentals",
+      "periodEnd": "2026-09-30",
+      "netIncomeActual": 157263000.0
     },
     {
       "ticker": "PWR",
@@ -55865,19 +55865,6 @@
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Yahoo Finance quarterly fundamentals"
-    },
-    {
-      "ticker": "CCL",
-      "company": "카니발",
-      "date": "2026-12-18",
-      "hour": "amc",
-      "quarter": 4,
-      "year": 2026,
-      "epsEstimate": 0.2809,
-      "revenueEstimate": 6427657028.0,
-      "status": "scheduled",
-      "trackingTier": "core-index",
-      "source": "Finnhub Earnings Calendar"
     },
     {
       "ticker": "EBF",
