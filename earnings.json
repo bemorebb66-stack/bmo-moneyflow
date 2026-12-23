@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-22T19:48:11.196934+00:00",
+    "generatedAt": "2026-12-23T03:47:40.270380+00:00",
     "status": "ok",
-    "from": "2026-11-07",
-    "to": "2027-06-20",
-    "count": 9517,
+    "from": "2026-11-08",
+    "to": "2027-06-21",
+    "count": 9523,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
       "trackedUniverseCount": 605,
-      "supplementalTickerCount": 148,
-      "supplementalEventCount": 844,
+      "supplementalTickerCount": 150,
+      "supplementalEventCount": 859,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -33828,14 +33828,14 @@
       "ticker": "BEN",
       "company": "프랭클린 리소시스",
       "date": "2026-06-30",
-      "dateKind": "provider-period",
+      "dateKind": "period-end",
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
+      "source": "Yahoo Finance quarterly fundamentals",
       "epsActual": 0.72,
       "epsEstimate": 0.6781,
-      "quarter": 3,
-      "year": 2026
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 171500000.0
     },
     {
       "ticker": "BF-B",
@@ -121870,6 +121870,74 @@
       "year": 2027,
       "epsEstimate": 1.7776,
       "revenueEstimate": 480457000.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "BNC",
+      "company": "BNB 스탠다드 주식회사",
+      "date": "2027-06-21",
+      "quarter": 4,
+      "year": 2027,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "EBF",
+      "company": "에니스 주식회사",
+      "date": "2027-06-21",
+      "quarter": 1,
+      "year": 2028,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "FDX",
+      "company": "페덱스",
+      "date": "2027-06-21",
+      "quarter": 2,
+      "year": 2027,
+      "epsEstimate": 5.3767,
+      "revenueEstimate": 23898305243.0,
+      "status": "scheduled",
+      "trackingTier": "core-index",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "KBH",
+      "company": "KB 홈",
+      "date": "2027-06-21",
+      "quarter": 2,
+      "year": 2027,
+      "epsEstimate": 0.6318,
+      "revenueEstimate": 1176034334.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "KFY",
+      "company": "콘 페리",
+      "date": "2027-06-21",
+      "quarter": 4,
+      "year": 2027,
+      "epsEstimate": 1.4982,
+      "revenueEstimate": 972217415.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "WOR",
+      "company": "워싱턴 엔터프라이즈 INC",
+      "date": "2027-06-21",
+      "quarter": 4,
+      "year": 2027,
+      "epsEstimate": 1.1777,
+      "revenueEstimate": 409615398.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
