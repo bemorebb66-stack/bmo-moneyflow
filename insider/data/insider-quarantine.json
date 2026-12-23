@@ -1,9 +1,126 @@
 {
   "meta": {
-    "generatedAt": "2026-12-22T11:12:17.067053+00:00",
-    "count": 608
+    "generatedAt": "2026-12-23T11:17:09.459696+00:00",
+    "count": 579
   },
   "pendingTrades": [
+    {
+      "ticker": "DORM",
+      "company": "Dorman Products, Inc.",
+      "filer": "BERMAN STEVEN L",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 708,
+      "price": 125.6239,
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-21",
+      "accession": "0001628280-26-080759",
+      "sourceAccessions": [
+        "0001628280-26-080759"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1205405/000162828026080759/wk-form4a_1797903750.xml",
+      "qualityStatus": "pending",
+      "reasonCode": "AMENDMENT_TRANSACTION_AMBIGUOUS",
+      "severity": "critical"
+    },
+    {
+      "ticker": "DORM",
+      "company": "Dorman Products, Inc.",
+      "filer": "BERMAN STEVEN L",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 578,
+      "price": 126.6767,
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-21",
+      "accession": "0001628280-26-080759",
+      "sourceAccessions": [
+        "0001628280-26-080759"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1205405/000162828026080759/wk-form4a_1797903750.xml",
+      "qualityStatus": "pending",
+      "reasonCode": "AMENDMENT_TRANSACTION_AMBIGUOUS",
+      "severity": "critical"
+    },
+    {
+      "ticker": "DORM",
+      "company": "Dorman Products, Inc.",
+      "filer": "BERMAN STEVEN L",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 163,
+      "price": 127.6288,
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-21",
+      "accession": "0001628280-26-080759",
+      "sourceAccessions": [
+        "0001628280-26-080759"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1205405/000162828026080759/wk-form4a_1797903750.xml",
+      "qualityStatus": "pending",
+      "reasonCode": "AMENDMENT_TRANSACTION_AMBIGUOUS",
+      "severity": "critical"
+    },
+    {
+      "ticker": "DORM",
+      "company": "Dorman Products, Inc.",
+      "filer": "BERMAN STEVEN L",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 290,
+      "price": 128.4575,
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-21",
+      "accession": "0001628280-26-080759",
+      "sourceAccessions": [
+        "0001628280-26-080052",
+        "0001628280-26-080759"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1205405/000162828026080759/wk-form4a_1797903750.xml",
+      "qualityStatus": "pending",
+      "reasonCode": "AMENDMENT_UNRESOLVED_ORIGINAL",
+      "severity": "critical"
+    },
+    {
+      "ticker": "DORM",
+      "company": "Dorman Products, Inc.",
+      "filer": "BERMAN STEVEN L",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 256,
+      "price": 130.2636,
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-21",
+      "accession": "0001628280-26-080759",
+      "sourceAccessions": [
+        "0001628280-26-080052",
+        "0001628280-26-080759"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1205405/000162828026080759/wk-form4a_1797903750.xml",
+      "qualityStatus": "pending",
+      "reasonCode": "AMENDMENT_UNRESOLVED_ORIGINAL",
+      "severity": "critical"
+    },
+    {
+      "ticker": "DORM",
+      "company": "Dorman Products, Inc.",
+      "filer": "BERMAN STEVEN L",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 896,
+      "price": 125.1602,
+      "txDate": "2026-12-16",
+      "filedDate": "2026-12-21",
+      "accession": "0001628280-26-080759",
+      "sourceAccessions": [
+        "0001628280-26-080052",
+        "0001628280-26-080759"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1205405/000162828026080759/wk-form4a_1797903750.xml",
+      "qualityStatus": "pending",
+      "reasonCode": "AMENDMENT_UNRESOLVED_ORIGINAL",
+      "severity": "critical"
+    },
     {
       "ticker": "SLBT",
       "company": "SL Science Holding Ltd",
@@ -383,6 +500,33 @@
       "severity": "critical"
     },
     {
+      "ticker": "BSBR",
+      "company": "Banco Santander (Brasil) S.A.",
+      "filer": "Ohtsuki Vitor",
+      "role": "Officer w/o Specific Desig",
+      "txType": "매도",
+      "shares": 7200,
+      "price": 48427,
+      "txDate": "2026-12-08",
+      "filedDate": "2026-12-10",
+      "accession": "0001292814-26-005498",
+      "sourceAccessions": [
+        "0001292814-26-005498"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1471055/000129281426005498/ownership.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "4.78000020980835",
+          "marketHigh": "4.869999885559082"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
       "ticker": "UMC",
       "company": "UNITED MICROELECTRONICS CORP",
       "filer": "Liu Chitung",
@@ -570,6 +714,33 @@
       ],
       "reasonCode": "MARKET_PRICE_REVIEW",
       "severity": "review"
+    },
+    {
+      "ticker": "MFM",
+      "company": "ABERDEEN MUNICIPAL INCOME FUND",
+      "filer": "JPMorgan Chase Bank, N.A.",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 600,
+      "price": 100000,
+      "txDate": "2026-12-18",
+      "filedDate": "2026-12-21",
+      "accession": "0001193125-26-505817",
+      "sourceAccessions": [
+        "0001193125-26-505817"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/801961/000119312526505817/ownership.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "4.840000152587891",
+          "marketHigh": "4.929999828338623"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "SNDK",
@@ -2028,6 +2199,33 @@
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
       "severity": "critical"
+    },
+    {
+      "ticker": "LI",
+      "company": "Li Auto Inc.",
+      "filer": "Wang Xing",
+      "role": "10%대주주",
+      "txType": "매도",
+      "shares": 1247000,
+      "price": 5.63,
+      "txDate": "2026-12-17",
+      "filedDate": "2026-12-18",
+      "accession": "0001818599-26-000014",
+      "sourceAccessions": [
+        "0001818599-26-000014"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1791706/000181859926000014/form4-12182026_041204.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_REVIEW",
+          "severity": "review",
+          "marketLow": "11.279999732971191",
+          "marketHigh": "11.475000381469727"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_REVIEW",
+      "severity": "review"
     },
     {
       "ticker": "ENHA",
@@ -3665,34 +3863,6 @@
       "severity": "critical"
     },
     {
-      "ticker": "AEIS",
-      "company": "ADVANCED ENERGY INDUSTRIES INC",
-      "filer": "Acebedo Eduardo Bernal",
-      "role": "EVP and COO",
-      "txType": "매도",
-      "shares": 637,
-      "price": 322.64,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001881031-26-000004",
-      "sourceAccessions": [
-        "0001881031-26-000004"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/927003/000188103126000004/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "SEC_FOOTNOTE_PRICE_CONFLICT",
-          "severity": "critical",
-          "observedPrice": "322.64",
-          "expectedLow": "332.61",
-          "expectedHigh": "332.68"
-        }
-      ],
-      "reasonCode": "SEC_FOOTNOTE_PRICE_CONFLICT",
-      "severity": "critical"
-    },
-    {
       "ticker": "GPUS",
       "company": "Hyperscale Data, Inc.",
       "filer": "AULT MILTON C III",
@@ -3747,114 +3917,6 @@
       "severity": "review"
     },
     {
-      "ticker": "DGNX",
-      "company": "Diginex Ltd",
-      "filer": "Pelham Miles Christian",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 1908540,
-      "price": 1,
-      "txDate": "2026-08-17",
-      "filedDate": "2026-08-21",
-      "accession": "0001493152-26-039753",
-      "sourceAccessions": [
-        "0001493152-26-039753"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2010499/000149315226039753/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "10.600000381469727",
-          "marketHigh": "12.399999618530273"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "DGNX",
-      "company": "Diginex Ltd",
-      "filer": "Pelham Miles Christian",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 2500000,
-      "price": 1,
-      "txDate": "2026-08-17",
-      "filedDate": "2026-08-21",
-      "accession": "0001493152-26-039753",
-      "sourceAccessions": [
-        "0001493152-26-039753"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2010499/000149315226039753/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "10.600000381469727",
-          "marketHigh": "12.399999618530273"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "DGNX",
-      "company": "Diginex Ltd",
-      "filer": "Pelham Miles Christian",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 2500000,
-      "price": 1,
-      "txDate": "2026-08-17",
-      "filedDate": "2026-08-21",
-      "accession": "0001493152-26-039753",
-      "sourceAccessions": [
-        "0001493152-26-039753"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2010499/000149315226039753/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "10.600000381469727",
-          "marketHigh": "12.399999618530273"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "DGNX",
-      "company": "Diginex Ltd",
-      "filer": "Pelham Miles Christian",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 294380,
-      "price": 1,
-      "txDate": "2026-08-17",
-      "filedDate": "2026-08-21",
-      "accession": "0001493152-26-039753",
-      "sourceAccessions": [
-        "0001493152-26-039753"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2010499/000149315226039753/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "10.600000381469727",
-          "marketHigh": "12.399999618530273"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "ARDC",
       "company": "Ares Dynamic Credit Allocation Fund, Inc.",
       "filer": "THRIVENT FINANCIAL FOR LUTHERANS",
@@ -3903,87 +3965,6 @@
           "severity": "critical",
           "marketLow": "107.54000091552734",
           "marketHigh": "108.9000015258789"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "ENHA",
-      "company": "Enhanced Group Inc.",
-      "filer": "Apeiron Investment Group Ltd.",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 93000,
-      "price": 1.7012,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001193125-26-357979",
-      "sourceAccessions": [
-        "0001193125-26-357979"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1845872/000119312526357979/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "16.0",
-          "marketHigh": "17.899999618530273"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "ENHA",
-      "company": "Enhanced Group Inc.",
-      "filer": "Apeiron Investment Group Ltd.",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 1619316,
-      "price": 1.66,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001193125-26-357979",
-      "sourceAccessions": [
-        "0001193125-26-357979"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1845872/000119312526357979/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "15.899999618530273",
-          "marketHigh": "17.200000762939453"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "ENHA",
-      "company": "Enhanced Group Inc.",
-      "filer": "Apeiron Investment Group Ltd.",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 55000,
-      "price": 1.6433,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001193125-26-357979",
-      "sourceAccessions": [
-        "0001193125-26-357979"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1845872/000119312526357979/ownership.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "15.899999618530273",
-          "marketHigh": "17.200000762939453"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -4448,60 +4429,6 @@
       ],
       "reasonCode": "MARKET_PRICE_REVIEW",
       "severity": "review"
-    },
-    {
-      "ticker": "PAM",
-      "company": "Pampa Energy Inc.",
-      "filer": "Mindlin Marcos Marcelo",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 396950,
-      "price": 3.345,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0002022936-26-000012",
-      "sourceAccessions": [
-        "0002022936-26-000012"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2022936/000202293626000012/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "78.05999755859375",
-          "marketHigh": "80.62999725341797"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "PAM",
-      "company": "Pampa Energy Inc.",
-      "filer": "Mindlin Marcos Marcelo",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 902975,
-      "price": 3.339,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0002022936-26-000012",
-      "sourceAccessions": [
-        "0002022936-26-000012"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2022936/000202293626000012/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "78.93000030517578",
-          "marketHigh": "80.54000091552734"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
     },
     {
       "ticker": "BH",
@@ -6488,6 +6415,33 @@
       "severity": "critical"
     },
     {
+      "ticker": "BORR",
+      "company": "Borr Drilling Ltd",
+      "filer": "Snowling Harvey Edward",
+      "role": "Chief Operating Officer",
+      "txType": "매수",
+      "shares": 150000,
+      "price": 1.66,
+      "txDate": "2026-12-17",
+      "filedDate": "2026-12-18",
+      "accession": "0001628280-26-080305",
+      "sourceAccessions": [
+        "0001628280-26-080305"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026080305/wk-form4_1797615780.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_REVIEW",
+          "severity": "review",
+          "marketLow": "4.639999866485596",
+          "marketHigh": "4.864999771118164"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_REVIEW",
+      "severity": "review"
+    },
+    {
       "ticker": "SNDK",
       "company": "Sandisk Corp",
       "filer": "Shek Bernard",
@@ -6590,249 +6544,6 @@
           "severity": "critical",
           "marketLow": "5.980000019073486",
           "marketHigh": "6.295000076293945"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "5AM Partners VII, LLC",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 45090,
-      "price": 0.38,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001231919-26-000959",
-      "sourceAccessions": [
-        "0001231919-26-000959"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1390376/000123191926000959/form4-08202026_090856.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.799999952316284",
-          "marketHigh": "3.559999942779541"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "5AM Partners VII, LLC",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 1830,
-      "price": 0.38,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001231919-26-000959",
-      "sourceAccessions": [
-        "0001231919-26-000959"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1390376/000123191926000959/form4-08202026_090856.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.799999952316284",
-          "marketHigh": "3.559999942779541"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "5AM Partners VII, LLC",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 253080,
-      "price": 0.38,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001231919-26-000959",
-      "sourceAccessions": [
-        "0001231919-26-000959"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1390376/000123191926000959/form4-08202026_090856.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.799999952316284",
-          "marketHigh": "3.559999942779541"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "5AM Partners VII, LLC",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 10255,
-      "price": 0.35,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001231919-26-000959",
-      "sourceAccessions": [
-        "0001231919-26-000959"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1390376/000123191926000959/form4-08202026_090856.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.4000000953674316",
-          "marketHigh": "3.0239999294281006"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "5AM Partners VII, LLC",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 409,
-      "price": 0.35,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001231919-26-000959",
-      "sourceAccessions": [
-        "0001231919-26-000959"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1390376/000123191926000959/form4-08202026_090856.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.4000000953674316",
-          "marketHigh": "3.0239999294281006"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "5AM Partners VII, LLC",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 57476,
-      "price": 0.35,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001231919-26-000959",
-      "sourceAccessions": [
-        "0001231919-26-000959"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1390376/000123191926000959/form4-08202026_090856.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.4000000953674316",
-          "marketHigh": "3.0239999294281006"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "5AM Partners VII, LLC",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 1159,
-      "price": 0.32,
-      "txDate": "2026-08-20",
-      "filedDate": "2026-08-20",
-      "accession": "0001231919-26-000959",
-      "sourceAccessions": [
-        "0001231919-26-000959"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1390376/000123191926000959/form4-08202026_090856.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.2079999446868896",
-          "marketHigh": "2.5999999046325684"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "5AM Partners VII, LLC",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 46,
-      "price": 0.32,
-      "txDate": "2026-08-20",
-      "filedDate": "2026-08-20",
-      "accession": "0001231919-26-000959",
-      "sourceAccessions": [
-        "0001231919-26-000959"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1390376/000123191926000959/form4-08202026_090856.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.2079999446868896",
-          "marketHigh": "2.5999999046325684"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "5AM Partners VII, LLC",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 6495,
-      "price": 0.32,
-      "txDate": "2026-08-20",
-      "filedDate": "2026-08-20",
-      "accession": "0001231919-26-000959",
-      "sourceAccessions": [
-        "0001231919-26-000959"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1390376/000123191926000959/form4-08202026_090856.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.2079999446868896",
-          "marketHigh": "2.5999999046325684"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -7028,6 +6739,60 @@
       "severity": "critical"
     },
     {
+      "ticker": "FINV",
+      "company": "FinVolution Group",
+      "filer": "Zhang Jun",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 425000,
+      "price": 0.63,
+      "txDate": "2026-12-16",
+      "filedDate": "2026-12-18",
+      "accession": "0001493152-26-057402",
+      "sourceAccessions": [
+        "0001493152-26-057402"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1691445/000149315226057402/ownership.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "3.174999952316284",
+          "marketHigh": "3.440000057220459"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "FINV",
+      "company": "FinVolution Group",
+      "filer": "Zhang Jun",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 425000,
+      "price": 0.67,
+      "txDate": "2026-12-17",
+      "filedDate": "2026-12-18",
+      "accession": "0001493152-26-057402",
+      "sourceAccessions": [
+        "0001493152-26-057402"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1691445/000149315226057402/ownership.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_REVIEW",
+          "severity": "review",
+          "marketLow": "3.0450000762939453",
+          "marketHigh": "3.3499999046325684"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_REVIEW",
+      "severity": "review"
+    },
+    {
       "ticker": "TEO",
       "company": "TELECOM ARGENTINA SA",
       "filer": "Gonzalez Baruki Luis Alberto",
@@ -7161,6 +6926,60 @@
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
       "severity": "critical"
+    },
+    {
+      "ticker": "BORR",
+      "company": "Borr Drilling Ltd",
+      "filer": "Mawjee Jehan",
+      "role": "Chief Accounting Officer",
+      "txType": "매수",
+      "shares": 50000,
+      "price": 1.66,
+      "txDate": "2026-12-16",
+      "filedDate": "2026-12-18",
+      "accession": "0001628280-26-080296",
+      "sourceAccessions": [
+        "0001628280-26-080296"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026080296/wk-form4_1797613366.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_REVIEW",
+          "severity": "review",
+          "marketLow": "4.429999828338623",
+          "marketHigh": "4.619999885559082"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_REVIEW",
+      "severity": "review"
+    },
+    {
+      "ticker": "BORR",
+      "company": "Borr Drilling Ltd",
+      "filer": "Mawjee Jehan",
+      "role": "Chief Accounting Officer",
+      "txType": "매수",
+      "shares": 50000,
+      "price": 1.66,
+      "txDate": "2026-12-17",
+      "filedDate": "2026-12-18",
+      "accession": "0001628280-26-080296",
+      "sourceAccessions": [
+        "0001628280-26-080296"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1715497/000162828026080296/wk-form4_1797613366.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_REVIEW",
+          "severity": "review",
+          "marketLow": "4.639999866485596",
+          "marketHigh": "4.864999771118164"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_REVIEW",
+      "severity": "review"
     },
     {
       "ticker": "BBD",
@@ -9223,162 +9042,108 @@
       "severity": "critical"
     },
     {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
+      "ticker": "YSG",
+      "company": "Yatsen Holding Ltd",
+      "filer": "Yang Donghao",
+      "role": "Chief Financial Officer",
       "txType": "매수",
-      "shares": 28505,
-      "price": 1.2938,
-      "txDate": "2026-09-14",
-      "filedDate": "2026-09-16",
-      "accession": "0001940272-26-000021",
+      "shares": 706640,
+      "price": 0.1254,
+      "txDate": "2026-12-15",
+      "filedDate": "2026-12-17",
+      "accession": "0001193125-26-500273",
       "sourceAccessions": [
-        "0001940272-26-000021"
+        "0001193125-26-500273"
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1501343/000119312526500273/ownership.xml",
       "qualityStatus": "pending",
       "validationReasons": [
         {
           "code": "MARKET_PRICE_EXTREME",
           "severity": "critical",
-          "marketLow": "12.699999809265137",
-          "marketHigh": "13.199999809265137"
+          "marketLow": "2.450000047683716",
+          "marketHigh": "2.549999952316284"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
       "severity": "critical"
     },
     {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
+      "ticker": "YSG",
+      "company": "Yatsen Holding Ltd",
+      "filer": "Yang Donghao",
+      "role": "Chief Financial Officer",
       "txType": "매수",
-      "shares": 54256,
-      "price": 1.2984,
-      "txDate": "2026-09-15",
-      "filedDate": "2026-09-16",
-      "accession": "0001940272-26-000021",
+      "shares": 706640,
+      "price": 0.127,
+      "txDate": "2026-12-16",
+      "filedDate": "2026-12-17",
+      "accession": "0001193125-26-500273",
       "sourceAccessions": [
-        "0001940272-26-000021"
+        "0001193125-26-500273"
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1501343/000119312526500273/ownership.xml",
       "qualityStatus": "pending",
       "validationReasons": [
         {
           "code": "MARKET_PRICE_EXTREME",
           "severity": "critical",
-          "marketLow": "12.5",
-          "marketHigh": "13.100000381469727"
+          "marketLow": "2.4600000381469727",
+          "marketHigh": "2.6500000953674316"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
       "severity": "critical"
     },
     {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
+      "ticker": "YSG",
+      "company": "Yatsen Holding Ltd",
+      "filer": "Yang Donghao",
+      "role": "Chief Financial Officer",
       "txType": "매수",
-      "shares": 8340,
-      "price": 1.289,
-      "txDate": "2026-09-16",
-      "filedDate": "2026-09-16",
-      "accession": "0001940272-26-000021",
+      "shares": 706640,
+      "price": 0.1253,
+      "txDate": "2026-12-17",
+      "filedDate": "2026-12-21",
+      "accession": "0001193125-26-503770",
       "sourceAccessions": [
-        "0001940272-26-000021"
+        "0001193125-26-503770"
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000021/primary_doc.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1501343/000119312526503770/ownership.xml",
       "qualityStatus": "pending",
       "validationReasons": [
         {
           "code": "MARKET_PRICE_EXTREME",
           "severity": "critical",
-          "marketLow": "12.600000381469727",
-          "marketHigh": "13.100000381469727"
+          "marketLow": "2.4700000286102295",
+          "marketHigh": "2.5899999141693115"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
       "severity": "critical"
     },
     {
-      "ticker": "TSM",
-      "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "filer": "Yuan Lipen",
-      "role": "VP",
+      "ticker": "YSG",
+      "company": "Yatsen Holding Ltd",
+      "filer": "Yang Donghao",
+      "role": "Chief Financial Officer",
       "txType": "매수",
-      "shares": 1000,
-      "price": 74.5,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001046179-26-000543",
+      "shares": 706640,
+      "price": 0.1236,
+      "txDate": "2026-12-18",
+      "filedDate": "2026-12-21",
+      "accession": "0001193125-26-503770",
       "sourceAccessions": [
-        "0001046179-26-000543"
+        "0001193125-26-503770"
       ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000543/wk-form4_1787226096.xml",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1501343/000119312526503770/ownership.xml",
       "qualityStatus": "pending",
       "validationReasons": [
         {
           "code": "MARKET_PRICE_EXTREME",
           "severity": "critical",
-          "marketLow": "410.7699890136719",
-          "marketHigh": "419.6300048828125"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "TSM",
-      "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "filer": "Yuan Lipen",
-      "role": "VP",
-      "txType": "매수",
-      "shares": 1000,
-      "price": 73.77,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001046179-26-000543",
-      "sourceAccessions": [
-        "0001046179-26-000543"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000543/wk-form4_1787226096.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "407.8800048828125",
-          "marketHigh": "419.6000061035156"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "TSM",
-      "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
-      "filer": "Yuan Lipen",
-      "role": "VP",
-      "txType": "매수",
-      "shares": 350,
-      "price": 73.58,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001046179-26-000543",
-      "sourceAccessions": [
-        "0001046179-26-000543"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000543/wk-form4_1787226096.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "410.7699890136719",
-          "marketHigh": "419.6300048828125"
+          "marketLow": "2.4100000858306885",
+          "marketHigh": "2.5899999141693115"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -10028,249 +9793,6 @@
           "severity": "critical",
           "marketLow": "2.384999990463257",
           "marketHigh": "2.5799999237060547"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "Schwab Andrew J.",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 45090,
-      "price": 0.38,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001598549-26-000005",
-      "sourceAccessions": [
-        "0001598549-26-000005"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1598549/000159854926000005/form4-08202026_090822.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.799999952316284",
-          "marketHigh": "3.559999942779541"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "Schwab Andrew J.",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 1830,
-      "price": 0.38,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001598549-26-000005",
-      "sourceAccessions": [
-        "0001598549-26-000005"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1598549/000159854926000005/form4-08202026_090822.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.799999952316284",
-          "marketHigh": "3.559999942779541"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "Schwab Andrew J.",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 253080,
-      "price": 0.38,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001598549-26-000005",
-      "sourceAccessions": [
-        "0001598549-26-000005"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1598549/000159854926000005/form4-08202026_090822.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.799999952316284",
-          "marketHigh": "3.559999942779541"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "Schwab Andrew J.",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 10255,
-      "price": 0.35,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001598549-26-000005",
-      "sourceAccessions": [
-        "0001598549-26-000005"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1598549/000159854926000005/form4-08202026_090822.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.4000000953674316",
-          "marketHigh": "3.0239999294281006"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "Schwab Andrew J.",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 409,
-      "price": 0.35,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001598549-26-000005",
-      "sourceAccessions": [
-        "0001598549-26-000005"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1598549/000159854926000005/form4-08202026_090822.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.4000000953674316",
-          "marketHigh": "3.0239999294281006"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "Schwab Andrew J.",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 57476,
-      "price": 0.35,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001598549-26-000005",
-      "sourceAccessions": [
-        "0001598549-26-000005"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1598549/000159854926000005/form4-08202026_090822.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.4000000953674316",
-          "marketHigh": "3.0239999294281006"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "Schwab Andrew J.",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 1159,
-      "price": 0.32,
-      "txDate": "2026-08-20",
-      "filedDate": "2026-08-20",
-      "accession": "0001598549-26-000005",
-      "sourceAccessions": [
-        "0001598549-26-000005"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1598549/000159854926000005/form4-08202026_090822.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.2079999446868896",
-          "marketHigh": "2.5999999046325684"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "Schwab Andrew J.",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 46,
-      "price": 0.32,
-      "txDate": "2026-08-20",
-      "filedDate": "2026-08-20",
-      "accession": "0001598549-26-000005",
-      "sourceAccessions": [
-        "0001598549-26-000005"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1598549/000159854926000005/form4-08202026_090822.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.2079999446868896",
-          "marketHigh": "2.5999999046325684"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "SKYE",
-      "company": "Skye Bioscience, Inc.",
-      "filer": "Schwab Andrew J.",
-      "role": "10%대주주",
-      "txType": "매도",
-      "shares": 6495,
-      "price": 0.32,
-      "txDate": "2026-08-20",
-      "filedDate": "2026-08-20",
-      "accession": "0001598549-26-000005",
-      "sourceAccessions": [
-        "0001598549-26-000005"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1598549/000159854926000005/form4-08202026_090822.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "2.2079999446868896",
-          "marketHigh": "2.5999999046325684"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -12178,60 +11700,6 @@
       "severity": "critical"
     },
     {
-      "ticker": "FGBI",
-      "company": "First Guaranty Bancshares, Inc.",
-      "filer": "WALKER ROBERT W",
-      "role": "이사",
-      "txType": "매수",
-      "shares": 8,
-      "price": 18.95,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001437749-26-028648",
-      "sourceAccessions": [
-        "0001437749-26-028648"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1408534/000143774926028648/rdgdoc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_REVIEW",
-          "severity": "review",
-          "marketLow": "8.289999961853027",
-          "marketHigh": "9.0600004196167"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_REVIEW",
-      "severity": "review"
-    },
-    {
-      "ticker": "FGBI",
-      "company": "First Guaranty Bancshares, Inc.",
-      "filer": "WALKER ROBERT W",
-      "role": "이사",
-      "txType": "매수",
-      "shares": 3593,
-      "price": 19.12,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001437749-26-028648",
-      "sourceAccessions": [
-        "0001437749-26-028648"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1408534/000143774926028648/rdgdoc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_REVIEW",
-          "severity": "review",
-          "marketLow": "8.75",
-          "marketHigh": "9.25"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_REVIEW",
-      "severity": "review"
-    },
-    {
       "ticker": "NWE",
       "company": "NorthWestern Energy Group, Inc.",
       "filer": "Berzina Jeffrey B.",
@@ -12473,87 +11941,6 @@
           "severity": "critical",
           "marketLow": "10.850000381469727",
           "marketHigh": "11.369999885559082"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 16431,
-      "price": 1.3298,
-      "txDate": "2026-10-01",
-      "filedDate": "2026-10-05",
-      "accession": "0001940272-26-000022",
-      "sourceAccessions": [
-        "0001940272-26-000022"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.199999809265137",
-          "marketHigh": "13.699999809265137"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 8307,
-      "price": 1.33,
-      "txDate": "2026-10-02",
-      "filedDate": "2026-10-05",
-      "accession": "0001940272-26-000022",
-      "sourceAccessions": [
-        "0001940272-26-000022"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.300000190734863",
-          "marketHigh": "13.850000381469727"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 18182,
-      "price": 1.33,
-      "txDate": "2026-10-05",
-      "filedDate": "2026-10-05",
-      "accession": "0001940272-26-000022",
-      "sourceAccessions": [
-        "0001940272-26-000022"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1728328/000194027226000022/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.300000190734863",
-          "marketHigh": "13.899999618530273"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -13803,6 +13190,34 @@
       "severity": "critical"
     },
     {
+      "ticker": "VANI",
+      "company": "Vivani Medical, Inc.",
+      "filer": "Williams Gregg",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1768,
+      "price": 1.35,
+      "txDate": "2026-12-18",
+      "filedDate": "2026-12-21",
+      "accession": "0001753926-26-002460",
+      "sourceAccessions": [
+        "0001753926-26-002460"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002460/form4.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "SEC_FOOTNOTE_PRICE_CONFLICT",
+          "severity": "critical",
+          "observedPrice": "1.35",
+          "expectedLow": "1.395",
+          "expectedHigh": "1.45"
+        }
+      ],
+      "reasonCode": "SEC_FOOTNOTE_PRICE_CONFLICT",
+      "severity": "critical"
+    },
+    {
       "ticker": "DPU",
       "company": "Nexpu Ltd.",
       "filer": "Li Yanna",
@@ -14370,60 +13785,6 @@
       "severity": "critical"
     },
     {
-      "ticker": "LFT",
-      "company": "Lument Finance Trust, Inc.",
-      "filer": "Flynn James Peter",
-      "role": "CEO",
-      "txType": "매수",
-      "shares": 20000,
-      "price": 0.6066,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001727995-26-000002",
-      "sourceAccessions": [
-        "0001727995-26-000002"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1727995/000172799526000002/form4-08202026_040803.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "5.800000190734863",
-          "marketHigh": "6.199999809265137"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "LFT",
-      "company": "Lument Finance Trust, Inc.",
-      "filer": "Flynn James Peter",
-      "role": "CEO",
-      "txType": "매수",
-      "shares": 24000,
-      "price": 0.6084,
-      "txDate": "2026-08-19",
-      "filedDate": "2026-08-20",
-      "accession": "0001727995-26-000002",
-      "sourceAccessions": [
-        "0001727995-26-000002"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1727995/000172799526000002/form4-08202026_040803.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "5.800000190734863",
-          "marketHigh": "6.199999809265137"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "BFRG",
       "company": "BullFrog AI Holdings, Inc.",
       "filer": "Blacher Joshua",
@@ -14580,33 +13941,6 @@
           "severity": "critical",
           "marketLow": "27.110000610351562",
           "marketHigh": "28.059999465942383"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "BUDZ",
-      "company": "WEED, INC.",
-      "filer": "BREEN NICOLE M",
-      "role": "Secretary and Treasurer",
-      "txType": "매도",
-      "shares": 80000,
-      "price": 0.25,
-      "txDate": "2026-08-13",
-      "filedDate": "2026-08-21",
-      "accession": "0001096906-26-001276",
-      "sourceAccessions": [
-        "0001096906-26-001276"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1442861/000109690626001276/form4.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "0.019999999552965164",
-          "marketHigh": "0.029999999329447746"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -14883,6 +14217,33 @@
       "severity": "critical"
     },
     {
+      "ticker": "NTHI",
+      "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
+      "filer": "Heshmatpour Amir F",
+      "role": "CEO, President",
+      "txType": "매수",
+      "shares": 22430,
+      "price": 1,
+      "txDate": "2026-12-10",
+      "filedDate": "2026-12-14",
+      "accession": "0001213900-26-129083",
+      "sourceAccessions": [
+        "0001213900-26-129083"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1443035/000121390026129083/marketforms-74548.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_REVIEW",
+          "severity": "review",
+          "marketLow": "2.299999952316284",
+          "marketHigh": "3.009000062942505"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_REVIEW",
+      "severity": "review"
+    },
+    {
       "ticker": "GAM",
       "company": "GENERAL AMERICAN INVESTORS CO INC",
       "filer": "Stark Eugene S",
@@ -14908,87 +14269,6 @@
       ],
       "reasonCode": "MARKET_PRICE_REVIEW",
       "severity": "review"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 5601,
-      "price": 1.3277,
-      "txDate": "2026-10-06",
-      "filedDate": "2026-10-08",
-      "accession": "0001940272-26-000023",
-      "sourceAccessions": [
-        "0001940272-26-000023"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.199999809265137",
-          "marketHigh": "13.800000190734863"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 3046,
-      "price": 1.33,
-      "txDate": "2026-10-07",
-      "filedDate": "2026-10-08",
-      "accession": "0001940272-26-000023",
-      "sourceAccessions": [
-        "0001940272-26-000023"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.300000190734863",
-          "marketHigh": "13.5"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 2256,
-      "price": 1.3283,
-      "txDate": "2026-10-08",
-      "filedDate": "2026-10-08",
-      "accession": "0001940272-26-000023",
-      "sourceAccessions": [
-        "0001940272-26-000023"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000023/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.199999809265137",
-          "marketHigh": "13.550000190734863"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
     },
     {
       "ticker": "VTMX",
@@ -15369,87 +14649,6 @@
       "severity": "review"
     },
     {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 564,
-      "price": 1.33,
-      "txDate": "2026-10-13",
-      "filedDate": "2026-10-15",
-      "accession": "0001940272-26-000025",
-      "sourceAccessions": [
-        "0001940272-26-000025"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.300000190734863",
-          "marketHigh": "13.649999618530273"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 8021,
-      "price": 1.33,
-      "txDate": "2026-10-14",
-      "filedDate": "2026-10-15",
-      "accession": "0001940272-26-000025",
-      "sourceAccessions": [
-        "0001940272-26-000025"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.100000381469727",
-          "marketHigh": "13.600000381469727"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "INM",
-      "company": "InMed Pharmaceuticals Inc.",
-      "filer": "ADAR1 Capital Management, LLC",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 984,
-      "price": 1.3219,
-      "txDate": "2026-10-15",
-      "filedDate": "2026-10-15",
-      "accession": "0001940272-26-000025",
-      "sourceAccessions": [
-        "0001940272-26-000025"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1940272/000194027226000025/primary_doc.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "13.100000381469727",
-          "marketHigh": "13.399999618530273"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "TIMB",
       "company": "TIM S.A.",
       "filer": "Creo Claudio",
@@ -15633,6 +14832,33 @@
           "severity": "critical",
           "marketLow": "2.9700000286102295",
           "marketHigh": "3.3299999237060547"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
+    },
+    {
+      "ticker": "ITOC",
+      "company": "iTonic Holdings Ltd",
+      "filer": "Zhang Jianfei",
+      "role": "Chairman and CEO",
+      "txType": "매수",
+      "shares": 9520750,
+      "price": 0.0016,
+      "txDate": "2026-12-17",
+      "filedDate": "2026-12-21",
+      "accession": "0001213900-26-131616",
+      "sourceAccessions": [
+        "0001213900-26-131616"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2124906/000121390026131616/ownership.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "1.1399999856948853",
+          "marketHigh": "1.5"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -15882,60 +15108,6 @@
       "severity": "review"
     },
     {
-      "ticker": "LFT",
-      "company": "Lument Finance Trust, Inc.",
-      "filer": "Flynn James Peter",
-      "role": "CEO",
-      "txType": "매수",
-      "shares": 20000,
-      "price": 0.6279,
-      "txDate": "2026-08-20",
-      "filedDate": "2026-08-21",
-      "accession": "0001727995-26-000004",
-      "sourceAccessions": [
-        "0001727995-26-000004"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1727995/000172799526000004/form4-08212026_040804.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "6.0",
-          "marketHigh": "6.400000095367432"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "LFT",
-      "company": "Lument Finance Trust, Inc.",
-      "filer": "HOULIHAN WILLIAM A",
-      "role": "이사",
-      "txType": "매수",
-      "shares": 20000,
-      "price": 0.62,
-      "txDate": "2026-08-20",
-      "filedDate": "2026-08-21",
-      "accession": "0001185292-26-000013",
-      "sourceAccessions": [
-        "0001185292-26-000013"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1185292/000118529226000013/form4-08212026_040802.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "6.0",
-          "marketHigh": "6.400000095367432"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "OPNW",
       "company": "OpenWorld, Inc.",
       "filer": "Stedham Adam H",
@@ -16098,33 +15270,6 @@
       "severity": "review"
     },
     {
-      "ticker": "LFT",
-      "company": "Lument Finance Trust, Inc.",
-      "filer": "HOULIHAN WILLIAM A",
-      "role": "이사",
-      "txType": "매수",
-      "shares": 20000,
-      "price": 0.6,
-      "txDate": "2026-08-18",
-      "filedDate": "2026-08-20",
-      "accession": "0001185292-26-000011",
-      "sourceAccessions": [
-        "0001185292-26-000011"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1185292/000118529226000011/form4-08202026_040801.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "5.800000190734863",
-          "marketHigh": "6.199999809265137"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
       "ticker": "VIPS",
       "company": "Vipshop Holdings Ltd",
       "filer": "Liu Chun",
@@ -16173,33 +15318,6 @@
           "severity": "critical",
           "marketLow": "471.29998779296875",
           "marketHigh": "475.79998779296875"
-        }
-      ],
-      "reasonCode": "MARKET_PRICE_EXTREME",
-      "severity": "critical"
-    },
-    {
-      "ticker": "CRESY",
-      "company": "CRESUD INC",
-      "filer": "Elsztain Fernando Adrian",
-      "role": "이사",
-      "txType": "매도",
-      "shares": 10000,
-      "price": 1.1,
-      "txDate": "2026-08-20",
-      "filedDate": "2026-08-21",
-      "accession": "0001654954-26-007786",
-      "sourceAccessions": [
-        "0001654954-26-007786"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1034957/000165495426007786/section16.xml",
-      "qualityStatus": "pending",
-      "validationReasons": [
-        {
-          "code": "MARKET_PRICE_EXTREME",
-          "severity": "critical",
-          "marketLow": "10.579999923706055",
-          "marketHigh": "11.15999984741211"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -16360,8 +15478,8 @@
         {
           "code": "MARKET_PRICE_EXTREME",
           "severity": "critical",
-          "marketLow": "13.399999618530273",
-          "marketHigh": "14.600000381469727"
+          "marketLow": "50.375938415527344",
+          "marketHigh": "54.8872184753418"
         }
       ],
       "reasonCode": "MARKET_PRICE_EXTREME",
@@ -16467,6 +15585,46 @@
       "reasonCode": "SOURCE_REFETCH_FAILED",
       "severity": "critical",
       "error": "404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1471055/000129281426004728/ownership.xml?output=1"
+    },
+    {
+      "ticker": "CCSI",
+      "company": "Consensus Cloud Solutions, Inc.",
+      "filer": "Aubee Vithya",
+      "role": "Chief Legal Officer",
+      "txType": "매도",
+      "shares": 9052,
+      "price": 42.42,
+      "txDate": "2026-12-09",
+      "filedDate": "2026-12-09",
+      "accession": "0001214659-26-015294",
+      "sourceAccessions": [
+        null
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1882114/000121465926015294/marketforms-74527.xml",
+      "qualityStatus": "pending",
+      "reasonCode": "SOURCE_REFETCH_FAILED",
+      "severity": "critical",
+      "error": "502 Server Error: Bad Gateway for url: https://www.sec.gov/Archives/edgar/data/1882114/000121465926015294/marketforms-74527.xml?output=1"
+    },
+    {
+      "ticker": "QTEX",
+      "company": "QTREX Quantum Ltd.",
+      "filer": "Ben-noon Dagi Shahar",
+      "role": "CEO",
+      "txType": "매수",
+      "shares": 28186,
+      "price": 1.49,
+      "txDate": "2026-10-13",
+      "filedDate": "2026-10-13",
+      "accession": "0001185185-26-004708",
+      "sourceAccessions": [
+        null
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1911928/000118518526004708/ownership.xml",
+      "qualityStatus": "pending",
+      "reasonCode": "SOURCE_REFETCH_FAILED",
+      "severity": "critical",
+      "error": "502 Server Error: Bad Gateway for url: https://www.sec.gov/Archives/edgar/data/1911928/000118518526004708/ownership.xml?output=1"
     }
   ]
 }
