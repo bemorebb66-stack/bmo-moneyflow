@@ -199,29 +199,20 @@ function MarketFlowPage() {
     <PageShell>
       <PageHeading
         title="미국 주식의 돈이 어디로 움직였는지 데이터로 읽어드립니다."
-        description="거래대금과 점유율 변화로 미국 시장의 관심 이동을 확인하세요."
+        description="거래대금 점유율로 본 시장의 관심 이동입니다. 매수와 매도를 함께 포함하며 실제 순매수를 뜻하지 않습니다."
       />
       <DataSourcesStatus
         states={[sourceStates.market, sourceStates.history]}
         className="mb-4"
       />
-      <p className="-mt-2 mb-5 max-w-4xl text-xs leading-relaxed text-muted-foreground">
-        BVT Money Flow는 미국 주식의 종목별 거래대금과 섹터·산업·시가총액별 거래대금 점유율 변화를 분석합니다. 거래대금은 매수와 매도를 함께 포함하며 실제 순매수나 자금 유입을 뜻하지 않습니다.
-      </p>
-      <nav aria-label="주요 기능 바로가기" className="mb-5 grid gap-2 sm:grid-cols-3">
-        <Link to="/today" className="inline-flex min-h-11 items-center justify-center rounded-lg border border-brand/25 bg-brand/5 px-4 text-sm font-semibold text-brand hover:border-brand/50 hover:bg-brand/10">
-          주간 브리핑 보기
-        </Link>
-        <Link to="/watchlist" className="inline-flex min-h-11 items-center justify-center rounded-lg border px-4 text-sm font-semibold hover:border-brand/40 hover:bg-brand/5">
-          관심종목 확인
-        </Link>
-        <Link to="/scanner" className="inline-flex min-h-11 items-center justify-center rounded-lg border px-4 text-sm font-semibold hover:border-brand/40 hover:bg-brand/5">
-          스캐너 열기
-        </Link>
-      </nav>
       <div className="space-y-5">
         <RotationSummary rows={rows} categoryLabel={CATEGORY_LABELS[category]} periodLabel={PERIOD_LABELS[period]} />
         <FocusStocks />
+        <nav aria-label="이어서 보기" className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm font-semibold text-brand">
+          <Link to="/today" className="inline-flex min-h-11 items-center hover:underline sm:min-h-8">일간·주간 브리핑</Link>
+          <Link to="/watchlist" className="inline-flex min-h-11 items-center hover:underline sm:min-h-8">관심종목</Link>
+          <Link to="/scanner" className="inline-flex min-h-11 items-center hover:underline sm:min-h-8">종목 스캐너</Link>
+        </nav>
         <FilterBar
           category={category}
           onCategory={changeCategory}
@@ -230,9 +221,6 @@ function MarketFlowPage() {
           query={query}
           onQuery={setQuery}
         />
-        <p className="-mt-2 text-xs text-muted-foreground" aria-live="polite">
-          현재 조건 · {CATEGORY_LABELS[category]} · {PERIOD_LABELS[period]} 기준 · {rows.length}개 그룹
-        </p>
         <div className="grid gap-5">
           <DataSectionState state={sourceStates.history} minHeight="h-72">
             <ComparisonChart

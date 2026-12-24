@@ -1,87 +1,64 @@
-import {
-  AlertTriangle,
-  CalendarDays,
-  CheckCircle2,
-  Clock3,
-  FlaskConical,
-} from "lucide-react";
-import { LIVE_META, type DataStatus } from "@/lib/mock-data";
+import { AlertTriangle, CheckCircle2, Clock3 } from "lucide-react";
+import { LIVE_META } from "@/lib/mock-data";
 import { cn } from "@/lib/utils";
 import { formatKstTimestamp, formatMarketDate } from "@/lib/date-time";
 
-const STATUS: Record<DataStatus, { label: string; className: string }> = {
-  loading: { label: "업데이트 확인 중", className: "text-info" },
-  normal: { label: "데이터 정상", className: "text-success" },
-  stale: { label: "이전 데이터 표시 중", className: "text-warning" },
-  partial: { label: "일부 데이터 지연", className: "text-warning" },
-  failed: { label: "업데이트 실패", className: "text-danger" },
-};
+function statusMessage() {
+  switch (LIVE_META.status) {
+    case "stale":
+      return `최신 미국 거래일보다 ${LIVE_META.delayTradingDays}거래일 늦은 수치입니다`;
+    case "partial":
+      return LIVE_META.error || "일부 보조 데이터가 지연되고 있습니다";
+    case "failed":
+      return "최신 데이터를 불러오지 못했습니다. 화면의 수치를 투자 판단에 사용하지 마세요";
+    default:
+      return null;
+  }
+}
 
+/** 데이터 기준일과 지연 여부를 알리는 유일한 안내입니다. 정상이면 한 줄, 문제가 있으면 강조합니다. */
 export function DataStatusBar() {
-  const status = STATUS[LIVE_META.status];
-  const statusLabel =
-    LIVE_META.status === "stale"
-      ? `데이터 ${LIVE_META.delayTradingDays}거래일 지연`
-      : status.label;
-  const StatusIcon =
-    LIVE_META.status === "normal" ? CheckCircle2 : AlertTriangle;
-  const warning =
-    LIVE_META.status === "stale"
-      ? `${formatMarketDate(LIVE_META.asOf)} 기준 데이터입니다. 최신 미국 거래일보다 ${LIVE_META.delayTradingDays}거래일 늦어 갱신 전 수치로 표시합니다.`
-      : LIVE_META.status === "partial"
-        ? LIVE_META.error || "일부 보조 데이터가 지연되고 있습니다."
-        : LIVE_META.status === "failed"
-          ? "최신 데이터를 불러오지 못했습니다. 화면의 수치를 투자 판단에 사용하지 마세요."
-          : null;
+  const warning = statusMessage();
+  const failed = LIVE_META.status === "failed";
+  const loading = LIVE_META.status === "loading";
+  const Icon = warning ? AlertTriangle : loading ? Clock3 : CheckCircle2;
 
   return (
     <div
       className={cn(
-        "mt-3 rounded-lg border px-3 py-2.5 text-xs sm:text-[11px]",
-        warning
-          ? "border-warning/30 bg-warning/[0.07]"
-          : "border-border/70 bg-surface",
+        "mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-muted-foreground",
+        warning && "rounded-lg border px-3 py-2.5",
+        warning &&
+          (failed
+            ? "border-danger/30 bg-danger/[0.06]"
+            : "border-warning/30 bg-warning/[0.07]"),
       )}
       role="status"
       aria-live="polite"
     >
-      <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-muted-foreground">
-        <span className="inline-flex items-center gap-1.5">
-          <CalendarDays className="h-3.5 w-3.5" />
-          기준일{" "}
-          <strong className="font-semibold text-foreground">
-            {formatMarketDate(LIVE_META.asOf)} 미국 정규장 종가
-          </strong>
-        </span>
-        <span className="inline-flex items-center gap-1.5">
-          <Clock3 className="h-3.5 w-3.5" />
-          최종 업데이트{" "}
-          <strong className="font-semibold text-foreground">
-            {formatKstTimestamp(LIVE_META.updatedAt)}
-          </strong>
-        </span>
-        <span
+      <span className="inline-flex items-center gap-1.5 font-semibold text-foreground">
+        <Icon
           className={cn(
-            "inline-flex items-center gap-1.5 font-semibold",
-            status.className,
+            "h-3.5 w-3.5 shrink-0",
+            failed ? "text-danger" : warning ? "text-warning" : loading ? "text-info" : "text-success",
           )}
-        >
-          <StatusIcon className="h-3.5 w-3.5" />
-          {statusLabel}
-        </span>
-        <a
-          href="/methodology/"
-          className="ml-auto inline-flex min-h-8 items-center gap-1.5 font-semibold text-brand hover:underline sm:min-h-0"
-        >
-          <FlaskConical className="h-3.5 w-3.5" />
-          데이터 기준 자세히 보기
-        </a>
-      </div>
+        />
+        {loading ? "업데이트 확인 중" : `${formatMarketDate(LIVE_META.asOf)} 미국 정규장 종가`}
+      </span>
       {warning && (
-        <p className="mt-2 border-t border-warning/20 pt-2 font-medium text-warning">
+        <span className={cn("font-medium", failed ? "text-danger" : "text-warning")}>
           {warning}
-        </p>
+        </span>
       )}
+      <span className="tabular">
+        {formatKstTimestamp(LIVE_META.updatedAt)} 업데이트
+      </span>
+      <a
+        href="/methodology/"
+        className="inline-flex min-h-8 items-center font-semibold text-brand hover:underline sm:ml-auto sm:min-h-0"
+      >
+        데이터 기준
+      </a>
     </div>
   );
 }

@@ -28,7 +28,7 @@ import { SignalBadge } from "@/components/signal-badge";
 import { Card, CardContent } from "@/components/ui/card";
 import { cn } from "@/lib/utils";
 import { AccessibleChart } from "@/components/accessible-chart";
-import { fmtMcap, fmtMoney, fmtPct, fmtQuote } from "@/lib/format";
+import { fmtMcap, fmtMoney, fmtMultiple, fmtPct, fmtQuote } from "@/lib/format";
 import {
   DataPageFallback,
   DataSectionState,
@@ -84,10 +84,10 @@ export const Route = createFileRoute("/stock")({
 });
 
 const PERIODS: { id: MarketPeriod; label: string }[] = [
-  { id: "1d", label: "1일 대비" },
-  { id: "5d", label: "5일 대비" },
-  { id: "20d", label: "20일 대비" },
-  { id: "60d", label: "60일 대비" },
+  { id: "1d", label: "전일 대비" },
+  { id: "5d", label: "5일 평균 대비" },
+  { id: "20d", label: "20일 평균 대비" },
+  { id: "60d", label: "60일 평균 대비" },
 ];
 
 const COMPANY_SUMMARIES: Record<string, string> = {
@@ -440,7 +440,7 @@ function StockDetail({
         {sectorRow ? (
           <a
             href={`/#m=sector&p=1d&mt=idx&r=60&g=${encodeURIComponent(sectorRow.id)}`}
-            className="hover:text-foreground"
+            className="inline-flex items-center hover:text-foreground"
           >
             {stock.sector}
           </a>
@@ -451,7 +451,7 @@ function StockDetail({
         {industryRow ? (
           <a
             href={`/#m=industry&p=1d&mt=idx&r=60&g=${encodeURIComponent(industryRow.id)}`}
-            className="hover:text-foreground"
+            className="inline-flex items-center hover:text-foreground"
           >
             {stock.industry}
           </a>
@@ -556,9 +556,9 @@ function StockDetail({
           <StatCard
             key={id}
             label={label}
-            value={fmtPct(stock.volumeVs?.[id] ?? 0)}
+            value={fmtMultiple(stock.volumeVs?.[id] ?? 0)}
             tone={stock.volumeVs?.[id] ?? 0}
-            hint="평균 거래대금 기준"
+            hint="거래대금 배수"
           />
         ))}
       </section>
@@ -586,10 +586,7 @@ function StockDetail({
             <CardContent className="p-4 sm:p-5">
               <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
                 <div>
-                  <div className="text-xs font-semibold text-brand">
-                    거래대금 추이
-                  </div>
-                  <h2 className="mt-1 text-base font-semibold sm:text-lg">
+                  <h2 className="text-base font-semibold sm:text-lg">
                     60일 거래대금과 이동평균
                   </h2>
                   <p className="text-[11px] text-muted-foreground">
@@ -845,8 +842,7 @@ function StockDetail({
           <CardContent className="p-0">
             <div className="flex flex-col gap-2 border-b border-border/70 px-4 py-3 sm:flex-row sm:items-end sm:justify-between sm:px-5">
               <div>
-                <div className="text-xs font-semibold text-brand">실적</div>
-                <h2 className="mt-1 text-base font-semibold sm:text-lg">
+                <h2 className="text-base font-semibold sm:text-lg">
                   발표된 분기 실적 추이
                 </h2>
                 <p className="text-[11px] text-muted-foreground">
@@ -980,15 +976,12 @@ function StockDetail({
           <CardContent className="p-0">
             <div className="flex flex-col gap-2 border-b border-border/70 px-4 py-3 sm:flex-row sm:items-end sm:justify-between sm:px-5">
               <div>
-                <div className="text-[10px] font-semibold uppercase tracking-[0.14em] text-brand">
-                  최신 뉴스
-                </div>
-                <h2 className="mt-1 text-base font-semibold sm:text-lg">
+                <h2 className="text-base font-semibold sm:text-lg">
                   최신 뉴스
                 </h2>
                 <p className="text-[11px] text-muted-foreground">
                   {companyNews?.news?.length
-                    ? `${companyNews.news.length}개 · 한국어 한 줄 요약 · ${formatNewsGeneratedAt(NEWS_META.generatedAt)} 수집`
+                    ? `${companyNews.news.length}개 · 영문 원제목 · ${formatNewsGeneratedAt(NEWS_META.generatedAt)} 수집`
                     : `BVT 우선 수집 ${NEWS_META.tickerCount || 240}개 종목 · 외부 뉴스로 이어서 확인할 수 있습니다.`}
                 </p>
               </div>
@@ -1015,42 +1008,9 @@ function StockDetail({
                         <Newspaper className="h-4 w-4" />
                       </div>
                       <div className="min-w-0 flex-1">
-                        <div className="flex flex-wrap items-center gap-1.5">
-                          {item.topic && (
-                            <span className="rounded border border-border bg-muted px-1.5 py-0.5 text-[10px] font-medium text-muted-foreground">
-                              {item.topic}
-                            </span>
-                          )}
-                          {item.sentiment && (
-                            <span
-                              className={cn(
-                                "rounded px-1.5 py-0.5 text-[10px] font-medium",
-                                item.sentiment === "positive"
-                                  ? "bg-success/10 text-success"
-                                  : item.sentiment === "negative"
-                                    ? "bg-danger/10 text-danger"
-                                    : "bg-muted text-muted-foreground",
-                              )}
-                            >
-                              {item.sentiment === "positive"
-                                ? "긍정"
-                                : item.sentiment === "negative"
-                                  ? "부정"
-                                  : "중립"}
-                            </span>
-                          )}
-                        </div>
-                        <p className="mt-1 text-[10px] font-semibold text-brand">
-                          한 줄 요약
+                        <p lang="en" className="text-sm font-semibold leading-5 group-hover:text-brand">
+                          {item.headline}
                         </p>
-                        <p className="mt-0.5 text-sm font-semibold leading-5 group-hover:text-brand">
-                          {item.summaryKo || item.headlineKo || item.headline}
-                        </p>
-                        {(item.summaryKo || item.headlineKo) && (
-                          <p className="mt-1 line-clamp-2 text-[11px] leading-4 text-muted-foreground">
-                            영문 헤드라인: {item.headline}
-                          </p>
-                        )}
                         <p className="mt-1 text-[11px] text-muted-foreground">
                           {item.source} · {formatNewsDate(item.datetime)}
                         </p>
@@ -1093,8 +1053,7 @@ function StockDetail({
       <Card className="mt-5">
         <CardContent className="p-0">
           <div className="border-b border-border/70 px-4 py-3 sm:px-5">
-            <div className="text-xs font-semibold text-brand">비교 종목</div>
-            <h2 className="mt-1 text-base font-semibold sm:text-lg">
+            <h2 className="text-base font-semibold sm:text-lg">
               같이 비교할 종목
             </h2>
             <p className="text-[11px] text-muted-foreground">
@@ -1121,7 +1080,7 @@ function StockDetail({
                 </div>
                 <div className="text-right">
                   <div className="text-[10px] text-muted-foreground">
-                    20일 대비
+                    20일 평균 대비
                   </div>
                   <div
                     className={cn(
@@ -1131,7 +1090,7 @@ function StockDetail({
                         : "text-danger",
                     )}
                   >
-                    {fmtPct(row.volumeVs?.["20d"] ?? 0)}
+                    {fmtMultiple(row.volumeVs?.["20d"] ?? 0)}
                   </div>
                 </div>
                 <ArrowRight className="h-4 w-4 text-muted-foreground" />

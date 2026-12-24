@@ -57,18 +57,33 @@ function formatSourceTime(value?: string) {
   );
 }
 
+/**
+ * 시장 데이터의 지연은 DataStatusBar가 이미 알려 주므로 여기서는 제외합니다.
+ * 나머지 자료는 이용자가 알아야 할 문제가 있을 때만 표시합니다.
+ */
+export function needsSourceNotice(state: DataSourceState) {
+  if (state.phase === "error") return true;
+  // 저장된 자료를 새로 받는 동안에는 health가 잠시 "delayed"이므로 완료된 뒤에만 판단합니다.
+  if (state.phase !== "success") return false;
+  if (sourceRecordCount(state.id, state.data) === 0) return true;
+  return state.id !== "market" && state.health === "delayed";
+}
+
 export function DataSourcesStatus({
-  states,
+  states: allStates,
   className,
+  showAll = false,
 }: {
   states: DataSourceState[];
   className?: string;
+  showAll?: boolean;
 }) {
+  const states = showAll ? allStates : allStates.filter(needsSourceNotice);
   if (!states.length) return null;
   return (
     <div
       className={cn(
-        "no-scrollbar flex flex-nowrap gap-2 overflow-x-auto rounded-lg border border-border/70 bg-surface px-3 py-2 sm:flex-wrap",
+        "flex flex-wrap gap-2",
         className,
       )}
       role="status"
@@ -103,7 +118,7 @@ export function DataSourcesStatus({
           <span
             key={state.id}
             className={cn(
-              "inline-flex min-h-11 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md border px-2.5 py-1 text-xs font-medium sm:min-h-9",
+              "inline-flex min-h-9 flex-wrap items-center gap-1.5 rounded-md border px-2.5 py-1 text-xs font-medium",
               failed
                 ? "border-danger/25 bg-danger/5 text-danger"
                 : empty || delayed
@@ -168,7 +183,7 @@ export function DataPageFallback({
         description={description}
         showDataStatus={false}
       />
-      <DataSourcesStatus states={[state]} className="mb-4" />
+      <DataSourcesStatus states={[state]} className="mb-4" showAll />
       {loading ? (
         <div className="space-y-4" aria-busy="true" aria-label="데이터 로딩 중">
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

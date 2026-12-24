@@ -16,14 +16,16 @@ describe("volume trend product surfaces", () => {
     expect(stock).toContain('name="순이익률"');
   });
 
-  it("exposes momentum and latest 20-day breakout in the scanner", async () => {
+  it("loads history only for the 20-day breakout filter in the scanner", async () => {
     const scanner = await readFile(
       resolve(root, "components/surge-table.tsx"),
       "utf8",
     );
     expect(scanner).toContain('id: "ma20-breakout"');
     expect(scanner).toContain("stock.volumeBreakout20 === true");
-    expect(scanner).toContain('sortKey="momentum"');
+    // 이 필터는 history가 있어야 계산되므로, 선택했을 때 불러오는지 함께 지킵니다.
+    expect(scanner).toContain('needsHistory = insight === "ma20-breakout"');
+    expect(scanner).not.toContain("volumeMomentum");
   });
 
   it("hydrates unindexed daily trading-value history for calculations", async () => {

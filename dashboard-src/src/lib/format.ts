@@ -3,6 +3,13 @@ import { currencySnapshot } from "./currency";
 export const fmtPct = (n: number, digits = 2) =>
   `${n > 0 ? "+" : ""}${n.toFixed(digits)}%`;
 
+/** 평균 대비 변화율(%)을 "평소의 몇 배"로 바꿉니다. +1306% → 14.1배 */
+export const fmtMultiple = (changePct: number) => {
+  const multiple = Math.max(0, 1 + changePct / 100);
+  if (multiple >= 100) return `${Math.round(multiple).toLocaleString("ko-KR")}배`;
+  return `${multiple.toFixed(multiple < 2 ? 2 : 1)}배`;
+};
+
 export const fmtBp = (n: number) => `${n > 0 ? "+" : ""}${n.toFixed(0)} bp`;
 
 export const fmtMoney = (n: number) => {

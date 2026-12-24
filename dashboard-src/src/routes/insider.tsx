@@ -325,7 +325,7 @@ function InsiderPage() {
           />
         </section>
 
-        <div className="sticky top-14 z-30 -mx-4 flex flex-col gap-3 border-y border-border/70 bg-background/90 px-4 py-3 backdrop-blur lg:mx-0 lg:flex-row lg:items-end lg:gap-4 lg:rounded-xl lg:border">
+        <div className="z-30 -mx-4 flex lg:sticky lg:top-14 flex-col gap-3 border-y border-border/70 bg-background/90 px-4 py-3 backdrop-blur lg:mx-0 lg:flex-row lg:items-end lg:gap-4 lg:rounded-xl lg:border">
           <SegBlock
             label="기간"
             value={range}
@@ -579,6 +579,7 @@ function pendingReasonLabel(code?: string) {
     SEC_FOOTNOTE_PRICE_CONFLICT: "SEC 각주 가격 불일치",
     MARKET_PRICE_EXTREME: "시장가격 대비 이상치",
     MARKET_PRICE_REVIEW: "시장가격 재확인",
+    MARKET_PRICE_UNVERIFIED: "비교할 시세 없음",
     SHARES_PRICE_VALUE_MISMATCH: "수량·가격·금액 불일치",
     AMENDMENT_TRANSACTION_NOT_FOUND: "수정 신고 연결 확인",
     AMENDMENT_TRANSACTION_AMBIGUOUS: "수정 신고 중복 확인",
@@ -909,7 +910,7 @@ function SegBlock({
       </span>
       <div
         role="tablist"
-        className="inline-flex h-11 items-center gap-0.5 rounded-lg border border-border bg-surface p-0.5 lg:h-9"
+        className="inline-flex min-h-11 items-center gap-0.5 rounded-lg border border-border bg-surface p-0.5 lg:min-h-9"
       >
         {options.map((opt) => {
           const active = opt.id === value;

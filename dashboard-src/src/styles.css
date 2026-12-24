@@ -179,20 +179,23 @@
     font-feature-settings: "ss01", "cv11";
   }
 
-  button,
-  [role="button"],
-  [role="tab"] {
-    min-width: 44px !important;
-    min-height: 44px !important;
-  }
+  /* 손가락으로 누르는 화면에서만 44px를 보장합니다. 마우스 화면은 각 컴포넌트의 크기를 따릅니다. */
+  @media (max-width: 1023px), (pointer: coarse) {
+    button,
+    [role="button"],
+    [role="tab"] {
+      min-width: 44px !important;
+      min-height: 44px !important;
+    }
 
-  a[href] {
-    min-height: 44px !important;
-  }
+    a[href] {
+      min-height: 44px !important;
+    }
 
-  button[aria-label],
-  a[aria-label] {
-    min-width: 44px !important;
+    button[aria-label],
+    a[aria-label] {
+      min-width: 44px !important;
+    }
   }
 
   :focus-visible {
@@ -203,15 +206,6 @@
   .tabular {
     font-variant-numeric: tabular-nums;
     font-feature-settings: "tnum";
-  }
-}
-
-@media (pointer: coarse) {
-  button,
-  a,
-  [role="button"],
-  [role="tab"] {
-    min-height: 44px;
   }
 }
 

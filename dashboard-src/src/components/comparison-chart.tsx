@@ -121,9 +121,6 @@ export function ComparisonChart({
       <CardContent className="p-4 sm:p-5">
         <div className="grid gap-3 md:grid-cols-[minmax(0,1fr)_auto] md:items-start">
           <div className="min-w-0">
-            <div className="mb-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-brand">
-              그룹 비교
-            </div>
             <div className="flex items-center gap-1">
               <h2 className="text-base font-semibold sm:text-lg">
                 그룹 비교 차트
@@ -378,7 +375,7 @@ function ChartSeg({
   return (
     <div className="flex items-center gap-2">
       <span className="text-[11px] text-muted-foreground">{label}</span>
-      <div className="inline-flex h-10 items-center gap-0.5 rounded-lg border border-border bg-surface p-0.5 sm:h-8">
+      <div className="inline-flex min-h-10 items-center gap-0.5 rounded-lg border border-border bg-surface p-0.5 sm:min-h-8">
         {options.map((o) => {
           const active = o.id === value;
           return (

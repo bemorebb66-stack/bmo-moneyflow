@@ -2,7 +2,6 @@ import type { ReactNode } from "react";
 import { SiteHeader } from "./site-header";
 import { SiteFooter } from "./site-footer";
 import { ThemeProvider } from "./theme-provider";
-import { LIVE_META } from "@/lib/mock-data";
 import { DataStatusBar } from "./data-status-bar";
 import { MarketIndexPanel } from "./market-index-panel";
 import { useCurrencyPreference } from "@/lib/currency";
@@ -22,13 +21,7 @@ export function PageShell({ children }: Props) {
         >
           본문으로 바로가기
         </a>
-        <SiteHeader
-          asOf={LIVE_META.asOf}
-          updatedAt={LIVE_META.updatedAt}
-          universeCount={LIVE_META.universeCount}
-          status={LIVE_META.status}
-          delayTradingDays={LIVE_META.delayTradingDays}
-        />
+        <SiteHeader />
         <main
           id="main-content"
           tabIndex={-1}
