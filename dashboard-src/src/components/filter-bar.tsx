@@ -145,16 +145,21 @@ function Segmented<T extends string>({
   }, []);
 
   useEffect(() => {
-    const selected = scrollerRef.current?.querySelector<HTMLElement>(
+    const scroller = scrollerRef.current;
+    const selected = scroller?.querySelector<HTMLElement>(
       "[aria-selected='true']",
     );
-    selected?.scrollIntoView({
-      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
-        ? "auto"
-        : "smooth",
-      block: "nearest",
-      inline: "center",
-    });
+    // 버튼 줄만 가로로 움직입니다. scrollIntoView는 페이지까지 내려 첫 화면이 가려집니다.
+    if (scroller && selected) {
+      scroller.scrollTo({
+        left:
+          selected.offsetLeft -
+          (scroller.clientWidth - selected.offsetWidth) / 2,
+        behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+          ? "auto"
+          : "smooth",
+      });
+    }
     requestAnimationFrame(updateEdges);
   }, [value]);
 
