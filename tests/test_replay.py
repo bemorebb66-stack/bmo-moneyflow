@@ -54,6 +54,16 @@ class ReplayTests(unittest.TestCase):
         self.assertEqual(snapshots[-1]["data_grade"], "CURRENT_PROXY")
         self.assertEqual(snapshots[-1]["backfill"]["classification_mode"], "current-proxy")
 
+    def test_market_totals_exclude_etfs(self):
+        stock = {"t": "AAPL", "c": 10, "pc": 1, "dv": 300, "dvp": 200, "a5": 200, "a20": 200, "sec": "Technology"}
+        etf = {"t": "QQQ", "c": 10, "pc": -1, "dv": 900, "dvp": 100, "a5": 100, "a20": 100, "asset_type": "ETF"}
+        snapshot = build_snapshot({"market_date": "2026-07-17", "stocks": [stock, etf]})
+        self.assertIn("QQQ", snapshot["tickers"])
+        self.assertEqual(snapshot["market"]["total_dollar_volume"], 300)
+        self.assertEqual(snapshot["market"]["dollar_volume_change_1d"], 50.0)
+        self.assertEqual(snapshot["market"]["declining_stocks"], 0)
+        self.assertEqual(list(snapshot["groups"]["sector"]), ["Technology"])
+
     def test_backfill_preserves_etf_metadata(self):
         dates = pd.bdate_range(end="2026-07-17", periods=21)
         history = {"SOXL": pd.DataFrame({"Close": [40] * 20 + [42], "Adj Close": [40] * 20 + [42], "Volume": [100] * 20 + [200]}, index=dates)}

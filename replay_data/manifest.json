@@ -4,8 +4,8 @@
   "first_date": "2026-03-10",
   "last_date": "2026-12-23",
   "snapshot_count": 201,
-  "revision_count": 169,
-  "selectable_revision_count": 168,
+  "revision_count": 181,
+  "selectable_revision_count": 180,
   "first_selectable_date": "2026-07-29",
   "last_selectable_date": "2026-12-23",
   "dates": [
@@ -630,6 +630,19 @@
       "selectable": true
     },
     {
+      "trading_date": "2026-08-27",
+      "available_at": "2026-12-24T08:39:40+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:e943e36b327feec84a4c00ffd6dfcb68371d132466d1b56d91d6c94292780b79",
+      "file_hash": "sha256:9378614740b84676fd240f7a16969a4f8a53a97e94c59114361d934db34a6e08",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-08-27/e943e36b327feec84a4c00ffd6dfcb68371d132466d1b56d91d6c94292780b79.json",
+      "selectable": true
+    },
+    {
       "trading_date": "2026-08-28",
       "available_at": "2026-08-28T20:00:00+00:00",
       "data_grade": "CURRENT_PROXY",
@@ -653,6 +666,19 @@
       "replay_rule_version": "bvt-replay/2.0.0",
       "calendar_version": "XNYS-regular/2026.2",
       "path": "revisions/2026-08-31/60aab7b33ce9067d3b4122313b93740e7d5d539f363362265723ff7f7ff0eba9.json",
+      "selectable": true
+    },
+    {
+      "trading_date": "2026-08-31",
+      "available_at": "2026-12-24T08:39:40+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:8c5b712a8e5ca5c80377526f93bbd8f5bf3b35cf1a540f7552f3a396998d211d",
+      "file_hash": "sha256:7071f51c66cf5673589d34804e629632e20580c7514a287d00e4c0fd029abb46",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-08-31/8c5b712a8e5ca5c80377526f93bbd8f5bf3b35cf1a540f7552f3a396998d211d.json",
       "selectable": true
     },
     {
@@ -705,6 +731,19 @@
       "replay_rule_version": "bvt-replay/2.0.0",
       "calendar_version": "XNYS-regular/2026.2",
       "path": "revisions/2026-09-04/104b42bf5a6c8e5d0f11a59126a2fc39a7ebdbed2923b0909ee8ca45770d6e6e.json",
+      "selectable": true
+    },
+    {
+      "trading_date": "2026-09-08",
+      "available_at": "2026-12-24T08:39:40+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:b2cf2a73c90ef0041f6429034dead40ae531ebace6c2b82655ecb7a24548bd6c",
+      "file_hash": "sha256:3569714ddb45d9a3029745f9368ed3cd0eb53ccdf8863d7b13d268745272deb0",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-09-08/b2cf2a73c90ef0041f6429034dead40ae531ebace6c2b82655ecb7a24548bd6c.json",
       "selectable": true
     },
     {
@@ -965,6 +1004,19 @@
       "replay_rule_version": "bvt-replay/2.0.0",
       "calendar_version": "XNYS-regular/2026.2",
       "path": "revisions/2026-09-23/366c26493f8109c52b476b4ea227899af51891f58664256997a0644309272acd.json",
+      "selectable": true
+    },
+    {
+      "trading_date": "2026-09-24",
+      "available_at": "2026-12-24T08:39:41+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:64ebd99be218f1cf2259365f7c610c01e81848ae52d965e89ab7dd1f37f280b5",
+      "file_hash": "sha256:20d8d7a0af8976b2035514b6f9e6d8509b16a7e9bac87229d8bc52e51ab2be54",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-09-24/64ebd99be218f1cf2259365f7c610c01e81848ae52d965e89ab7dd1f37f280b5.json",
       "selectable": true
     },
     {
@@ -1683,6 +1735,32 @@
       "selectable": true
     },
     {
+      "trading_date": "2026-11-09",
+      "available_at": "2026-12-24T08:39:41+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:553dad46e20e99a523a1d5d7070dfe63cd7bd42bbcd21196ed03c743e2babdae",
+      "file_hash": "sha256:e009f1a2af0b8c0707ec65c329791c4c6137245eecf3b2c72cfa1de00707c4e8",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-11-09/553dad46e20e99a523a1d5d7070dfe63cd7bd42bbcd21196ed03c743e2babdae.json",
+      "selectable": true
+    },
+    {
+      "trading_date": "2026-11-10",
+      "available_at": "2026-12-24T08:39:42+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:12359837b3b6f833b42ec136568a418cf0891f0769fecf1dba3e10f3ef226d69",
+      "file_hash": "sha256:259d7a96adef85b26d45989712019f83061655824feeb97cb2bc48b9fef28828",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-11-10/12359837b3b6f833b42ec136568a418cf0891f0769fecf1dba3e10f3ef226d69.json",
+      "selectable": true
+    },
+    {
       "trading_date": "2026-11-10",
       "available_at": "2026-11-14T16:10:47+00:00",
       "data_grade": "CURRENT_PROXY",
@@ -1706,6 +1784,19 @@
       "replay_rule_version": "bvt-replay/2.0.0",
       "calendar_version": "XNYS-regular/2026.2",
       "path": "revisions/2026-11-11/9fb236cb1226c19048d94b15e27954dc6036edf7643172264d2d404a865a380b.json",
+      "selectable": true
+    },
+    {
+      "trading_date": "2026-11-11",
+      "available_at": "2026-12-24T08:39:42+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:bbc4d12857c014cde431f05c5c8471f8da21aabe4ea07d7779121c6601dd369a",
+      "file_hash": "sha256:765396e7f704b2b114d99e52ccb5309c608ece7d4f975824adecaa03f58a2bce",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-11-11/bbc4d12857c014cde431f05c5c8471f8da21aabe4ea07d7779121c6601dd369a.json",
       "selectable": true
     },
     {
@@ -2268,6 +2359,19 @@
       "selectable": true
     },
     {
+      "trading_date": "2026-12-14",
+      "available_at": "2026-12-24T08:39:42+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:f99659f5fdb33708d36a7ad925c8f3fa57c59502828d6a0ba722911bb6e58815",
+      "file_hash": "sha256:1de1f533beff015a1488edcba5e95720d116fcdf1b14746235120bc6c059d1e7",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-12-14/f99659f5fdb33708d36a7ad925c8f3fa57c59502828d6a0ba722911bb6e58815.json",
+      "selectable": true
+    },
+    {
       "trading_date": "2026-12-15",
       "available_at": "2026-12-15T21:00:00+00:00",
       "data_grade": "CURRENT_PROXY",
@@ -2346,6 +2450,19 @@
       "selectable": true
     },
     {
+      "trading_date": "2026-12-17",
+      "available_at": "2026-12-24T08:39:43+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:c4b075b2e8d2c68f6f1270bfc718d618264130f918826bc72de6c82c50e2be60",
+      "file_hash": "sha256:986032640de282caa1aad61520f47c51031b112432ba859ee595a88db12e2c3b",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-12-17/c4b075b2e8d2c68f6f1270bfc718d618264130f918826bc72de6c82c50e2be60.json",
+      "selectable": true
+    },
+    {
       "trading_date": "2026-12-18",
       "available_at": "2026-12-24T08:33:04+00:00",
       "data_grade": "CURRENT_PROXY",
@@ -2359,6 +2476,32 @@
       "selectable": true
     },
     {
+      "trading_date": "2026-12-18",
+      "available_at": "2026-12-24T08:39:43+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:9f896329069e5ad7213813e3ed2c4c8fd2e3b7ba7a0bed1d9fff8734aecca152",
+      "file_hash": "sha256:ebc450ae268cfabde54d1fc2b2f3c7135617675068b95beefed011b9f5f0c9d7",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-12-18/9f896329069e5ad7213813e3ed2c4c8fd2e3b7ba7a0bed1d9fff8734aecca152.json",
+      "selectable": true
+    },
+    {
+      "trading_date": "2026-12-21",
+      "available_at": "2026-12-24T08:39:43+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:4f2eaa7507015dbbdd15127d8180b2f92894516da97928f37ebf7f8ab1579383",
+      "file_hash": "sha256:ab8262de7291a65460e5630ef689d2547106ad0575624f520beecd9b0d92c0ad",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-12-21/4f2eaa7507015dbbdd15127d8180b2f92894516da97928f37ebf7f8ab1579383.json",
+      "selectable": true
+    },
+    {
       "trading_date": "2026-12-21",
       "available_at": "2026-12-24T08:33:05+00:00",
       "data_grade": "CURRENT_PROXY",
@@ -2369,6 +2512,19 @@
       "replay_rule_version": "bvt-replay/2.0.0",
       "calendar_version": "XNYS-regular/2026.2",
       "path": "revisions/2026-12-21/c01be1324d7477fd65c951547f477a7853aa5d21281f42b79c74f7ae9ec43373.json",
+      "selectable": true
+    },
+    {
+      "trading_date": "2026-12-22",
+      "available_at": "2026-12-24T08:39:44+00:00",
+      "data_grade": "CURRENT_PROXY",
+      "content_hash": "sha256:1ea012d84afd3f5383dd226c4744ce8b8f1b7e18a82681c76bb4fca8e38a161a",
+      "file_hash": "sha256:cfb7403038b5f74b9a2903a71b4acfa0fb502b0856f13c5c1f9b8c7d81d0e142",
+      "data_contract_version": "bvt-market-data/2.0.0",
+      "signal_rule_version": "bvt-signal/2.0.0",
+      "replay_rule_version": "bvt-replay/2.0.0",
+      "calendar_version": "XNYS-regular/2026.2",
+      "path": "revisions/2026-12-22/1ea012d84afd3f5383dd226c4744ce8b8f1b7e18a82681c76bb4fca8e38a161a.json",
       "selectable": true
     },
     {

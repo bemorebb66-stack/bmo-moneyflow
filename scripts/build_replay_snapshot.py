@@ -212,11 +212,17 @@ def build_snapshot(data: dict[str, Any]) -> dict[str, Any]:
             "theme": stock.get("theme"),
             "provider": stock.get("provider"),
         }
-    total = sum(row["dollar_volume"] for row in tickers.values())
-    previous = sum(float(stock.get("dvp") or 0) for stock in stocks)
+    # ETF는 매매 복기용 가격으로만 보관한다. 시장 합계에 넣으면 ETF가 없는
+    # 날과 비교할 수 없고, ETF가 담은 종목의 거래까지 겹쳐 보인다.
+    market_stocks = [
+        stock for stock in stocks
+        if (stock.get("asset_type") or "COMMON_STOCK") == "COMMON_STOCK"
+    ]
+    total = sum(round(float(stock.get("dv") or 0)) for stock in market_stocks)
+    previous = sum(float(stock.get("dvp") or 0) for stock in market_stocks)
     market_change = change(total, previous)
-    advancing = sum(float(stock.get("pc") or 0) > 0 for stock in stocks)
-    declining = sum(float(stock.get("pc") or 0) < 0 for stock in stocks)
+    advancing = sum(float(stock.get("pc") or 0) > 0 for stock in market_stocks)
+    declining = sum(float(stock.get("pc") or 0) < 0 for stock in market_stocks)
     regime = "위험선호" if market_change is not None and market_change > 5 and advancing > declining else (
         "위험회피" if market_change is not None and market_change < -5 and declining > advancing else "중립"
     )
@@ -270,10 +276,10 @@ def build_snapshot(data: dict[str, Any]) -> dict[str, Any]:
             "indices": indices,
         },
         "groups": {
-            "sector": aggregate(stocks, lambda row: [row.get("sec") or "기타"]),
-            "industry": aggregate(stocks, lambda row: [row.get("ind") or "기타"]),
-            "market_cap": aggregate(stocks, lambda row: [row.get("cap") or "기타"]),
-            "universe": aggregate(stocks, lambda row: row.get("uni") or ["기타"]),
+            "sector": aggregate(market_stocks, lambda row: [row.get("sec") or "기타"]),
+            "industry": aggregate(market_stocks, lambda row: [row.get("ind") or "기타"]),
+            "market_cap": aggregate(market_stocks, lambda row: [row.get("cap") or "기타"]),
+            "universe": aggregate(market_stocks, lambda row: row.get("uni") or ["기타"]),
         },
         "tickers": tickers,
     }
