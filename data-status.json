@@ -1,87 +1,90 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-10T11:31:57.449Z",
+  "generatedAt": "2026-12-24T06:03:10.009Z",
   "status": "ok",
-  "freshness": "unknown",
-  "delayedSources": [],
+  "freshness": "delayed",
+  "delayedSources": [
+    "market",
+    "replayManifest"
+  ],
   "unknownFreshnessSources": [
     "history",
     "stockDirectory"
   ],
-  "marketDate": "2026-09-09",
+  "marketDate": "2026-12-16",
   "lastGood": {
-    "marketDate": "2026-09-09",
-    "marketSha256": "eb33126f34891006f89639fe87d02fc3e5862ae39e1c5a530ad06a9f3e9e1995",
-    "replayLastDate": "2026-09-09"
+    "marketDate": "2026-12-16",
+    "marketSha256": "c6a293e1e05e349f185eebe9bb26a9b287666bbcc5815ec1ac7b7583a183f4fa",
+    "replayLastDate": "2026-12-16"
   },
   "sources": {
     "market": {
       "path": "data.json",
-      "updatedAt": "2026-09-10 01:29 UTC",
-      "freshness": "normal",
-      "sha256": "eb33126f34891006f89639fe87d02fc3e5862ae39e1c5a530ad06a9f3e9e1995",
-      "tradingDaysBehind": 0
+      "updatedAt": "2026-12-17 13:36 UTC",
+      "freshness": "delayed",
+      "sha256": "c6a293e1e05e349f185eebe9bb26a9b287666bbcc5815ec1ac7b7583a183f4fa",
+      "tradingDaysBehind": 5
     },
     "history": {
       "path": "history.json",
       "updatedAt": null,
       "freshness": "unknown",
-      "sha256": "256135422768d9ad945411f328f1a718472d91e1d2da050ac7fa09572806b3b2"
+      "sha256": "c449a78bfa050aee307d0aa22c78c8932bef51a2a9f43eff19115fd71c0b1ae0"
     },
     "insider": {
       "path": "insider/data/insider.json",
-      "updatedAt": "2026-09-08T07:51:32.831Z",
+      "updatedAt": "2026-12-22T10:21:32.239Z",
       "freshness": "normal",
-      "sha256": "580f0d9c0113eb5a342cd53d56df5fa988bbe3db6eb2d8f1dec48b8015c79f4e"
+      "sha256": "683444fd3a5bb961d39d604576861f75f91e487c8898c974d7e44f7022277015"
     },
     "lockup": {
       "path": "ipo-lockup/data/lockup.json",
-      "updatedAt": "2026-09-08T07:52:09.609Z",
+      "updatedAt": "2026-12-22T10:24:47.816Z",
       "freshness": "normal",
-      "sha256": "8445d3ab04f22c399ee8abd275427a66214e2b323b6b5c75186c31e96a87a62d"
+      "sha256": "60ec3f812724c93acc6fadf45b5d97c2a8283b0ea0b6093cfaed58eaa2b5e712"
     },
     "earnings": {
       "path": "earnings.json",
-      "updatedAt": "2026-09-10T10:38:09.281606+00:00",
+      "updatedAt": "2026-12-24T03:44:42.226432+00:00",
       "freshness": "normal",
-      "sha256": "26fb9c1bfe69750241c29323d0e99276ba83ba04d75751e3d5fbe9f970bf8078"
+      "sha256": "2d74c64c1d83d4f2504f53da1f9bb31061fcd33823af04d7a4e2f2eee224c560"
     },
     "economic": {
       "path": "economic_events.json",
-      "updatedAt": "2026-09-10 01:29 UTC",
+      "updatedAt": "2026-12-17 03:29 UTC",
       "freshness": "normal",
-      "sha256": "2a192dab2559aac7d47ad9d9a0f032bcd3f184fa25477b8c6637f65401f688f8"
+      "sha256": "cd327fb4cb13e21a2581e889540dea69a7a2e04305aba0a2a1eb36123e4ecf55"
     },
     "news": {
       "path": "news.json",
-      "updatedAt": "2026-09-10T10:42:50.179458+00:00",
+      "updatedAt": "2026-12-24T03:49:28.838911+00:00",
       "freshness": "normal",
-      "sha256": "ed7ca09c8cbfa3ee01d8eeee3752b9c5bafdc0f223c128e805df6f8a0b3da579"
+      "sha256": "de43b2efe2c1d90b2d011cb9bb52102f34b049bef2e60efb664b54b315e3665f"
     },
     "weekly": {
       "path": "weekly_summary.json",
-      "updatedAt": "2026-09-10T01:38:49+00:00",
+      "updatedAt": "2026-12-17T13:37:16+00:00",
       "freshness": "normal",
-      "sha256": "a5fa0365a401fc05bbcf3b9ea4b9f5c30cf3968fb98a6b99131539141417232f"
+      "sha256": "2e1ace0241a3e40d611d77ed51b50728a67d44ed20be2bee2d60c45ba1e8b050"
     },
     "stockDirectory": {
       "path": "stock_directory.json",
       "updatedAt": null,
       "freshness": "unknown",
-      "sha256": "db094b024bdabe126ff01e07cfb727255621aca7c4272b45061afeb61789945f"
+      "sha256": "7765f32975daa747f7e54dabb803c999aaf0f81b54c4b75f78dbefa06a2beece"
     },
     "replayManifest": {
       "path": "replay_data/manifest.json",
-      "updatedAt": "2026-09-10T01:38:44+00:00",
-      "freshness": "normal",
-      "sha256": "87dd9a93ac050e736aa110559da445254bbf5eb3764affce6e0731bc765d4798",
-      "tradingDaysBehind": 0
+      "updatedAt": "2026-12-17T13:36:56+00:00",
+      "freshness": "delayed",
+      "sha256": "7c24409538e9136a3cba5a8065a8c0a1fcee5477d8fb25e9f33ec7f6cfc1873b",
+      "tradingDaysBehind": 5
     }
   },
   "checks": {
     "sourceCount": 10,
-    "stockCount": 2967,
-    "historyLastDate": "2026-09-09",
-    "replaySnapshotCount": 124
+    "stockCount": 3001,
+    "historyLastDate": "2026-12-16",
+    "replaySnapshotCount": 191
   }
 }
