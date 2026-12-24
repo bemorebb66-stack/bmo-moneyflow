@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-24T03:44:42.226432+00:00",
+    "generatedAt": "2026-12-24T19:22:15.360958+00:00",
     "status": "ok",
     "from": "2026-11-09",
     "to": "2027-06-22",
-    "count": 9534,
+    "count": 9558,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
-      "trackedUniverseCount": 605,
+      "trackedUniverseCount": 604,
       "supplementalTickerCount": 151,
-      "supplementalEventCount": 878,
+      "supplementalEventCount": 844,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -8077,6 +8077,17 @@
       "dateKind": "provider-period"
     },
     {
+      "ticker": "ANT",
+      "company": "인류학 A급",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -12138000000.0,
+      "status": "awaiting-results",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals"
+    },
+    {
       "ticker": "AON",
       "company": "에이온",
       "date": "2025-09-30",
@@ -11625,6 +11636,17 @@
       "netIncomeActual": 1619000000.0
     },
     {
+      "ticker": "LNG",
+      "company": "셰니어 에너지",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 1049000000.0,
+      "status": "awaiting-results",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals"
+    },
+    {
       "ticker": "LNT",
       "company": "얼라이언트 에너지",
       "date": "2025-09-30",
@@ -13211,6 +13233,17 @@
       "revenueActual": 155080000.0
     },
     {
+      "ticker": "RKT",
+      "company": "로켓 컴퍼니스",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -124000000.0,
+      "status": "awaiting-results",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals"
+    },
+    {
       "ticker": "RL",
       "company": "랄프 로렌",
       "date": "2025-09-30",
@@ -13237,6 +13270,17 @@
       "periodEnd": "2025-09-30",
       "revenueActual": 1335582000.0,
       "netIncomeActual": 348536000.0
+    },
+    {
+      "ticker": "ROIV",
+      "company": "로이반트 사이언시스",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -113519000.0,
+      "status": "awaiting-results",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "ROK",
@@ -13454,6 +13498,17 @@
       "periodEnd": "2025-09-30",
       "netIncomeActual": 168285000.0,
       "revenueActual": 5017790000.0
+    },
+    {
+      "ticker": "SN",
+      "company": "샤크닌자",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 188729000.0,
+      "status": "awaiting-results",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "SNA",
@@ -14254,6 +14309,17 @@
       "periodEnd": "2025-09-30",
       "netIncomeActual": 701000000.0,
       "revenueActual": 4229000000.0
+    },
+    {
+      "ticker": "USAR",
+      "company": "USA 레어 어스",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -156680000.0,
+      "status": "awaiting-results",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "USB",
@@ -16185,6 +16251,17 @@
       "trackingTier": "popular-small-cap",
       "source": "Finnhub Company Earnings",
       "dateKind": "provider-period"
+    },
+    {
+      "ticker": "ANT",
+      "company": "인류학 A급",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -16858000000.0,
+      "status": "awaiting-results",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "AON",
@@ -19994,6 +20071,19 @@
       "netIncomeActual": 1344000000.0
     },
     {
+      "ticker": "LNG",
+      "company": "셰니어 에너지",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": 2302000000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 10.68,
+      "epsEstimate": 3.9375
+    },
+    {
       "ticker": "LNT",
       "company": "얼라이언트 에너지",
       "date": "2025-12-31",
@@ -21699,6 +21789,19 @@
       "revenueActual": 179652000.0
     },
     {
+      "ticker": "RKT",
+      "company": "로켓 컴퍼니스",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": 68022000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.11,
+      "epsEstimate": 0.0875
+    },
+    {
       "ticker": "RL",
       "company": "랄프 로렌",
       "date": "2025-12-31",
@@ -21725,6 +21828,19 @@
       "periodEnd": "2025-12-31",
       "revenueActual": 1422808000.0,
       "netIncomeActual": 392593000.0
+    },
+    {
+      "ticker": "ROIV",
+      "company": "로이반트 사이언시스",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -265891000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.38,
+      "epsEstimate": -0.324
     },
     {
       "ticker": "ROK",
@@ -22860,6 +22976,19 @@
       "periodEnd": "2025-12-31",
       "netIncomeActual": 653000000.0,
       "revenueActual": 4208000000.0
+    },
+    {
+      "ticker": "USAR",
+      "company": "USA 레어 어스",
+      "date": "2025-12-31",
+      "periodEnd": "2025-12-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -50205000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.476,
+      "epsEstimate": -0.1258
     },
     {
       "ticker": "USB",
@@ -28629,6 +28758,19 @@
       "netIncomeActual": 1488000000.0
     },
     {
+      "ticker": "LNG",
+      "company": "셰니어 에너지",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -3502000000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -16.75,
+      "epsEstimate": 4.231
+    },
+    {
       "ticker": "LNT",
       "company": "얼라이언트 에너지",
       "date": "2026-03-31",
@@ -30335,6 +30477,19 @@
       "revenueActual": 200348000.0
     },
     {
+      "ticker": "RKT",
+      "company": "로켓 컴퍼니스",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": 297000000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.15,
+      "epsEstimate": 0.1187
+    },
+    {
       "ticker": "RL",
       "company": "랄프 로렌",
       "date": "2026-03-31",
@@ -30361,6 +30516,19 @@
       "periodEnd": "2026-03-31",
       "revenueActual": 1431406000.0,
       "netIncomeActual": 398732000.0
+    },
+    {
+      "ticker": "ROIV",
+      "company": "로이반트 사이언시스",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": 302994000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.58,
+      "epsEstimate": -0.3523
     },
     {
       "ticker": "ROK",
@@ -31497,6 +31665,19 @@
       "periodEnd": "2026-03-31",
       "netIncomeActual": 531000000.0,
       "revenueActual": 3985000000.0
+    },
+    {
+      "ticker": "USAR",
+      "company": "USA 레어 어스",
+      "date": "2026-03-31",
+      "periodEnd": "2026-03-31",
+      "dateKind": "period-end",
+      "netIncomeActual": -66989000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.12,
+      "epsEstimate": -0.1394
     },
     {
       "ticker": "USB",
@@ -36181,10 +36362,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 6628000000.0
     },
     {
       "ticker": "GWW",
@@ -37234,6 +37415,19 @@
       "periodEnd": "2026-06-30",
       "revenueActual": 20063000000.0,
       "netIncomeActual": 1836000000.0
+    },
+    {
+      "ticker": "LNG",
+      "company": "셰니어 에너지",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 3068000000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 14.65,
+      "epsEstimate": 3.0695
     },
     {
       "ticker": "LNT",
@@ -38939,6 +39133,19 @@
       "revenueActual": 234066000.0
     },
     {
+      "ticker": "RKT",
+      "company": "로켓 컴퍼니스",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 230000000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.16,
+      "epsEstimate": 0.169
+    },
+    {
       "ticker": "RL",
       "company": "랄프 로렌",
       "date": "2026-06-30",
@@ -38965,6 +39172,19 @@
       "periodEnd": "2026-06-30",
       "revenueActual": 1463647000.0,
       "netIncomeActual": 383432000.0
+    },
+    {
+      "ticker": "ROIV",
+      "company": "로이반트 사이언시스",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -189837000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.26,
+      "epsEstimate": -0.336
     },
     {
       "ticker": "ROK",
@@ -40102,6 +40322,19 @@
       "periodEnd": "2026-06-30",
       "netIncomeActual": 753000000.0,
       "revenueActual": 4410000000.0
+    },
+    {
+      "ticker": "USAR",
+      "company": "USA 레어 어스",
+      "date": "2026-06-30",
+      "periodEnd": "2026-06-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -10333000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.15,
+      "epsEstimate": -0.1275
     },
     {
       "ticker": "USB",
@@ -48738,6 +48971,17 @@
       "source": "Finnhub Company Earnings"
     },
     {
+      "ticker": "ANT",
+      "company": "인류학 A급",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -23291000000.0,
+      "status": "awaiting-results",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals"
+    },
+    {
       "ticker": "AON",
       "company": "에이온",
       "date": "2026-09-30",
@@ -52487,6 +52731,19 @@
       "netIncomeActual": 1845000000.0
     },
     {
+      "ticker": "LNG",
+      "company": "셰니어 에너지",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 1170000000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 5.65,
+      "epsEstimate": 4.3058
+    },
+    {
       "ticker": "LNT",
       "company": "얼라이언트 에너지",
       "date": "2026-09-30",
@@ -54134,6 +54391,19 @@
       "epsEstimate": -0.0714
     },
     {
+      "ticker": "RKT",
+      "company": "로켓 컴퍼니스",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 709000000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": 0.15,
+      "epsEstimate": 0.145
+    },
+    {
       "ticker": "RL",
       "company": "랄프 로렌",
       "date": "2026-09-30",
@@ -54160,6 +54430,19 @@
       "source": "Yahoo Finance quarterly fundamentals",
       "epsActual": 2.91,
       "epsEstimate": 2.6998
+    },
+    {
+      "ticker": "ROIV",
+      "company": "로이반트 사이언시스",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": -191619000.0,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.29,
+      "epsEstimate": -0.3871
     },
     {
       "ticker": "ROK",
@@ -55233,6 +55516,19 @@
       "source": "Yahoo Finance quarterly fundamentals",
       "epsActual": 15.55,
       "epsEstimate": 14.0601
+    },
+    {
+      "ticker": "USAR",
+      "company": "USA 레어 어스",
+      "date": "2026-09-30",
+      "periodEnd": "2026-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 11706000.0,
+      "status": "reported",
+      "trackingTier": "popular-small-cap",
+      "source": "Yahoo Finance quarterly fundamentals",
+      "epsActual": -0.44,
+      "epsEstimate": -0.1612
     },
     {
       "ticker": "USB",
@@ -115121,7 +115417,7 @@
       "epsEstimate": 0.32,
       "revenueEstimate": 457185256.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -115133,7 +115429,7 @@
       "epsEstimate": 0.2929,
       "revenueEstimate": 205050200.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -117998,7 +118294,7 @@
       "epsEstimate": 1.428,
       "revenueEstimate": 2448000.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118057,7 +118353,7 @@
       "epsEstimate": 1.7685,
       "revenueEstimate": 620694602.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118336,7 +118632,7 @@
       "epsEstimate": -0.1311,
       "revenueEstimate": 4143750.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119049,7 +119345,7 @@
       "epsEstimate": -0.119,
       "revenueEstimate": 109650.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119196,7 +119492,7 @@
       "epsEstimate": -0.0076,
       "revenueEstimate": 104939505.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119932,7 +120228,7 @@
       "epsEstimate": 0.3839,
       "revenueEstimate": 340457001.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120451,7 +120747,7 @@
       "epsEstimate": -0.1591,
       "revenueEstimate": 3023307063.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120829,7 +121125,7 @@
       "epsEstimate": 0.7053,
       "revenueEstimate": 1681037183.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121032,7 +121328,7 @@
       "epsEstimate": 3.3759,
       "revenueEstimate": 368919165.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121915,7 +122211,7 @@
       "epsEstimate": 0.6318,
       "revenueEstimate": 1176034334.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
