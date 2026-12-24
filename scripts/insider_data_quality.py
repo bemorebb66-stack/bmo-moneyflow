@@ -602,6 +602,8 @@ def arithmetic_tolerance(shares: Decimal) -> Decimal:
 def validate_transactions(
     legs: Iterable[dict[str, Any]],
     market_quotes: dict[tuple[str, str], dict[str, Any]] | None = None,
+    *,
+    hold_unverified: bool = True,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
     market_quotes = market_quotes or {}
     accepted: list[dict[str, Any]] = []
@@ -668,6 +670,10 @@ def validate_transactions(
                             "severity": "review",
                             **details,
                         }
+                    )
+                elif status == "unverified" and hold_unverified:
+                    reasons.append(
+                        {"code": "MARKET_PRICE_UNVERIFIED", "severity": "review"}
                     )
 
         if reasons:
@@ -876,10 +882,11 @@ def build_dataset(
     market_quotes: dict[tuple[str, str], dict[str, Any]] | None = None,
     max_pending_rate: float = 0.05,
     min_market_coverage: float = 0.0,
+    hold_unverified: bool = True,
 ) -> tuple[dict[str, Any], dict[str, Any], dict[str, Any]]:
     canonical, amendment_pending, unique_filings = reconcile_amendments(filings)
     accepted_legs, validation_pending, coverage = validate_transactions(
-        canonical, market_quotes
+        canonical, market_quotes, hold_unverified=hold_unverified
     )
     pending = [*amendment_pending, *validation_pending]
     trades = aggregate_transactions(accepted_legs)
@@ -1268,6 +1275,7 @@ def cli(argv: list[str] | None = None) -> int:
         min_market_coverage=(
             0.0 if args.skip_market_fetch else args.min_market_coverage
         ),
+        hold_unverified=not args.skip_market_fetch,
     )
     if fetch_failures:
         result["pendingTrades"].extend(fetch_failures)

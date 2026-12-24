@@ -22,11 +22,14 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      # 검색 목록은 부가 정보다. 실패하면 기존 파일을 쓰고 시세 갱신은 계속한다.
+      # 시가총액 갱신에 쓰이므로 시세 수집보다 먼저 실행한다.
+      - name: Build full US-listed stock search directory
+        continue-on-error: true
+        run: python scripts/build_stock_directory.py
+
       - name: Fetch market data
         run: python fetch_data.py
-
-      - name: Build full US-listed stock search directory
-        run: python scripts/build_stock_directory.py
 
       - name: Store BVT Replay snapshot
         run: python scripts/build_replay_snapshot.py
