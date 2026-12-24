@@ -20,7 +20,7 @@ import {
   LIVE_META,
   LIVE_STOCKS,
 } from "@/lib/mock-data";
-import { fmtBp, fmtMoney, fmtPct } from "@/lib/format";
+import { fmtBp, fmtMoney, fmtMultiple } from "@/lib/format";
 import { LatestDailyBriefing } from "@/components/briefing-view";
 import { DailyMarketAnalysis } from "@/components/daily-market-analysis";
 import { EventCalendar } from "@/components/event-calendar";
@@ -93,7 +93,7 @@ function TodayPage() {
   if (!hasUsableSourceData(sourceStates.market)) {
     return (
       <DataPageFallback
-        title="오늘의 요약"
+        title="일간·주간 브리핑"
         description="오늘 미국 시장의 거래대금 집중과 주요 이벤트를 한눈에 확인합니다."
         state={sourceStates.market}
       />
@@ -103,8 +103,8 @@ function TodayPage() {
   return (
     <PageShell>
       <PageHeading
-        title="오늘의 요약"
-        description="장 마감 기준 네 가지 데이터의 핵심을 한 화면에서 확인하세요."
+        title="일간·주간 브리핑"
+        description="장 마감 기준 시장·종목·공시의 핵심을 한 화면에 모았습니다."
       />
       <DataSourcesStatus
         states={[
@@ -174,7 +174,7 @@ function TodayPage() {
                   </div>
                   <div className="text-[11px] text-muted-foreground tabular">
                     거래대금 {fmtMoney(s.volume)} · 전일 대비{" "}
-                    {fmtPct(s.volumeVs?.["1d"] ?? 0, 1)}
+                    {fmtMultiple(s.volumeVs?.["1d"] ?? 0)}
                   </div>
                 </div>
                 <DeltaText value={s.change} />
@@ -265,8 +265,8 @@ function TodayPage() {
                       </span>
                     </div>
                     <div className="text-[11px] text-muted-foreground tabular">
-                      해제일 {r.unlockDate} ·{" "}
-                      {r.estValue > 0 ? fmtMoney(r.estValue) : "가치 미수집"}
+                      해제일 {r.unlockDate}
+                      {r.estValue > 0 && ` · ${fmtMoney(r.estValue)}`}
                     </div>
                   </div>
                   <span

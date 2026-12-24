@@ -1,5 +1,6 @@
 import json
 import re
+import time
 from pathlib import Path
 from urllib.parse import urlencode
 from urllib.request import Request, urlopen
@@ -69,8 +70,15 @@ def fetch_rows():
         }
     )
     request = Request(f"{NASDAQ_SCREENER_URL}?{query}", headers=HEADERS)
-    with urlopen(request, timeout=60) as response:
-        payload = json.loads(response.read().decode("utf-8"))
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=30) as response:
+                payload = json.loads(response.read().decode("utf-8"))
+            break
+        except (OSError, ValueError):
+            if attempt == 2:
+                raise
+            time.sleep(5 * (attempt + 1))
     return payload.get("data", {}).get("rows", []) or []
 
 

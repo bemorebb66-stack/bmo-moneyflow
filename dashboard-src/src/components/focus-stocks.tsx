@@ -2,7 +2,7 @@ import { ArrowRight, Crosshair } from "lucide-react";
 import { Card, CardContent } from "./ui/card";
 import { MetricInfo } from "./metric-info";
 import { SURGE_STOCKS } from "@/lib/mock-data";
-import { fmtMoney, fmtPct } from "@/lib/format";
+import { fmtMoney, fmtMultiple, fmtPct } from "@/lib/format";
 import { cn } from "@/lib/utils";
 
 export function FocusStocks() {
@@ -32,9 +32,6 @@ export function FocusStocks() {
                 보장하지는 않습니다.
               </MetricInfo>
             </div>
-            <p className="text-[11px] text-muted-foreground">
-              시장 전체에서 섹터를 거쳐 실제 확인할 종목으로 이어집니다.
-            </p>
           </div>
           <a
             href="/scanner/"
@@ -47,7 +44,6 @@ export function FocusStocks() {
           {rows.map((stock) => {
             const change20d =
               stock.volumeVs?.["20d"] ?? (stock.volumeRatio - 1) * 100;
-            const ratio = Math.max(0, 1 + change20d / 100);
             return (
               <a
                 key={stock.ticker}
@@ -61,12 +57,12 @@ export function FocusStocks() {
                   <span className="ml-2 truncate text-xs text-muted-foreground">
                     {stock.name}
                   </span>
-                  <div className="truncate text-[11px] text-muted-foreground sm:hidden">
+                  <div className="truncate text-xs text-muted-foreground sm:hidden">
                     {stock.sector} · {fmtMoney(stock.volume)}
                   </div>
                 </div>
                 <div className="hidden text-right sm:block">
-                  <div className="text-[10px] text-muted-foreground">
+                  <div className="text-xs text-muted-foreground">
                     거래대금
                   </div>
                   <div className="text-sm font-medium tabular">
@@ -74,15 +70,15 @@ export function FocusStocks() {
                   </div>
                 </div>
                 <div className="text-right">
-                  <div className="text-[10px] text-muted-foreground">
+                  <div className="text-xs text-muted-foreground">
                     20일 평균 대비
                   </div>
                   <div className="text-sm font-semibold tabular text-brand">
-                    {ratio.toFixed(1)}배
+                    {fmtMultiple(change20d)}
                   </div>
                 </div>
                 <div className="text-right">
-                  <div className="text-[10px] text-muted-foreground">주가</div>
+                  <div className="text-xs text-muted-foreground">주가</div>
                   <div
                     className={cn(
                       "text-sm font-semibold tabular",

@@ -55,9 +55,9 @@ export function RotationSummary({
           ? `${bottomNames}의 거래대금 점유율이 축소`
           : "그룹별 거래대금 점유율 변화가 크지 않습니다";
   const description =
-    inflows.length && outflows.length
-      ? `${topNames}의 거래 비중이 확대됐고, ${bottomNames}에서는 시장 점유율이 축소됐습니다.`
-      : "전일 대비 거래대금 점유율이 유의미하게 변한 그룹만 표시합니다.";
+    inflows.length || outflows.length
+      ? null
+      : `${periodLabel} 대비 점유율이 뚜렷하게 변한 그룹이 없습니다.`;
 
   return (
     <section
@@ -74,9 +74,11 @@ export function RotationSummary({
           <p className="mt-2 text-base font-semibold leading-snug text-foreground sm:text-lg">
             {headline}
           </p>
-          <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
-            {description}
-          </p>
+          {description && (
+            <p className="mt-1.5 text-sm leading-relaxed text-muted-foreground">
+              {description}
+            </p>
+          )}
           <div className="mt-2 flex flex-wrap items-center justify-between gap-2">
             <TooltipProvider delayDuration={100}>
               <Tooltip>
@@ -110,7 +112,7 @@ export function RotationSummary({
               </Link>
             </div>
           </div>
-          <div className="mt-4 grid grid-cols-3 gap-3 border-t border-border/70 pt-4 text-sm">
+          <div className="mt-4 grid grid-cols-2 gap-3 border-t border-border/70 pt-4 text-sm">
             <Metric
               label="전체 거래대금"
               value={fmtMoney(totalVol)}
@@ -120,11 +122,6 @@ export function RotationSummary({
               label="가격 상승 그룹"
               value={`${advancers} / ${rows.length}`}
               tone="brand"
-            />
-            <Metric
-              label="가격 상승 비율"
-              value={`${Math.round((advancers / Math.max(1, rows.length)) * 100)}%`}
-              tone="success"
             />
           </div>
         </CardContent>
@@ -157,7 +154,7 @@ function Metric({
 }) {
   return (
     <div className="min-w-0">
-      <div className="text-[11px] text-muted-foreground">{label}</div>
+      <div className="text-xs text-muted-foreground">{label}</div>
       <div
         className={`truncate text-base font-semibold tabular ${
           tone === "brand"
@@ -209,7 +206,7 @@ function FlowCard({
             >
               <div className="min-w-0">
                 <div className="truncate text-sm font-medium">{r.name}</div>
-                <div className="truncate text-[11px] text-muted-foreground tabular">
+                <div className="truncate text-xs text-muted-foreground tabular">
                   {fmtMoney(r.volume)} · 점유율 {r.share.toFixed(1)}%
                 </div>
               </div>

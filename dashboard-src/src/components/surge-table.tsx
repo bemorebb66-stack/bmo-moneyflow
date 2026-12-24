@@ -26,13 +26,14 @@ import {
 } from "./ui/dropdown-menu";
 import { SignalBadge, DeltaText } from "./signal-badge";
 import { LIVE_STOCKS, SURGE_STOCKS, type MarketPeriod } from "@/lib/mock-data";
-import { fmtMcap, fmtMoney, fmtPct, fmtQuote } from "@/lib/format";
+import { fmtMcap, fmtMoney, fmtMultiple, fmtQuote } from "@/lib/format";
 import { cn } from "@/lib/utils";
 import { MetricInfo } from "./metric-info";
 import { ListPagination } from "./list-pagination";
 import { useResponsiveListLayout } from "@/hooks/use-responsive-list-layout";
 import { useUrlSearchState } from "@/hooks/use-url-search-state";
 import { useWatchlist } from "@/lib/user-library";
+import { useDataSources } from "@/lib/data-runtime";
 import { SaveStockButton } from "./save-stock-button";
 import { SavedScannerControls } from "./saved-scanner-controls";
 import {
@@ -52,10 +53,10 @@ import {
 } from "@/lib/list-state";
 
 const PERIODS: { id: MarketPeriod; label: string }[] = [
-  { id: "1d", label: "1일 대비" },
-  { id: "5d", label: "5일 대비" },
-  { id: "20d", label: "20일 대비" },
-  { id: "60d", label: "60일 대비" },
+  { id: "1d", label: "전일" },
+  { id: "5d", label: "5일 평균" },
+  { id: "20d", label: "20일 평균" },
+  { id: "60d", label: "60일 평균" },
 ];
 
 type SortKey = ScannerSortKey;
@@ -94,6 +95,8 @@ const PRESETS: { id: PresetId; label: string; detail: string }[] = [
     detail: "시가총액 2천억 달러 이상 · 20일 평균 대비 증가",
   },
 ];
+const HISTORY_SOURCE: readonly "history"[] = ["history"];
+const NO_SOURCE: readonly "history"[] = [];
 const PRESET_IDS = new Set(PRESETS.map((preset) => preset.id));
 const INSIGHT_FILTERS: { id: InsightFilter; label: string }[] = [
   { id: "all", label: "전체" },
@@ -113,12 +116,11 @@ const SORT_LABEL: Record<SortKey, string> = {
   price: "가격",
   change: "등락",
   volume: "거래대금",
-  "1d": "1D",
-  "5d": "5D",
-  "20d": "20D",
-  "60d": "60D",
+  "1d": "전일 대비",
+  "5d": "5일 평균 대비",
+  "20d": "20일 평균 대비",
+  "60d": "60일 평균 대비",
   marketCap: "시총",
-  momentum: "모멘텀",
   signal: "신호",
 };
 
@@ -127,12 +129,15 @@ const sortValue = (stock: (typeof SURGE_STOCKS)[number], key: SortKey) => {
   if (key === "change") return stock.change;
   if (key === "volume") return stock.volume;
   if (key === "marketCap") return stock.marketCap;
-  if (key === "momentum") return stock.volumeMomentum ?? -1;
   if (key === "signal") return SIGNAL_RANK[stock.signal];
   return stock.volumeVs?.[key] ?? 0;
 };
 
-export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
+export function SurgeTable({
+  dataVersion: marketVersion = 0,
+}: {
+  dataVersion?: number;
+}) {
   const listLayout = useResponsiveListLayout();
   const { params: urlParams, update: updateUrl } = useUrlSearchState();
   const [period, setPeriod] = useState<MarketPeriod>(() => {
@@ -194,6 +199,16 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
           : undefined,
     };
   });
+  // 20일선 돌파는 과거 거래대금이 있어야 계산됩니다. 파일이 커서 이 필터를 쓸 때만 불러옵니다.
+  const needsHistory = insight === "ma20-breakout";
+  const historyState = useDataSources(
+    needsHistory ? HISTORY_SOURCE : NO_SOURCE,
+  ).history;
+  const historyPending =
+    needsHistory && !historyState?.data && historyState?.phase !== "error";
+  const historyFailed =
+    needsHistory && !historyState?.data && historyState?.phase === "error";
+  const dataVersion = marketVersion + (historyState?.lastSuccessAt ?? 0);
   const watchlist = useWatchlist();
   const watch = watchlist.tickers;
   const pageSize = parsePageSize(urlParams.get("size"));
@@ -416,6 +431,11 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
     sort,
   ]);
   const paged = pageSlice(rows, requestedPage, pageSize);
+  const emptyMessage = historyPending
+    ? "과거 거래대금을 불러오는 중입니다."
+    : historyFailed
+      ? "과거 거래대금을 불러오지 못했습니다. 잠시 뒤 다시 시도해 주세요."
+      : "조건에 맞는 종목이 없습니다.";
 
   useEffect(() => {
     if (!dataVersion) return;
@@ -608,9 +628,9 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
                 거래대금 급증 종목
               </h2>
               <MetricInfo label="급증 기준">
-                선택 기간의 평균 거래대금과 당일 거래대금을 비교합니다. 20일
-                대비 +80%는 평소보다 1.8배 거래됐다는 뜻이며, 평균 거래대금이
-                작은 종목은 변화율이 크게 보일 수 있습니다.
+                당일 거래대금이 선택한 기간 평균의 몇 배인지 보여줍니다. 1.80배는
+                평소보다 80% 더 거래됐다는 뜻이며, 평균 거래대금이 작은 종목은
+                배수가 크게 보일 수 있습니다.
               </MetricInfo>
             </div>
             <p className="text-[11px] text-muted-foreground">
@@ -625,11 +645,11 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
           </div>
           <div className="flex min-w-0 flex-col gap-1 lg:ml-5">
             <span className="text-[10px] font-medium uppercase tracking-wide text-muted-foreground">
-              비교 기준
+              거래대금 비교 기준
             </span>
             <div
               role="tablist"
-              className="no-scrollbar inline-flex h-11 overflow-x-auto rounded-lg border border-border bg-surface p-0.5 sm:h-9"
+              className="no-scrollbar inline-flex min-h-11 overflow-x-auto rounded-lg border border-border bg-surface p-0.5 sm:min-h-9"
             >
               {PERIODS.map((item) => (
                 <button
@@ -641,7 +661,7 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
                     setSort({ key: item.id, mode: "desc" });
                   }}
                   className={cn(
-                    "min-h-10 whitespace-nowrap rounded-md px-3 py-1.5 text-xs font-medium sm:min-h-0",
+                    "min-h-10 shrink-0 whitespace-nowrap rounded-md px-3 py-1.5 text-xs font-medium sm:min-h-0",
                     period === item.id
                       ? "bg-brand text-brand-foreground"
                       : "text-muted-foreground hover:bg-secondary",
@@ -696,9 +716,6 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
           <div className="flex items-center justify-between gap-3">
             <div>
               <h2 className="text-xs font-semibold">빠른 프리셋</h2>
-              <p className="mt-0.5 text-[11px] text-muted-foreground">
-                조건을 누르면 즉시 적용되고 현재 주소에 저장됩니다.
-              </p>
             </div>
             {activePreset && (
               <span className="hidden text-[11px] text-muted-foreground sm:block">
@@ -797,10 +814,11 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
               sectorLeaderBySector={sectorLeaderBySector}
               watch={watch}
               onToggleWatch={toggleWatch}
+              emptyMessage={emptyMessage}
             />
           ) : (
             <div className="max-h-[680px] overflow-auto">
-              <table className="min-w-[1240px] w-full text-sm">
+              <table className="min-w-[1080px] w-full text-sm">
                 <caption className="sr-only">
                   거래대금 급증 종목 {rows.length}건 중 {paged.start + 1}~
                   {paged.end}번
@@ -834,7 +852,7 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
                     {PERIODS.map((item) => (
                       <SortableTh
                         key={item.id}
-                        label={`${item.id.toUpperCase()} 대비`}
+                        label={`${item.label} 대비`.replace(" 평균 대비", " 대비")}
                         sortKey={item.id}
                         sort={sort}
                         onSort={cycleSort}
@@ -844,12 +862,6 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
                     <SortableTh
                       label="시총"
                       sortKey="marketCap"
-                      sort={sort}
-                      onSort={cycleSort}
-                    />
-                    <SortableTh
-                      label="모멘텀"
-                      sortKey="momentum"
                       sort={sort}
                       onSort={cycleSort}
                     />
@@ -891,7 +903,7 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
                           />
                         </a>
                       </td>
-                      <td className="py-2.5 pr-3 text-xs">
+                      <td className="min-w-32 py-2.5 pr-3 text-xs">
                         <div>{stock.sector}</div>
                         <div className="text-[11px] text-muted-foreground">
                           {stock.industry || "산업 미수집"}
@@ -923,28 +935,18 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
                           >
                             <span
                               title={
-                                Math.abs(value) >= 200
-                                  ? "평균 거래대금이 작거나 일시적 거래가 집중되면 변화율이 크게 확대될 수 있습니다."
+                                value >= 200
+                                  ? "평균 거래대금이 작거나 일시적 거래가 집중되면 배수가 크게 확대될 수 있습니다."
                                   : undefined
                               }
                             >
-                              {fmtPct(value)}
-                              {Math.abs(value) >= 200 && period === item.id && (
-                                <sup className="ml-0.5 text-[8px] text-warning">
-                                  주의
-                                </sup>
-                              )}
+                              {fmtMultiple(value)}
                             </span>
                           </td>
                         );
                       })}
                       <td className="whitespace-nowrap py-2.5 pr-3 text-right tabular text-muted-foreground">
                         {fmtMcap(stock.marketCap)}
-                      </td>
-                      <td className="whitespace-nowrap py-2.5 pr-3 text-right font-semibold tabular">
-                        {stock.volumeMomentum == null
-                          ? "-"
-                          : `${stock.volumeMomentum}점`}
                       </td>
                       <td className="whitespace-nowrap py-2.5 pr-3">
                         <SignalBadge signal={stock.signal} size="xs" />
@@ -989,10 +991,10 @@ export function SurgeTable({ dataVersion = 0 }: { dataVersion?: number }) {
                   {rows.length === 0 && (
                     <tr>
                       <td
-                        colSpan={13}
+                        colSpan={12}
                         className="py-12 text-center text-sm text-muted-foreground"
                       >
-                        검색 결과가 없습니다.
+                        {emptyMessage}
                       </td>
                     </tr>
                   )}
@@ -1038,6 +1040,7 @@ function MobileStockList({
   sectorLeaderBySector,
   watch,
   onToggleWatch,
+  emptyMessage,
 }: {
   rows: (typeof SURGE_STOCKS)[number][];
   start: number;
@@ -1045,11 +1048,12 @@ function MobileStockList({
   sectorLeaderBySector: Map<string, string>;
   watch: string[];
   onToggleWatch: (ticker: string) => void;
+  emptyMessage: string;
 }) {
   if (rows.length === 0) {
     return (
       <div className="py-12 text-center text-sm text-muted-foreground md:hidden">
-        검색 결과가 없습니다.
+        {emptyMessage}
       </div>
     );
   }
@@ -1092,11 +1096,11 @@ function MobileStockList({
                 <SignalBadge signal={stock.signal} size="xs" />
               </div>
 
-              <div className="mt-3 grid grid-cols-2 gap-2 rounded-lg border border-border/70 bg-surface-2/55 p-2.5 min-[520px]:grid-cols-5">
+              <div className="mt-3 grid grid-cols-2 gap-2 rounded-lg border border-border/70 bg-surface-2/55 p-2.5 min-[520px]:grid-cols-4">
                 <MobileMetric label="거래대금" value={fmtMoney(stock.volume)} />
                 <MobileMetric
-                  label={`${period.toUpperCase()} 대비`}
-                  value={fmtPct(periodValue)}
+                  label={SORT_LABEL[period]}
+                  value={fmtMultiple(periodValue)}
                   tone={
                     periodValue > 0
                       ? "success"
@@ -1110,15 +1114,6 @@ function MobileStockList({
                 <MobileMetric
                   label="등락"
                   value={<DeltaText value={stock.change} />}
-                />
-                <MobileMetric
-                  label="모멘텀"
-                  value={
-                    stock.volumeMomentum == null
-                      ? "-"
-                      : `${stock.volumeMomentum}점`
-                  }
-                  emphasized={stock.volumeBreakout20}
                 />
               </div>
 
@@ -1154,21 +1149,11 @@ function StockReasonBadges({
   stock: (typeof SURGE_STOCKS)[number];
   sectorLeader: boolean;
 }) {
-  const change20d = stock.volumeVs?.["20d"] ?? 0;
+  // 거래대금 배수와 등락률은 옆 열에 있으므로, 열에 없는 정보만 표시합니다.
   const reasons = [
     stock.volumeBreakout20 ? "20일 거래대금선 돌파" : "",
-    change20d >= 30
-      ? `20일 평균 대비 ${(1 + change20d / 100).toFixed(1)}배`
-      : "",
-    change20d > 0 && stock.change > 0
-      ? "상승 동반 확대"
-      : change20d > 0 && stock.change < 0
-        ? "하락 동반 확대"
-        : "",
     sectorLeader ? `${stock.sector} 거래대금 1위` : "",
-  ]
-    .filter(Boolean)
-    .slice(0, 3);
+  ].filter(Boolean);
 
   if (!reasons.length) return null;
   return (
@@ -1176,7 +1161,7 @@ function StockReasonBadges({
       {reasons.map((reason) => (
         <span
           key={reason}
-          className="rounded border border-brand/15 bg-brand/[0.06] px-1.5 py-0.5 text-[9px] font-medium text-brand"
+          className="rounded border border-brand/15 bg-brand/[0.06] px-1.5 py-0.5 text-[11px] font-medium text-brand"
         >
           {reason}
         </span>

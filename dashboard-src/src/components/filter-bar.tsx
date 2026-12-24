@@ -40,7 +40,7 @@ export function FilterBar({
   onQuery,
 }: Props) {
   return (
-    <div className="sticky top-14 z-30 -mx-4 border-y border-border/70 bg-background/90 px-4 py-3 backdrop-blur supports-[backdrop-filter]:bg-background/70 lg:mx-0 lg:rounded-xl lg:border">
+    <div className="z-30 -mx-4 lg:sticky lg:top-14 border-y border-border/70 bg-background/90 px-4 py-3 backdrop-blur supports-[backdrop-filter]:bg-background/70 lg:mx-0 lg:rounded-xl lg:border">
       <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:gap-4">
         <FilterGroup label="분류">
           <Segmented
@@ -168,7 +168,7 @@ function Segmented<T extends string>({
       >
         <div
           role="tablist"
-          className="inline-flex h-11 items-center gap-0.5 rounded-lg border border-border bg-surface p-0.5 lg:h-10"
+          className="inline-flex min-h-11 items-center gap-0.5 rounded-lg border border-border bg-surface p-0.5 lg:min-h-10"
         >
           {options.map((opt) => {
             const active = opt.id === value;

@@ -182,7 +182,7 @@ function LockupPage() {
           <SummaryCard label="과거 이력" value={`${past.length}건`} />
         </section>
 
-        <div className="sticky top-14 z-30 -mx-4 space-y-3 border-y border-border/70 bg-background/95 px-4 py-3 backdrop-blur lg:mx-0 lg:rounded-xl lg:border">
+        <div className="z-30 -mx-4 space-y-3 lg:sticky lg:top-14 border-y border-border/70 bg-background/95 px-4 py-3 backdrop-blur lg:mx-0 lg:rounded-xl lg:border">
           <div className="flex flex-col gap-3 lg:flex-row lg:items-end">
             <Segmented
               label="구분"
@@ -277,7 +277,7 @@ function LockupCard({ row }: { row: LockupRow }) {
           <div className="flex flex-wrap items-center gap-2">
             <a
               href={`/stock/?ticker=${encodeURIComponent(row.ticker)}`}
-              className="font-mono text-sm font-semibold hover:text-brand"
+              className="inline-flex items-center font-mono text-sm font-semibold hover:text-brand"
             >
               {row.ticker}
             </a>
@@ -292,28 +292,32 @@ function LockupCard({ row }: { row: LockupRow }) {
       </div>
 
       <dl className="grid grid-cols-2 gap-x-4 gap-y-2 text-xs">
-        <Metric label="IPO일" value={row.ipoDate || "미수집"} />
-        <Metric label={unlockDateLabel(row)} value={row.unlockDate || "미수집"} />
-        <Metric
-          label="락업 기간"
-          value={row.lockupDays ? `${row.lockupDays}일` : "미수집"}
-        />
-        <div>
-          <dt className="text-muted-foreground">해제 물량</dt>
-          <dd className="mt-0.5">
-            <UnlockAmount row={row} />
-          </dd>
-        </div>
-        <Metric
-          label="시가총액"
-          value={row.marketCap > 0 ? fmtMcap(row.marketCap) : "미수집"}
-        />
-        <div className="col-span-2">
-          <dt className="text-muted-foreground">해제일 전후 시장 반응</dt>
-          <dd className="mt-0.5">
-            <ReactionBlock row={row} />
-          </dd>
-        </div>
+        {row.ipoDate && <Metric label="IPO일" value={row.ipoDate} />}
+        {row.unlockDate && (
+          <Metric label={unlockDateLabel(row)} value={row.unlockDate} />
+        )}
+        {row.lockupDays ? (
+          <Metric label="락업 기간" value={`${row.lockupDays}일`} />
+        ) : null}
+        {hasUnlockAmount(row) && (
+          <div>
+            <dt className="text-muted-foreground">해제 물량</dt>
+            <dd className="mt-0.5">
+              <UnlockAmount row={row} />
+            </dd>
+          </div>
+        )}
+        {hasMarketCap(row) && (
+          <Metric label="시가총액" value={fmtMcap(row.marketCap)} />
+        )}
+        {hasReaction(row) && (
+          <div className="col-span-2">
+            <dt className="text-muted-foreground">해제일 전후 시장 반응</dt>
+            <dd className="mt-0.5">
+              <ReactionBlock row={row} />
+            </dd>
+          </div>
+        )}
       </dl>
 
       <RuleBlock row={row} />
@@ -322,9 +326,21 @@ function LockupCard({ row }: { row: LockupRow }) {
   );
 }
 
+const hasUnlockAmount = (row: LockupRow) => row.unlockShares > 0;
+const hasMarketCap = (row: LockupRow) => row.marketCap > 0;
+const hasReaction = (row: LockupRow) =>
+  row.datePrecision !== "conditional-max" &&
+  (row.postPriceReturn != null || Boolean(row.postTradingValueRatio));
+
 function LockupTable({ rows }: { rows: LockupRow[] }) {
+  // 현재 목록에 값이 하나도 없는 열은 통째로 숨깁니다.
+  const showAmount = rows.some(hasUnlockAmount);
+  const showReaction = rows.some(hasReaction);
+  const showMarketCap = rows.some(hasMarketCap);
+  const columnCount =
+    6 + Number(showAmount) + Number(showReaction) + Number(showMarketCap);
   return (
-    <table className="w-full min-w-[1320px] text-sm">
+    <table className="w-full min-w-[960px] text-sm">
       <thead className="bg-surface-2/60 text-[11px] text-muted-foreground">
         <tr>
           <TableHead>종목</TableHead>
@@ -332,9 +348,9 @@ function LockupTable({ rows }: { rows: LockupRow[] }) {
           <TableHead>해제 기준일</TableHead>
           <TableHead>남은 기간</TableHead>
           <TableHead>락업 조건</TableHead>
-          <TableHead>해제 물량</TableHead>
-          <TableHead>해제일 전후 시장 반응</TableHead>
-          <TableHead>시가총액</TableHead>
+          {showAmount && <TableHead>해제 물량</TableHead>}
+          {showReaction && <TableHead>해제일 전후 시장 반응</TableHead>}
+          {showMarketCap && <TableHead>시가총액</TableHead>}
           <TableHead>검증 상태·근거</TableHead>
         </tr>
       </thead>
@@ -348,7 +364,7 @@ function LockupTable({ rows }: { rows: LockupRow[] }) {
               <div className="flex items-center gap-2">
                 <a
                   href={`/stock/?ticker=${encodeURIComponent(row.ticker)}`}
-                  className="font-mono text-[13px] font-semibold hover:text-brand"
+                  className="inline-flex items-center font-mono text-[13px] font-semibold hover:text-brand"
                 >
                   {row.ticker}
                 </a>
@@ -358,12 +374,12 @@ function LockupTable({ rows }: { rows: LockupRow[] }) {
                 {row.company}
               </div>
             </td>
-            <td className="px-4 py-3 tabular">{row.ipoDate || "미수집"}</td>
+            <td className="px-4 py-3 tabular">{row.ipoDate || <EmptyCell />}</td>
             <td className="px-4 py-3 font-medium tabular">
               <span className="block text-[10px] text-muted-foreground">
                 {unlockDateLabel(row)}
               </span>
-              {row.unlockDate || "미수집"}
+              {row.unlockDate || <EmptyCell />}
             </td>
             <td className="px-4 py-3">
               <DdayBadge days={row.daysLeft} />
@@ -371,15 +387,21 @@ function LockupTable({ rows }: { rows: LockupRow[] }) {
             <td className="max-w-72 px-4 py-3">
               <RuleBlock row={row} compact />
             </td>
-            <td className="px-4 py-3 tabular">
-              <UnlockAmount row={row} />
-            </td>
-            <td className="min-w-64 px-4 py-3">
-              <ReactionBlock row={row} />
-            </td>
-            <td className="px-4 py-3 tabular">
-              {row.marketCap > 0 ? fmtMcap(row.marketCap) : "미수집"}
-            </td>
+            {showAmount && (
+              <td className="px-4 py-3 tabular">
+                {hasUnlockAmount(row) ? <UnlockAmount row={row} /> : <EmptyCell />}
+              </td>
+            )}
+            {showReaction && (
+              <td className="min-w-64 px-4 py-3">
+                {hasReaction(row) ? <ReactionBlock row={row} /> : <EmptyCell />}
+              </td>
+            )}
+            {showMarketCap && (
+              <td className="px-4 py-3 tabular">
+                {hasMarketCap(row) ? fmtMcap(row.marketCap) : <EmptyCell />}
+              </td>
+            )}
             <td className="max-w-72 px-4 py-3">
               <SourceBlock row={row} compact />
             </td>
@@ -387,7 +409,7 @@ function LockupTable({ rows }: { rows: LockupRow[] }) {
         ))}
         {rows.length === 0 && (
           <tr>
-            <td colSpan={9}>
+            <td colSpan={columnCount}>
               <EmptyState />
             </td>
           </tr>
@@ -475,7 +497,7 @@ function VerificationBadge({
         ? {
             label: "조건부 최대일",
             icon: FileSearch,
-            cls: "border-warning/30 bg-warning/10 text-warning-foreground",
+            cls: "border-warning/30 bg-warning/10 text-warning",
           }
         : state === "estimated"
           ? {
@@ -508,6 +530,15 @@ function VerificationBadge({
   );
 }
 
+function EmptyCell() {
+  return (
+    <span className="text-muted-foreground/60">
+      <span aria-hidden>–</span>
+      <span className="sr-only">확인된 값 없음</span>
+    </span>
+  );
+}
+
 function MajorBadge() {
   return (
     <span className="inline-flex items-center gap-1 rounded-md border border-brand/25 bg-brand/10 px-1.5 py-0.5 text-[10px] font-medium text-brand">
@@ -518,10 +549,6 @@ function MajorBadge() {
 }
 
 function UnlockAmount({ row }: { row: LockupRow }) {
-  if (!(row.unlockShares > 0)) {
-    return <span className="text-muted-foreground">미수집</span>;
-  }
-
   const impact = row.supplyImpact
     ? {
         high: {
@@ -574,14 +601,6 @@ function UnlockAmount({ row }: { row: LockupRow }) {
 }
 
 function ReactionBlock({ row }: { row: LockupRow }) {
-  if (row.datePrecision === "conditional-max") {
-    return (
-      <span className="text-[11px] text-muted-foreground">
-        조건부 일정 · 실제 해제일 확인 필요
-      </span>
-    );
-  }
-
   if (row.postPriceReturn == null) {
     return (
       <span className="text-[11px] text-muted-foreground">
@@ -703,7 +722,7 @@ function Segmented({
             className={cn(
               "h-8 shrink-0 rounded-md px-3 text-xs font-medium",
               value === option.id
-                ? "bg-brand text-white shadow-sm"
+                ? "bg-brand text-brand-foreground shadow-sm"
                 : "text-muted-foreground hover:text-foreground",
             )}
           >

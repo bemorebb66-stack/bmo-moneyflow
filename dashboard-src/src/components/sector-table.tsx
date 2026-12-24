@@ -70,9 +70,6 @@ export function SectorTable({
       <CardContent className="p-0">
         <div className="flex items-center justify-between border-b border-border/70 px-4 py-3 sm:px-5">
           <div>
-            <div className="mb-1 text-[10px] font-semibold uppercase tracking-[0.14em] text-brand">
-              섹터 흐름표
-            </div>
             <div className="flex items-center gap-1">
               <h2 className="text-base font-semibold sm:text-lg">
                 {categoryLabel} 목록

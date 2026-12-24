@@ -22,7 +22,6 @@ export type ScannerSortKey =
   | "volume"
   | ScannerPeriod
   | "marketCap"
-  | "momentum"
   | "signal";
 export type ScannerSortMode = "desc" | "asc" | "average";
 
@@ -105,7 +104,6 @@ const SORT_KEYS = new Set<ScannerSortKey>([
   "20d",
   "60d",
   "marketCap",
-  "momentum",
   "signal",
 ]);
 const SORT_MODES = new Set<ScannerSortMode>(["desc", "asc", "average"]);

@@ -65,7 +65,7 @@ export function WeeklyMarketSummary() {
         <h2 id="weekly-summary-title" className="mb-3 text-lg font-semibold">
           주간 시장 요약
         </h2>
-        <DataSourcesStatus states={[state]} className="mb-3" />
+        <DataSourcesStatus states={[state]} className="mb-3" showAll />
         {loading ? (
           <Skeleton className="h-64 rounded-xl" />
         ) : (
@@ -168,7 +168,7 @@ export function WeeklyMarketSummary() {
                 "rounded-full border px-2.5 py-1 text-[11px] font-medium",
                 current.status === "complete"
                   ? "border-success/25 bg-success/10 text-success"
-                  : "border-warning/30 bg-warning/10 text-warning-foreground",
+                  : "border-warning/30 bg-warning/10 text-warning",
               )}
             >
               {current.status === "complete" ? "주간 확정" : "진행 중"}

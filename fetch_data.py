@@ -10,6 +10,8 @@ import math
 import os
 import sys
 import time
+from datetime import datetime, time as clock_time
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 import requests
@@ -111,25 +113,83 @@ def read_iwb_holdings(limit=None):
     return read_blackrock_holdings(IWB_HOLDINGS_XLS, limit)
 
 
+# 요청 제한에 걸린 종목을 다시 받기 전 대기 시간(초)
+YF_RETRY_WAITS = (60, 120, 240)
+YF_RETRY_CHUNK_SIZE = 100
+
+
+def download_chunk(chunk):
+    df = yf.download(chunk, period="200d", interval="1d",
+                     auto_adjust=False, actions=True, repair=True, group_by="ticker",
+                     threads=True, progress=False)
+    if len(chunk) == 1 and not isinstance(df.columns, pd.MultiIndex):
+        df.columns = pd.MultiIndex.from_product([chunk, df.columns])
+    return df
+
+
+def symbols_without_prices(prices, symbols):
+    """Return symbols for which the download produced no close at all."""
+    missing = []
+    for symbol in symbols:
+        try:
+            if prices[symbol]["Close"].notna().any():
+                continue
+        except (KeyError, TypeError):
+            pass
+        missing.append(symbol)
+    return missing
+
+
 def download_prices(symbols):
     frames = []
+    pending = []
     for i in range(0, len(symbols), YF_CHUNK_SIZE):
         chunk = symbols[i:i + YF_CHUNK_SIZE]
         print(f"  가격 데이터 묶음 {i//YF_CHUNK_SIZE + 1}: {len(chunk)}종목")
-        df = yf.download(chunk, period="200d", interval="1d",
-                         auto_adjust=False, actions=True, repair=True, group_by="ticker",
-                         threads=True, progress=False)
-        if len(chunk) == 1 and not isinstance(df.columns, pd.MultiIndex):
-            df.columns = pd.MultiIndex.from_product([chunk, df.columns])
-        frames.append(df)
+        df = download_chunk(chunk)
+        missing = symbols_without_prices(df, chunk)
+        pending.extend(missing)
+        frames.append(df.drop(columns=missing, level=0, errors="ignore"))
         time.sleep(1)
+
+    # repair=True는 빈 종가마다 추가 요청을 보내 Yahoo 요청 제한에 걸리기 쉽다.
+    for wait in YF_RETRY_WAITS:
+        if not pending:
+            break
+        print(f"  누락 {len(pending)}종목: {wait}초 뒤 재시도")
+        time.sleep(wait)
+        still_missing = []
+        for i in range(0, len(pending), YF_RETRY_CHUNK_SIZE):
+            chunk = pending[i:i + YF_RETRY_CHUNK_SIZE]
+            df = download_chunk(chunk)
+            missing = symbols_without_prices(df, chunk)
+            still_missing.extend(missing)
+            frames.append(df.drop(columns=missing, level=0, errors="ignore"))
+            time.sleep(5)
+        pending = still_missing
+    if pending:
+        print(f"  [경고] 끝까지 받지 못한 종목: {len(pending)}개")
     if not frames:
         return pd.DataFrame()
     return pd.concat(frames, axis=1)
 
 
-def select_complete_market_date(prices, symbols, minimum_ratio=0.8):
-    """Return the newest session populated for most of the tracked universe."""
+NEW_YORK = ZoneInfo("America/New_York")
+# 정규장 마감(16:00) 뒤 Yahoo 일봉이 확정될 여유. 조기 폐장일에는 늦게 인정될 뿐 안전하다.
+SESSION_FINAL_TIME = clock_time(16, 20)
+
+
+def is_session_final(session, now=None):
+    """Return whether a YYYY-MM-DD US session has closed, whenever the job runs."""
+    current = (now or datetime.now(NEW_YORK)).astimezone(NEW_YORK)
+    today = current.date().isoformat()
+    if session == today:
+        return current.time() >= SESSION_FINAL_TIME
+    return session < today
+
+
+def select_complete_market_date(prices, symbols, minimum_ratio=0.8, now=None):
+    """Return the newest closed session populated for most of the tracked universe."""
     coverage = {}
     for symbol in symbols:
         try:
@@ -149,7 +209,7 @@ def select_complete_market_date(prices, symbols, minimum_ratio=0.8):
     complete_sessions = [
         session
         for session in recent_sessions
-        if coverage[session] >= minimum_coverage
+        if coverage[session] >= minimum_coverage and is_session_final(session, now)
     ]
     if not complete_sessions:
         return None, coverage
@@ -158,6 +218,7 @@ def select_complete_market_date(prices, symbols, minimum_ratio=0.8):
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SECTOR_MAP_PATH = os.path.join(HERE, "sector_map.json")
+STOCK_DIRECTORY_PATH = os.path.join(HERE, "stock_directory.json")
 CUSTOM_GROUPS_PATH = os.path.join(HERE, "custom_groups.json")
 DATA_PATH = os.path.join(HERE, "data.json")
 HISTORY_PATH = os.path.join(HERE, "history.json")
@@ -545,6 +606,30 @@ def update_korean_names(tickers, universes, cache):
     return cache
 
 
+def accept_market_cap(previous, latest):
+    """Decide whether a directory market cap may replace the cached one."""
+    # TODO(human): 직전 값 대비 급변한 시가총액을 어떻게 처리할지 정하기
+    return latest > 0
+
+
+def refresh_market_caps(cache, directory):
+    """Update cached market caps from the daily Nasdaq listing directory."""
+    latest_caps = {
+        str(row.get("ticker") or "").replace(".", "-").replace("/", "-"):
+            int(row.get("marketCap") or 0)
+        for row in directory.get("stocks", [])
+    }
+    updated = 0
+    for ticker, meta in cache.items():
+        previous = int(meta.get("mcap") or 0)
+        latest = latest_caps.get(ticker, 0)
+        if latest != previous and accept_market_cap(previous, latest):
+            meta["mcap"] = latest
+            updated += 1
+    print(f"시가총액 갱신: {updated}종목")
+    return cache
+
+
 def cap_bucket(m):
     if not m:
         return "기타"
@@ -567,6 +652,7 @@ def main():
     cache = load_json(SECTOR_MAP_PATH, {})
     tickers, universes = get_universe(cache)
     cache = update_sector_map(tickers, cache)
+    cache = refresh_market_caps(cache, load_json(STOCK_DIRECTORY_PATH, {}))
     cache = update_korean_names(tickers, universes, cache)
     for t, labels in universes.items():
         if t in cache:

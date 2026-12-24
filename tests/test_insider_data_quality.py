@@ -176,6 +176,25 @@ class InsiderDataQualityTests(unittest.TestCase):
         self.assertEqual(1126, rows[0]["shares"])
         self.assertEqual(2, rows[0]["transactionCount"])
 
+    def test_trade_without_market_quote_is_held_for_review(self) -> None:
+        leg = {
+            "transactionId": "0002125667-26-000005:nonDerivative:0",
+            "ticker": "SHMD",
+            "txDate": "2006-11-25",
+            "filedDate": "2026-11-25",
+            "shares": Decimal("60000"),
+            "price": Decimal("1731429"),
+            "value": Decimal("103885740000"),
+        }
+
+        accepted, pending, _ = validate_transactions([leg], self.market)
+        self.assertEqual([], accepted)
+        self.assertEqual("MARKET_PRICE_UNVERIFIED", pending[0]["reasonCode"])
+
+        accepted, pending, _ = validate_transactions([leg], hold_unverified=False)
+        self.assertEqual(1, len(accepted))
+        self.assertEqual([], pending)
+
     def test_public_amount_cross_check_blocks_tampering(self) -> None:
         bad = {
             "ticker": "OK",

@@ -442,7 +442,7 @@ export function EventCalendar({
                   <span
                     className={cn(
                       "grid h-5 w-5 place-items-center rounded-full text-[10px] tabular sm:h-6 sm:w-6 sm:text-xs",
-                      key === LIVE_META.asOf && "bg-brand text-white",
+                      key === LIVE_META.asOf && "bg-brand text-brand-foreground",
                     )}
                   >
                     {day.getDate()}
