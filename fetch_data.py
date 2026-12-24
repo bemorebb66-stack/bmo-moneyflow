@@ -10,7 +10,7 @@ import math
 import os
 import sys
 import time
-from datetime import datetime, time as clock_time
+from datetime import datetime, time as clock_time, timezone
 from zoneinfo import ZoneInfo
 
 import pandas as pd
@@ -29,23 +29,14 @@ from scripts.signal_engine import (
 
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"}
 
+# 위키백과는 브라우저로 위장한 자동 요청을 막는다. 자동 수집임을 밝힌다.
+WIKI_UA = {"User-Agent": "index-membership-fetcher/1.0 (python-requests)"}
+
 
 def read_wiki_tables(url):
-    resp = requests.get(url, headers=UA, timeout=30)
+    resp = requests.get(url, headers=WIKI_UA, timeout=30)
     resp.raise_for_status()
     return pd.read_html(StringIO(resp.text))
-
-
-def read_wiki_api_tables(page):
-    resp = requests.get(
-        "https://en.wikipedia.org/w/api.php",
-        headers=UA,
-        params={"action": "parse", "page": page, "prop": "text", "format": "json"},
-        timeout=30,
-    )
-    resp.raise_for_status()
-    html = resp.json()["parse"]["text"]["*"]
-    return pd.read_html(StringIO(html))
 
 
 def read_blackrock_holdings(url, limit=None):
@@ -83,9 +74,12 @@ def read_blackrock_holdings(url, limit=None):
     tcol = lower.get("ticker") or lower.get("symbol")
     ncol = lower.get("name") or lower.get("holding name")
     wcol = lower.get("weight (%)") or lower.get("weight")
+    acol = lower.get("asset class")
     if tcol is None:
         raise ValueError("IWM holdings 파일에 ticker 컬럼이 없습니다")
 
+    if acol is not None:  # 현금·선물·담보는 종목이 아니다
+        df = df[df[acol].str.strip().str.lower() == "equity"]
     if wcol is not None:
         df["_w"] = pd.to_numeric(df[wcol], errors="coerce").fillna(0)
         df = df.sort_values("_w", ascending=False)
@@ -222,16 +216,16 @@ STOCK_DIRECTORY_PATH = os.path.join(HERE, "stock_directory.json")
 CUSTOM_GROUPS_PATH = os.path.join(HERE, "custom_groups.json")
 DATA_PATH = os.path.join(HERE, "data.json")
 HISTORY_PATH = os.path.join(HERE, "history.json")
+INDEX_MEMBERS_PATH = os.path.join(HERE, "index_members.json")
 KOREAN_NAMES_PATH = os.path.join(HERE, "korean_names.json")
 HISTORY_DAYS = 120
 MARKET_INDEX_SYMBOLS = ["^GSPC", "^RUT", "^DJI", "^NDX"]
 
 WIKI_SP500 = "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
-WIKI_NDX = "https://en.wikipedia.org/wiki/Nasdaq-100"
 WIKI_DOW = "https://en.wikipedia.org/wiki/Dow_Jones_Industrial_Average"
-NASDAQ_100_API = "https://api.nasdaq.com/api/quote/list-type/nasdaq100"
 IWM_HOLDINGS_XLS = "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appSubType=ISHARES&appType=PRODUCT_PAGE&component=fundDownload&locale=en_US&portfolioId=239710&targetSite=us-ishares&userType=individual"
 IWB_HOLDINGS_XLS = "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appSubType=ISHARES&appType=PRODUCT_PAGE&component=fundDownload&locale=en_US&portfolioId=239707&targetSite=us-ishares&userType=individual"
+NDX_HOLDINGS_XLS = "https://www.blackrock.com/varnish-api/blk-one01-product-data/product-data/api/v1/get-fund-document?appSubType=ISHARES&appType=PRODUCT_PAGE&component=fundDownload&locale=en_US&portfolioId=351653&targetSite=us-ishares&userType=individual"  # iShares Nasdaq 100 ETF
 RUSSELL_MODE = os.getenv("MONEY_FLOW_RUSSELL_MODE", "all").strip().lower()  # off / top / all
 RUSSELL_MAX = int(os.getenv("MONEY_FLOW_RUSSELL_MAX", "600"))
 RUSSELL1000_MAX = int(os.getenv("MONEY_FLOW_RUSSELL1000_MAX", "1000"))
@@ -368,90 +362,60 @@ def load_json(path, default):
         return default
 
 
+def read_sp500_members():
+    table = read_wiki_tables(WIKI_SP500)[0]
+    return {
+        str(r["Symbol"]).strip().replace(".", "-"): str(r["Security"]).strip()
+        for _, r in table.iterrows()
+    }
+
+
+def read_nasdaq100_members():
+    return read_blackrock_holdings(NDX_HOLDINGS_XLS, limit=0)
+
+
+def load_index_members(label, fetch, minimum, saved):
+    """지수 구성종목을 받는다. 못 받거나 너무 적으면 마지막 정상 목록을 쓴다.
+
+    조용히 비워 두면 지수 분류와 그 지수에만 속한 종목이 통째로 사라진다.
+    """
+    try:
+        members = fetch()
+        if len(members) < minimum:
+            raise ValueError(f"{len(members)}종목만 받음 (최소 {minimum}종목)")
+        saved[label] = {
+            "as_of": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
+            "members": dict(sorted(members.items())),
+        }
+        print(f"{label}: {len(members)}종목")
+        return members
+    except Exception as e:
+        print(f"[경고] {label} 목록 로드 실패: {e}")
+
+    previous = saved.get(label, {})
+    members = previous.get("members", {})
+    if len(members) < minimum:
+        raise RuntimeError(f"{label} 목록과 저장된 목록이 모두 없어 데이터 갱신을 중단합니다")
+    print(f"[대체] {label}: {previous.get('as_of')} 목록 {len(members)}종목 사용")
+    return members
+
+
 def get_universe(cache):
-    """위키피디아에서 S&P 500 + 나스닥 100 구성종목을 가져오고,
+    """S&P 500(위키백과)과 나스닥 100(iShares ETF 보유종목)을 가져오고,
     옵션에 따라 IWM 보유 종목으로 러셀2000 상위권을 합친다.
-    실패하면 sector_map.json 캐시에 있는 티커로 폴백."""
+    두 지수는 실패하면 index_members.json의 마지막 정상 목록을 쓴다."""
     tickers = {}  # ticker -> name
     universes = {}  # ticker -> set of index/universe labels
-    try:
-        sp = read_wiki_tables(WIKI_SP500)[0]
-        for _, r in sp.iterrows():
-            t = str(r["Symbol"]).strip().replace(".", "-")
-            tickers[t] = str(r["Security"]).strip()
-            universes.setdefault(t, set()).add("S&P 500")
-        print(f"S&P 500: {len(tickers)}종목")
-    except Exception as e:
-        print(f"[경고] S&P 500 목록 로드 실패: {e}")
-
-    try:
-        found = False
-        try:
-            resp = requests.get(NASDAQ_100_API, headers=UA, timeout=30)
-            resp.raise_for_status()
-            rows = resp.json().get("data", {}).get("data", {}).get("rows", [])
-            for row in rows:
-                t = str(row.get("symbol", "")).strip().replace(".", "-")
-                if not t:
-                    continue
-                name = str(row.get("companyName", "")).strip() or tickers.get(t, t)
-                tickers.setdefault(t, name)
-                universes.setdefault(t, set()).add("Nasdaq 100")
-            found = len(rows) >= 90
-        except Exception as api_error:
-            print(f"[경고] 나스닥 공식 API 로드 실패, 대체 경로 사용: {api_error}")
-
-        for tbl in ([] if found else read_wiki_tables(WIKI_NDX)):
-            cols = [str(c).lower() for c in tbl.columns]
-            if any("ticker" in c or "symbol" in c for c in cols):
-                tcol = tbl.columns[[i for i, c in enumerate(cols) if "ticker" in c or "symbol" in c][0]]
-                ncol = None
-                for i, c in enumerate(cols):
-                    if "company" in c or "security" in c:
-                        ncol = tbl.columns[i]
-                        break
-                for _, r in tbl.iterrows():
-                    t = str(r[tcol]).strip().replace(".", "-")
-                    if not t or t.lower() == "nan":
-                        continue
-                    name = str(r[ncol]).strip() if ncol is not None else tickers.get(t, t)
-                    tickers.setdefault(t, name)
-                    universes.setdefault(t, set()).add("Nasdaq 100")
-                found = True
-                break
-        if not found:
-            tables = read_wiki_api_tables("Nasdaq-100")
-            for tbl in tables:
-                cols = [str(c).lower() for c in tbl.columns]
-                ticker_indexes = [
-                    i for i, c in enumerate(cols) if "ticker" in c or "symbol" in c
-                ]
-                if not ticker_indexes:
-                    continue
-                tcol = tbl.columns[ticker_indexes[0]]
-                ncol = None
-                for i, c in enumerate(cols):
-                    if "company" in c or "security" in c:
-                        ncol = tbl.columns[i]
-                        break
-                rows_added = 0
-                for _, r in tbl.iterrows():
-                    t = str(r[tcol]).strip().replace(".", "-")
-                    if not t or t.lower() == "nan":
-                        continue
-                    name = str(r[ncol]).strip() if ncol is not None else tickers.get(t, t)
-                    tickers.setdefault(t, name)
-                    universes.setdefault(t, set()).add("Nasdaq 100")
-                    rows_added += 1
-                if rows_added >= 90:
-                    found = True
-                    break
-        if found:
-            print(f"나스닥 100 병합 후: {len(tickers)}종목")
-        else:
-            print("[경고] 나스닥 100 구성종목 표를 찾지 못했습니다")
-    except Exception as e:
-        print(f"[경고] 나스닥 100 목록 로드 실패: {e}")
+    saved = load_json(INDEX_MEMBERS_PATH, {})
+    for label, fetch, minimum in (
+        ("S&P 500", read_sp500_members, 450),
+        ("Nasdaq 100", read_nasdaq100_members, 90),
+    ):
+        for t, name in load_index_members(label, fetch, minimum, saved).items():
+            tickers.setdefault(t, name)
+            universes.setdefault(t, set()).add(label)
+    with open(INDEX_MEMBERS_PATH, "w", encoding="utf-8") as f:
+        json.dump(saved, f, ensure_ascii=False, indent=1)
 
     try:
         found = False
