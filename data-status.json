@@ -1,35 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T06:06:40.635Z",
+  "generatedAt": "2026-12-24T08:01:59.968Z",
   "status": "ok",
-  "freshness": "delayed",
-  "delayedSources": [
-    "market",
-    "replayManifest"
-  ],
+  "freshness": "unknown",
+  "delayedSources": [],
   "unknownFreshnessSources": [
     "history",
     "stockDirectory"
   ],
-  "marketDate": "2026-12-16",
+  "marketDate": "2026-12-23",
   "lastGood": {
-    "marketDate": "2026-12-16",
-    "marketSha256": "c6a293e1e05e349f185eebe9bb26a9b287666bbcc5815ec1ac7b7583a183f4fa",
-    "replayLastDate": "2026-12-16"
+    "marketDate": "2026-12-23",
+    "marketSha256": "1e2c93ee76cba6b35f23ff6f36d440af9c65cca75675dcb4abf6eb8eb73e5c86",
+    "replayLastDate": "2026-12-23"
   },
   "sources": {
     "market": {
       "path": "data.json",
-      "updatedAt": "2026-12-17 13:36 UTC",
-      "freshness": "delayed",
-      "sha256": "c6a293e1e05e349f185eebe9bb26a9b287666bbcc5815ec1ac7b7583a183f4fa",
-      "tradingDaysBehind": 5
+      "updatedAt": "2026-12-24 07:51 UTC",
+      "freshness": "normal",
+      "sha256": "1e2c93ee76cba6b35f23ff6f36d440af9c65cca75675dcb4abf6eb8eb73e5c86",
+      "tradingDaysBehind": 0
     },
     "history": {
       "path": "history.json",
       "updatedAt": null,
       "freshness": "unknown",
-      "sha256": "c449a78bfa050aee307d0aa22c78c8932bef51a2a9f43eff19115fd71c0b1ae0"
+      "sha256": "3b4010b9cb34c4202c5e5e69bebfdd7234d95f248078713cee46adca9aefdd85"
     },
     "insider": {
       "path": "insider/data/insider.json",
@@ -63,9 +60,9 @@
     },
     "weekly": {
       "path": "weekly_summary.json",
-      "updatedAt": "2026-12-17T13:37:16+00:00",
+      "updatedAt": "2026-12-24T07:51:58+00:00",
       "freshness": "normal",
-      "sha256": "2e1ace0241a3e40d611d77ed51b50728a67d44ed20be2bee2d60c45ba1e8b050"
+      "sha256": "ec146b24dde649b527564c89ae0bc3f987ca7b6eeb51055d33c459b2e9e4f0f9"
     },
     "stockDirectory": {
       "path": "stock_directory.json",
@@ -75,16 +72,16 @@
     },
     "replayManifest": {
       "path": "replay_data/manifest.json",
-      "updatedAt": "2026-12-17T13:36:56+00:00",
-      "freshness": "delayed",
-      "sha256": "7c24409538e9136a3cba5a8065a8c0a1fcee5477d8fb25e9f33ec7f6cfc1873b",
-      "tradingDaysBehind": 5
+      "updatedAt": "2026-12-24T07:51:33+00:00",
+      "freshness": "normal",
+      "sha256": "00058479e40cd33ac4704da6b67e2a412180f01ca624a2d07acb09012b4abb02",
+      "tradingDaysBehind": 0
     }
   },
   "checks": {
     "sourceCount": 10,
-    "stockCount": 3001,
-    "historyLastDate": "2026-12-16",
-    "replaySnapshotCount": 191
+    "stockCount": 2992,
+    "historyLastDate": "2026-12-23",
+    "replaySnapshotCount": 192
   }
 }
