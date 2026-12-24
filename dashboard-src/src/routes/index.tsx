@@ -21,7 +21,8 @@ import {
   hasUsableSourceData,
   useDataSources,
 } from "@/lib/data-runtime";
-import { LIVE_COMPANIES_BY_ID, LIVE_MARKET_DATA, SECTORS, type Sector } from "@/lib/mock-data";
+import { LIVE_COMPANIES_BY_ID, LIVE_MARKET_DATA, LIVE_STOCKS, SECTORS, type Sector } from "@/lib/mock-data";
+import { totalStockVolume } from "@/lib/volume-analysis";
 import { useWatchlist } from "@/lib/user-library";
 import { useGroupFavorites } from "@/lib/group-favorites";
 
@@ -206,7 +207,7 @@ function MarketFlowPage() {
         className="mb-4"
       />
       <div className="space-y-5">
-        <RotationSummary rows={rows} categoryLabel={CATEGORY_LABELS[category]} periodLabel={PERIOD_LABELS[period]} />
+        <RotationSummary rows={rows} marketVolume={totalStockVolume(LIVE_STOCKS)} categoryLabel={CATEGORY_LABELS[category]} periodLabel={PERIOD_LABELS[period]} />
         <FocusStocks />
         <nav aria-label="이어서 보기" className="flex flex-wrap items-center gap-x-5 gap-y-1 text-sm font-semibold text-brand">
           <Link to="/today" className="inline-flex min-h-11 items-center hover:underline sm:min-h-8">일간·주간 브리핑</Link>

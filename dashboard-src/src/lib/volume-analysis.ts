@@ -14,6 +14,13 @@ const average = (values: number[]) =>
 const clamp = (value: number, min: number, max: number) =>
   Math.min(max, Math.max(min, value));
 
+/**
+ * 시장 전체 거래대금. 종목마다 한 번만 더합니다.
+ * 지수처럼 한 종목이 여러 그룹에 속하는 분류는 그룹 합계를 더하면 중복됩니다.
+ */
+export const totalStockVolume = (stocks: { volume: number }[]) =>
+  stocks.reduce((sum, stock) => sum + (Number(stock.volume) || 0), 0);
+
 export function buildVolumeTrend(points: VolumePoint[]): VolumeTrendPoint[] {
   return points.map((point, index) => {
     const values5 = points

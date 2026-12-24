@@ -59,6 +59,7 @@ import {
   buildVolumeTrend,
   calculateVolumeMomentum,
   isLatestVolumeBreakout20,
+  totalStockVolume,
   volumeMomentumLabel,
 } from "@/lib/volume-analysis";
 
@@ -783,7 +784,7 @@ function StockDetail({
                 <Detail label="세부 산업" value={stock.industry || "미분류"} />
                 <Detail
                   label="시장 점유율"
-                  value={`${((stock.volume / LIVE_STOCKS.reduce((sum, row) => sum + row.volume, 0)) * 100).toFixed(2)}%`}
+                  value={`${((stock.volume / totalStockVolume(LIVE_STOCKS)) * 100).toFixed(2)}%`}
                 />
                 <Detail
                   label="20일 거래 강도"

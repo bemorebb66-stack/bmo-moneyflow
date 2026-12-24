@@ -12,6 +12,7 @@ import {
   LIVE_STOCKS,
   type MarketCategory,
 } from "./mock-data";
+import { totalStockVolume } from "./volume-analysis";
 
 
 describe("normalizeInsiderPayload", () => {
@@ -135,6 +136,29 @@ describe("current market projection", () => {
 
     expect(rows).toHaveLength(1);
     expect(rows[0]).toMatchObject({ t: "BE", dv: 300 });
+  });
+
+  it("counts a stock once in the market total even when it is in several indices", async () => {
+    await hydrateLiveData({
+      "/data.json": {
+        updated: "2026-08-08 07:30 UTC",
+        market_date: "2026-08-07",
+        indices: [],
+        stocks: [
+          marketStock("BIG", 300e6, {
+            uni: ["Nasdaq 100", "S&P 500", "Russell 1000"],
+          }),
+          marketStock("SMALL", 200e6, { uni: ["Russell 2000"] }),
+        ],
+      },
+      "/history.json": { dates: [], stocks: {} },
+    });
+
+    const sumGroups = (category: MarketCategory) =>
+      LIVE_MARKET_DATA[category]["1d"].reduce((sum, row) => sum + row.volume, 0);
+    expect(sumGroups("universe")).toBeCloseTo(1100);
+    expect(sumGroups("sector")).toBeCloseTo(500);
+    expect(totalStockVolume(LIVE_STOCKS)).toBeCloseTo(500);
   });
 
   it("does not accumulate current companies when market and history hydrate repeatedly", async () => {

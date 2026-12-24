@@ -20,10 +20,13 @@ import { ShareMenu } from "./share-menu";
 
 export function RotationSummary({
   rows,
+  marketVolume,
   categoryLabel,
   periodLabel,
 }: {
   rows: Sector[];
+  /** 분류와 관계없는 시장 전체 거래대금 (백만 달러) */
+  marketVolume: number;
   categoryLabel: string;
   periodLabel: string;
 }) {
@@ -36,7 +39,6 @@ export function RotationSummary({
     .filter((row) => row.shareDelta < -SHARE_EPSILON)
     .sort((a, b) => a.shareDelta - b.shareDelta)
     .slice(0, 3);
-  const totalVol = rows.reduce((s, x) => s + x.volume, 0);
   const advancers = rows.filter((s) => s.priceChange > 0).length;
   const topNames = inflows
     .slice(0, 2)
@@ -115,7 +117,7 @@ export function RotationSummary({
           <div className="mt-4 grid grid-cols-2 gap-3 border-t border-border/70 pt-4 text-sm">
             <Metric
               label="전체 거래대금"
-              value={fmtMoney(totalVol)}
+              value={marketVolume > 0 ? fmtMoney(marketVolume) : "—"}
               tone="brand"
             />
             <Metric
