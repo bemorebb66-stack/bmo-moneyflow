@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T08:01:59.968Z",
+  "generatedAt": "2026-12-24T08:40:42.013Z",
   "status": "ok",
   "freshness": "unknown",
   "delayedSources": [],
@@ -60,9 +60,9 @@
     },
     "weekly": {
       "path": "weekly_summary.json",
-      "updatedAt": "2026-12-24T07:51:58+00:00",
+      "updatedAt": "2026-12-24T17:40:37+09:00",
       "freshness": "normal",
-      "sha256": "ec146b24dde649b527564c89ae0bc3f987ca7b6eeb51055d33c459b2e9e4f0f9"
+      "sha256": "d298afd8f45cae3cc441a31ff845c46452f3bc680ef166a2413c1d62993ab78c"
     },
     "stockDirectory": {
       "path": "stock_directory.json",
@@ -74,7 +74,7 @@
       "path": "replay_data/manifest.json",
       "updatedAt": "2026-12-24T07:51:33+00:00",
       "freshness": "normal",
-      "sha256": "00058479e40cd33ac4704da6b67e2a412180f01ca624a2d07acb09012b4abb02",
+      "sha256": "796d3e821d182d1ad607747d5a3e21987c0220d0b43b2caa58806519fe089e66",
       "tradingDaysBehind": 0
     }
   },
@@ -82,6 +82,6 @@
     "sourceCount": 10,
     "stockCount": 2992,
     "historyLastDate": "2026-12-23",
-    "replaySnapshotCount": 192
+    "replaySnapshotCount": 201
   }
 }
