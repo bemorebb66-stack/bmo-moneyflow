@@ -14,15 +14,15 @@
     "daysPerMonthCap": 999,
     "rowsPerIndexDayCap": 1000,
     "note": "공개시장 매수(P)/매도(S)만 집계, $10k 미만 제외",
-    "validatedAt": "2026-12-25T11:50:57.481474+00:00",
+    "validatedAt": "2026-12-26T10:54:23.659876+00:00",
     "validationVersion": 1,
     "validationStatus": "passed",
-    "acceptedCount": 18332,
-    "pendingCount": 1181,
-    "uniqueAccessionCount": 14897,
-    "marketCoverage": 0.982643,
+    "acceptedCount": 18319,
+    "pendingCount": 1210,
+    "uniqueAccessionCount": 14898,
+    "marketCoverage": 0.982124,
     "validationRule": "Form 4/A transaction replacement, accession dedupe, exact amount cross-check, transaction-date market range",
-    "dataSha256": "d37dae1740a99d01358f6b8e89786bbe8a899eca7ab32d1f2778c965a28be745"
+    "dataSha256": "ce8c0cfe3dc603a6f097040f38f90d600f14c8b8f82c82902e2eeb4d64c79b2c"
   },
   "trades": [
     {
@@ -310202,6 +310202,34 @@
       "clusterCount": 3
     },
     {
+      "ticker": "AIP",
+      "company": "Arteris, Inc.",
+      "filer": "Alpern Paul L",
+      "role": "VP and General Counsel",
+      "txType": "매도",
+      "shares": 6500,
+      "price": 23.84,
+      "value": 154933.35,
+      "ownBefore": 77233,
+      "filedDate": "2026-10-05",
+      "txDate": "2026-10-01",
+      "ownAfter": 70733,
+      "ownChangePct": -8.4,
+      "id": "f4-0001888542-26-000012-9c2cc20ec5",
+      "accession": "0001888542-26-000012",
+      "sourceAccessions": [
+        "0001888542-26-000012"
+      ],
+      "transactionIds": [
+        "0001888542-26-000012:nonDerivative:2"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1888542/000188854226000012/primarydocument.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "verified",
+      "transactionCount": 1,
+      "clusterCount": 4
+    },
+    {
       "ticker": "ILPT",
       "company": "Industrial Logistics Properties Trust",
       "filer": "PORTNOY ADAM D.",
@@ -363133,6 +363161,37 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 6
+    },
+    {
+      "ticker": "AIP",
+      "company": "Arteris, Inc.",
+      "filer": "Alpern Paul L",
+      "role": "VP and General Counsel",
+      "txType": "매도",
+      "shares": 3648,
+      "price": 24.64,
+      "value": 89898.03,
+      "ownBefore": 70733,
+      "filedDate": "2026-10-05",
+      "txDate": "2026-10-02",
+      "ownAfter": 67085,
+      "ownChangePct": -5.2,
+      "id": "f4-0001888542-26-000012-32f45b385e",
+      "accession": "0001888542-26-000012",
+      "sourceAccessions": [
+        "0001888542-26-000012"
+      ],
+      "transactionIds": [
+        "0001888542-26-000012:nonDerivative:3",
+        "0001888542-26-000012:nonDerivative:4",
+        "0001888542-26-000012:nonDerivative:5",
+        "0001888542-26-000012:nonDerivative:6"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1888542/000188854226000012/primarydocument.xml",
+      "qualityStatus": "accepted",
+      "marketValidationStatus": "verified",
+      "transactionCount": 4,
+      "clusterCount": 4
     },
     {
       "ticker": "BJRI",
@@ -522791,36 +522850,6 @@
       "clusterCount": 1
     },
     {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 3000000,
-      "price": 0,
-      "value": 2100,
-      "ownBefore": 92000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-09-09",
-      "ownAfter": 95000000,
-      "ownChangePct": 3.3,
-      "id": "f4-0002160363-26-000003-5e904b568d",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:17",
-        "0002160363-26-000003:nonDerivative:18",
-        "0002160363-26-000003:nonDerivative:19"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 3,
-      "clusterCount": 1
-    },
-    {
       "ticker": "JCTC",
       "company": "JEWETT CAMERON TRADING CO LTD",
       "filer": "AJB Investment Fund II, LP",
@@ -524530,67 +524559,6 @@
       "clusterCount": 1
     },
     {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 2000000,
-      "price": 0,
-      "value": 1400,
-      "ownBefore": 98000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-09-15",
-      "ownAfter": 100000000,
-      "ownChangePct": 2.0,
-      "id": "f4-0002160363-26-000003-89f6be5a69",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:25",
-        "0002160363-26-000003:nonDerivative:26"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 2,
-      "clusterCount": 1
-    },
-    {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 2000000,
-      "price": 0,
-      "value": 1398,
-      "ownBefore": 90000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-09-08",
-      "ownAfter": 92000000,
-      "ownChangePct": 2.2,
-      "id": "f4-0002160363-26-000003-580d352332",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:12",
-        "0002160363-26-000003:nonDerivative:13",
-        "0002160363-26-000003:nonDerivative:14",
-        "0002160363-26-000003:nonDerivative:15",
-        "0002160363-26-000003:nonDerivative:16"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 5,
-      "clusterCount": 1
-    },
-    {
       "ticker": "AMT",
       "company": "AMERICAN TOWER CORP /MA/",
       "filer": "Clarke Teresa Hillary",
@@ -525968,35 +525936,6 @@
       "clusterCount": 1
     },
     {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 1028001,
-      "price": 0,
-      "value": 719.6,
-      "ownBefore": 96971999,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-09-14",
-      "ownAfter": 98000000,
-      "ownChangePct": 1.1,
-      "id": "f4-0002160363-26-000003-b6e403909e",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:23",
-        "0002160363-26-000003:nonDerivative:24"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 2,
-      "clusterCount": 1
-    },
-    {
       "ticker": "RDCM",
       "company": "RADCOM LTD",
       "filer": "Totah Sami",
@@ -526023,120 +525962,6 @@
       "marketValidationStatus": "verified",
       "transactionCount": 1,
       "clusterCount": 2
-    },
-    {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 1000000,
-      "price": 0,
-      "value": 700,
-      "ownBefore": 89000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-08-28",
-      "ownAfter": 90000000,
-      "ownChangePct": 1.1,
-      "id": "f4-0002160363-26-000003-a917c5581a",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:10",
-        "0002160363-26-000003:nonDerivative:11"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 2,
-      "clusterCount": 1
-    },
-    {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 1000000,
-      "price": 0,
-      "value": 700,
-      "ownBefore": 95000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-09-10",
-      "ownAfter": 96000000,
-      "ownChangePct": 1.1,
-      "id": "f4-0002160363-26-000003-f2aab5e3f2",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:20",
-        "0002160363-26-000003:nonDerivative:21"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 2,
-      "clusterCount": 1
-    },
-    {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 1000000,
-      "price": 0,
-      "value": 700,
-      "ownBefore": 100000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-09-18",
-      "ownAfter": 101000000,
-      "ownChangePct": 1.0,
-      "id": "f4-0002160363-26-000003-76151ac067",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:27"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 1,
-      "clusterCount": 1
-    },
-    {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 971999,
-      "price": 0,
-      "value": 680.4,
-      "ownBefore": 96000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-09-11",
-      "ownAfter": 96971999,
-      "ownChangePct": 1.0,
-      "id": "f4-0002160363-26-000003-7df163984d",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:22"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 1,
-      "clusterCount": 1
     },
     {
       "ticker": "ELTK",
@@ -526335,35 +526160,6 @@
       "clusterCount": 3
     },
     {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 1000000,
-      "price": 0,
-      "value": 600,
-      "ownBefore": 101000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-10-05",
-      "ownAfter": 102000000,
-      "ownChangePct": 1.0,
-      "id": "f4-0002160363-26-000003-2f522606be",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:28",
-        "0002160363-26-000003:nonDerivative:29"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 2,
-      "clusterCount": 1
-    },
-    {
       "ticker": "ELTK",
       "company": "ELTEK LTD",
       "filer": "Nissan Yitzhak",
@@ -526476,37 +526272,6 @@
       "clusterCount": 1
     },
     {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 902500,
-      "price": 0,
-      "value": 541.5,
-      "ownBefore": 87097500,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-08-21",
-      "ownAfter": 88000000,
-      "ownChangePct": 1.0,
-      "id": "f4-0002160363-26-000003-f5ccc0fb4d",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:3",
-        "0002160363-26-000003:nonDerivative:4",
-        "0002160363-26-000003:nonDerivative:5",
-        "0002160363-26-000003:nonDerivative:6"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 4,
-      "clusterCount": 1
-    },
-    {
       "ticker": "ELTK",
       "company": "ELTEK LTD",
       "filer": "Nissan Yitzhak",
@@ -526585,62 +526350,6 @@
         "0001683168-26-007242:nonDerivative:2"
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1953988/000168316826007242/ownership.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 1,
-      "clusterCount": 1
-    },
-    {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 1000000,
-      "price": 0,
-      "value": 500,
-      "ownBefore": 85000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-08-18",
-      "ownAfter": 86000000,
-      "ownChangePct": 1.2,
-      "id": "f4-0002160363-26-000003-ec16aa67c3",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:0"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 1,
-      "clusterCount": 1
-    },
-    {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 1000000,
-      "price": 0,
-      "value": 500,
-      "ownBefore": 86000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-08-19",
-      "ownAfter": 87000000,
-      "ownChangePct": 1.2,
-      "id": "f4-0002160363-26-000003-3799f87ad1",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:1"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
@@ -527039,34 +526748,6 @@
       "clusterCount": 1
     },
     {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 550000,
-      "price": 0,
-      "value": 330,
-      "ownBefore": 88450000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-08-26",
-      "ownAfter": 89000000,
-      "ownChangePct": 0.6,
-      "id": "f4-0002160363-26-000003-1a69659095",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:9"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 1,
-      "clusterCount": 1
-    },
-    {
       "ticker": "CLIK",
       "company": "Click Holdings Ltd.",
       "filer": "Chan Chun Sing",
@@ -527204,35 +526885,6 @@
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
-      "clusterCount": 1
-    },
-    {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 450000,
-      "price": 0,
-      "value": 270,
-      "ownBefore": 88000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-08-25",
-      "ownAfter": 88450000,
-      "ownChangePct": 0.5,
-      "id": "f4-0002160363-26-000003-9e7da0ce55",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:7",
-        "0002160363-26-000003:nonDerivative:8"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 2,
       "clusterCount": 1
     },
     {
@@ -527987,34 +527639,6 @@
         "0000921895-26-002881:nonDerivative:2"
       ],
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1541901/000092189526002881/form409900018_10282026.xml",
-      "qualityStatus": "accepted",
-      "marketValidationStatus": "verified",
-      "transactionCount": 1,
-      "clusterCount": 1
-    },
-    {
-      "ticker": "NMHI",
-      "company": "Nature's Miracle Holding Inc.",
-      "filer": "Adair Kathleen Theresa",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 97500,
-      "price": 0,
-      "value": 48.75,
-      "ownBefore": 87000000,
-      "filedDate": "2026-10-23",
-      "txDate": "2026-08-20",
-      "ownAfter": 87097500,
-      "ownChangePct": 0.1,
-      "id": "f4-0002160363-26-000003-1b82bf158e",
-      "accession": "0002160363-26-000003",
-      "sourceAccessions": [
-        "0002160363-26-000003"
-      ],
-      "transactionIds": [
-        "0002160363-26-000003:nonDerivative:2"
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
       "qualityStatus": "accepted",
       "marketValidationStatus": "verified",
       "transactionCount": 1,
@@ -545921,12 +545545,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "12.699999809265137",
+          "marketHigh": "13.199999809265137"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "INM",
@@ -545946,12 +545572,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "12.5",
+          "marketHigh": "13.100000381469727"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "INM",
@@ -545971,12 +545599,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "12.600000381469727",
+          "marketHigh": "13.100000381469727"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "YSG",
@@ -552423,12 +552053,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.199999809265137",
+          "marketHigh": "13.699999809265137"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "INM",
@@ -552448,12 +552080,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.300000190734863",
+          "marketHigh": "13.850000381469727"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "INM",
@@ -552473,12 +552107,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.300000190734863",
+          "marketHigh": "13.899999618530273"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "CRESY",
@@ -556247,12 +555883,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.199999809265137",
+          "marketHigh": "13.800000190734863"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "INM",
@@ -556272,12 +555910,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.300000190734863",
+          "marketHigh": "13.5"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "INM",
@@ -556297,12 +555937,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.199999809265137",
+          "marketHigh": "13.550000190734863"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "SWPR",
@@ -556800,12 +556442,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.300000190734863",
+          "marketHigh": "13.649999618530273"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "INM",
@@ -556825,12 +556469,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.100000381469727",
+          "marketHigh": "13.600000381469727"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "INM",
@@ -556850,12 +556496,14 @@
       "qualityStatus": "pending",
       "validationReasons": [
         {
-          "code": "MARKET_PRICE_UNVERIFIED",
-          "severity": "review"
+          "code": "MARKET_PRICE_EXTREME",
+          "severity": "critical",
+          "marketLow": "13.100000381469727",
+          "marketHigh": "13.399999618530273"
         }
       ],
-      "reasonCode": "MARKET_PRICE_UNVERIFIED",
-      "severity": "review"
+      "reasonCode": "MARKET_PRICE_EXTREME",
+      "severity": "critical"
     },
     {
       "ticker": "CELZ",
@@ -558458,6 +558106,756 @@
       "severity": "review"
     },
     {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1000000,
+      "price": 0.0005,
+      "txDate": "2026-08-18",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1000000,
+      "price": 0.0005,
+      "txDate": "2026-08-19",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 97500,
+      "price": 0.0005,
+      "txDate": "2026-08-20",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 402500,
+      "price": 0.0006,
+      "txDate": "2026-08-21",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 250000,
+      "price": 0.0006,
+      "txDate": "2026-08-21",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 245000,
+      "price": 0.0006,
+      "txDate": "2026-08-21",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 5000,
+      "price": 0.0006,
+      "txDate": "2026-08-21",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 447000,
+      "price": 0.0006,
+      "txDate": "2026-08-25",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 3000,
+      "price": 0.0006,
+      "txDate": "2026-08-25",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 550000,
+      "price": 0.0006,
+      "txDate": "2026-08-26",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 500000,
+      "price": 0.0007,
+      "txDate": "2026-08-28",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 500000,
+      "price": 0.0007,
+      "txDate": "2026-08-28",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 997500,
+      "price": 0.0007,
+      "txDate": "2026-09-08",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 975000,
+      "price": 0.0007,
+      "txDate": "2026-09-08",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 20000,
+      "price": 0.0006,
+      "txDate": "2026-09-08",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 5000,
+      "price": 0.0007,
+      "txDate": "2026-09-08",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 2500,
+      "price": 0.0007,
+      "txDate": "2026-09-08",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1000000,
+      "price": 0.0007,
+      "txDate": "2026-09-09",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1000000,
+      "price": 0.0007,
+      "txDate": "2026-09-09",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1000000,
+      "price": 0.0007,
+      "txDate": "2026-09-09",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 981500,
+      "price": 0.0007,
+      "txDate": "2026-09-10",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 18500,
+      "price": 0.0007,
+      "txDate": "2026-09-10",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 971999,
+      "price": 0.0007,
+      "txDate": "2026-09-11",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1000000,
+      "price": 0.0007,
+      "txDate": "2026-09-14",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 28001,
+      "price": 0.0007,
+      "txDate": "2026-09-14",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1000000,
+      "price": 0.0007,
+      "txDate": "2026-09-15",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1000000,
+      "price": 0.0007,
+      "txDate": "2026-09-15",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1000000,
+      "price": 0.0007,
+      "txDate": "2026-09-18",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 997500,
+      "price": 0.0006,
+      "txDate": "2026-10-05",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
+      "ticker": "NMHI",
+      "company": "Nature's Miracle Holding Inc.",
+      "filer": "Adair Kathleen Theresa",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 2500,
+      "price": 0.0006,
+      "txDate": "2026-10-05",
+      "filedDate": "2026-10-23",
+      "accession": "0002160363-26-000003",
+      "sourceAccessions": [
+        "0002160363-26-000003"
+      ],
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2160363/000216036326000003/primary_doc.xml",
+      "qualityStatus": "pending",
+      "validationReasons": [
+        {
+          "code": "MARKET_PRICE_UNVERIFIED",
+          "severity": "review"
+        }
+      ],
+      "reasonCode": "MARKET_PRICE_UNVERIFIED",
+      "severity": "review"
+    },
+    {
       "ticker": "FLD",
       "company": "Fold Holdings, Inc.",
       "filer": "Young Bracebridge H Jr",
@@ -559023,26 +559421,6 @@
       "reasonCode": "SOURCE_REFETCH_FAILED",
       "severity": "critical",
       "error": "404 Client Error: Not Found for url: https://www.sec.gov/Archives/edgar/data/1471055/000129281426004728/ownership.xml?output=1"
-    },
-    {
-      "ticker": "AIP",
-      "company": "Arteris, Inc.",
-      "filer": "Alpern Paul L",
-      "role": "VP and General Counsel",
-      "txType": "매도",
-      "shares": 20296,
-      "price": 24.13,
-      "txDate": "2026-10-02",
-      "filedDate": "2026-10-05",
-      "accession": "0001888542-26-000012",
-      "sourceAccessions": [
-        null
-      ],
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1888542/000188854226000012/primarydocument.xml",
-      "qualityStatus": "pending",
-      "reasonCode": "SOURCE_REFETCH_FAILED",
-      "severity": "critical",
-      "error": "502 Server Error: Bad Gateway for url: https://www.sec.gov/Archives/edgar/data/1888542/000188854226000012/primarydocument.xml?output=1"
     }
   ]
 }
