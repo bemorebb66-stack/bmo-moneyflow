@@ -1,11 +1,11 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-25T19:10:39.885173+00:00",
+    "generatedAt": "2026-12-26T03:31:59.594855+00:00",
     "status": "ok",
-    "from": "2026-11-10",
-    "to": "2027-06-23",
-    "count": 9562,
+    "from": "2026-11-11",
+    "to": "2027-06-24",
+    "count": 9564,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
@@ -13,7 +13,7 @@
       ],
       "trackedUniverseCount": 604,
       "supplementalTickerCount": 151,
-      "supplementalEventCount": 853,
+      "supplementalEventCount": 865,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -11634,6 +11634,17 @@
       "periodEnd": "2025-09-30",
       "revenueActual": 18609000000.0,
       "netIncomeActual": 1619000000.0
+    },
+    {
+      "ticker": "LNG",
+      "company": "셰니어 에너지",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 1049000000.0,
+      "status": "awaiting-results",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "LNT",
@@ -36306,10 +36317,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 6628000000.0
     },
     {
       "ticker": "GWW",
@@ -122422,6 +122433,18 @@
       "year": 2027,
       "epsEstimate": 0.7093,
       "revenueEstimate": 721703438.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "APOG",
+      "company": "아포지 엔터프라이즈 INC",
+      "date": "2027-06-24",
+      "quarter": 1,
+      "year": 2028,
+      "epsEstimate": 0.714,
+      "revenueEstimate": 368526000.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
