@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-31T04:03:27.409502+00:00",
+    "generatedAt": "2026-12-31T04:13:27.360959+00:00",
     "status": "ok",
     "from": "2026-11-16",
     "to": "2027-06-29",
@@ -13,7 +13,7 @@
       ],
       "trackedUniverseCount": 604,
       "supplementalTickerCount": 146,
-      "supplementalEventCount": 831,
+      "supplementalEventCount": 829,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -33954,14 +33954,14 @@
       "ticker": "BEN",
       "company": "프랭클린 리소시스",
       "date": "2026-06-30",
-      "dateKind": "provider-period",
+      "dateKind": "period-end",
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
+      "source": "Yahoo Finance quarterly fundamentals",
       "epsActual": 0.72,
       "epsEstimate": 0.6781,
-      "quarter": 3,
-      "year": 2026
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 171500000.0
     },
     {
       "ticker": "BF-B",
@@ -36306,10 +36306,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 6628000000.0
     },
     {
       "ticker": "GWW",
