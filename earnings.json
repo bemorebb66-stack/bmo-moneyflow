@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2026-12-31T20:22:53.218040+00:00",
+    "generatedAt": "2027-01-01T04:12:17.194463+00:00",
     "status": "ok",
-    "from": "2026-11-16",
-    "to": "2027-06-29",
-    "count": 9596,
+    "from": "2026-11-17",
+    "to": "2027-06-30",
+    "count": 9604,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
       "trackedUniverseCount": 604,
-      "supplementalTickerCount": 146,
-      "supplementalEventCount": 831,
+      "supplementalTickerCount": 151,
+      "supplementalEventCount": 856,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -11634,6 +11634,17 @@
       "periodEnd": "2025-09-30",
       "revenueActual": 18609000000.0,
       "netIncomeActual": 1619000000.0
+    },
+    {
+      "ticker": "LNG",
+      "company": "셰니어 에너지",
+      "date": "2025-09-30",
+      "periodEnd": "2025-09-30",
+      "dateKind": "period-end",
+      "netIncomeActual": 1049000000.0,
+      "status": "awaiting-results",
+      "trackingTier": "core-index",
+      "source": "Yahoo Finance quarterly fundamentals"
     },
     {
       "ticker": "LNT",
@@ -34632,10 +34643,10 @@
       "epsEstimate": 7.305,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 932000000.0
     },
     {
       "ticker": "CMS",
@@ -36306,10 +36317,10 @@
       "epsEstimate": 14.9103,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 6628000000.0
     },
     {
       "ticker": "GWW",
@@ -56224,6 +56235,58 @@
       "source": "Finnhub Company Earnings"
     },
     {
+      "ticker": "CASY",
+      "company": "케이시스 제너럴 스토어스",
+      "date": "2026-12-31",
+      "quarter": 2,
+      "year": 2027,
+      "dateKind": "provider-period",
+      "epsActual": 5.95,
+      "epsEstimate": 5.9175,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Finnhub Company Earnings"
+    },
+    {
+      "ticker": "CCL",
+      "company": "카니발",
+      "date": "2026-12-31",
+      "quarter": 4,
+      "year": 2026,
+      "dateKind": "provider-period",
+      "epsActual": 0.24,
+      "epsEstimate": 0.2245,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Finnhub Company Earnings"
+    },
+    {
+      "ticker": "CIEN",
+      "company": "시에나",
+      "date": "2026-12-31",
+      "quarter": 4,
+      "year": 2026,
+      "dateKind": "provider-period",
+      "epsActual": 1.89,
+      "epsEstimate": 2.1299,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Finnhub Company Earnings"
+    },
+    {
+      "ticker": "COO",
+      "company": "쿠퍼 컴퍼니스",
+      "date": "2026-12-31",
+      "quarter": 4,
+      "year": 2026,
+      "dateKind": "provider-period",
+      "epsActual": 1.08,
+      "epsEstimate": 1.0797,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Finnhub Company Earnings"
+    },
+    {
       "ticker": "COST",
       "company": "코스트코 홀세일",
       "date": "2026-12-31",
@@ -56232,6 +56295,19 @@
       "dateKind": "provider-period",
       "epsActual": 4.93,
       "epsEstimate": 5.0521,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Finnhub Company Earnings"
+    },
+    {
+      "ticker": "CPRT",
+      "company": "코파트",
+      "date": "2026-12-31",
+      "quarter": 1,
+      "year": 2027,
+      "dateKind": "provider-period",
+      "epsActual": 0.37,
+      "epsEstimate": 0.4046,
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Finnhub Company Earnings"
@@ -56271,6 +56347,19 @@
       "dateKind": "provider-period",
       "epsActual": 1.4,
       "epsEstimate": 1.3524,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Finnhub Company Earnings"
+    },
+    {
+      "ticker": "CTAS",
+      "company": "신타스",
+      "date": "2026-12-31",
+      "quarter": 2,
+      "year": 2027,
+      "dateKind": "provider-period",
+      "epsActual": 1.41,
+      "epsEstimate": 1.3942,
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Finnhub Company Earnings"
@@ -118562,7 +118651,7 @@
       "epsEstimate": 1.7685,
       "revenueEstimate": 620694602.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118726,7 +118815,7 @@
       "epsEstimate": 1.02,
       "revenueEstimate": 38046000.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -118841,7 +118930,7 @@
       "epsEstimate": -0.1311,
       "revenueEstimate": 4143750.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -119940,7 +120029,7 @@
       "epsEstimate": -0.1132,
       "revenueEstimate": 243554784.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120570,7 +120659,7 @@
       "epsEstimate": 0.1933,
       "revenueEstimate": 254404830.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -120932,7 +121021,7 @@
       "epsEstimate": 1.4364,
       "revenueEstimate": 388034707.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121537,7 +121626,7 @@
       "epsEstimate": 3.3759,
       "revenueEstimate": 368919165.0,
       "status": "scheduled",
-      "trackingTier": "popular-small-cap",
+      "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -121705,7 +121794,7 @@
       "epsEstimate": 0.4318,
       "revenueEstimate": 314040058.0,
       "status": "scheduled",
-      "trackingTier": "calendar",
+      "trackingTier": "popular-small-cap",
       "source": "Finnhub Earnings Calendar"
     },
     {
@@ -122859,6 +122948,18 @@
       "year": 2027,
       "epsEstimate": 2.1786,
       "revenueEstimate": 664149063.0,
+      "status": "scheduled",
+      "trackingTier": "calendar",
+      "source": "Finnhub Earnings Calendar"
+    },
+    {
+      "ticker": "LNN",
+      "company": "린지 주식회사",
+      "date": "2027-06-30",
+      "quarter": 3,
+      "year": 2027,
+      "epsEstimate": 1.4948,
+      "revenueEstimate": 151615897.0,
       "status": "scheduled",
       "trackingTier": "calendar",
       "source": "Finnhub Earnings Calendar"
