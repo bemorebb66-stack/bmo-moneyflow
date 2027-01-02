@@ -1,19 +1,19 @@
 {
   "meta": {
     "source": "Finnhub Earnings Calendar + official company IR pages",
-    "generatedAt": "2027-01-01T20:40:27.420453+00:00",
+    "generatedAt": "2027-01-02T03:53:15.905563+00:00",
     "status": "ok",
-    "from": "2026-11-17",
-    "to": "2027-06-30",
-    "count": 9604,
+    "from": "2026-11-18",
+    "to": "2027-07-01",
+    "count": 9608,
     "coverage": {
       "coreIndices": [
         "Nasdaq 100",
         "S&P 500"
       ],
       "trackedUniverseCount": 604,
-      "supplementalTickerCount": 151,
-      "supplementalEventCount": 856,
+      "supplementalTickerCount": 155,
+      "supplementalEventCount": 860,
       "reportedHistoryQuarters": 8,
       "reportedHistoryLookbackDays": 550,
       "themes": [
@@ -35067,10 +35067,10 @@
       "epsEstimate": 0.6887,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 340000000.0
     },
     {
       "ticker": "DAL",
@@ -35108,10 +35108,10 @@
       "epsEstimate": 1.8127,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 143000000.0
     },
     {
       "ticker": "DDOG",
@@ -35352,10 +35352,10 @@
       "epsEstimate": 1.318,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 1092000000.0
     },
     {
       "ticker": "DVA",
@@ -35365,10 +35365,10 @@
       "epsEstimate": 3.9212,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 265397000.0
     },
     {
       "ticker": "DVN",
@@ -35476,10 +35476,10 @@
       "epsEstimate": 14.8252,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 559000000.0
     },
     {
       "ticker": "EIX",
@@ -35545,10 +35545,10 @@
       "epsEstimate": 1.6931,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 3,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 718000000.0
     },
     {
       "ticker": "EOG",
@@ -35558,10 +35558,10 @@
       "epsEstimate": 5.0287,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 2724000000.0
     },
     {
       "ticker": "EQIX",
@@ -35640,10 +35640,10 @@
       "epsEstimate": 3.1015,
       "status": "reported",
       "trackingTier": "core-index",
-      "source": "Finnhub Company Earnings",
-      "dateKind": "provider-period",
-      "quarter": 2,
-      "year": 2026
+      "source": "Yahoo Finance quarterly fundamentals",
+      "dateKind": "period-end",
+      "periodEnd": "2026-06-30",
+      "netIncomeActual": 821000000.0
     },
     {
       "ticker": "ETR",
@@ -56365,6 +56365,19 @@
       "source": "Finnhub Company Earnings"
     },
     {
+      "ticker": "DE",
+      "company": "디어",
+      "date": "2026-12-31",
+      "quarter": 4,
+      "year": 2026,
+      "dateKind": "provider-period",
+      "epsActual": 3.89,
+      "epsEstimate": 4.1688,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Finnhub Company Earnings"
+    },
+    {
       "ticker": "DELL",
       "company": "델테크놀로지",
       "date": "2026-12-31",
@@ -56373,6 +56386,45 @@
       "dateKind": "provider-period",
       "epsActual": 9.45,
       "epsEstimate": 6.7212,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Finnhub Company Earnings"
+    },
+    {
+      "ticker": "DG",
+      "company": "달러 제너럴",
+      "date": "2026-12-31",
+      "quarter": 3,
+      "year": 2027,
+      "dateKind": "provider-period",
+      "epsActual": 1.49,
+      "epsEstimate": 1.4577,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Finnhub Company Earnings"
+    },
+    {
+      "ticker": "DLTR",
+      "company": "달러 트리",
+      "date": "2026-12-31",
+      "quarter": 3,
+      "year": 2027,
+      "dateKind": "provider-period",
+      "epsActual": 1.16,
+      "epsEstimate": 0.9247,
+      "status": "reported",
+      "trackingTier": "core-index",
+      "source": "Finnhub Company Earnings"
+    },
+    {
+      "ticker": "DRI",
+      "company": "다든 레스토랑",
+      "date": "2026-12-31",
+      "quarter": 2,
+      "year": 2027,
+      "dateKind": "provider-period",
+      "epsActual": 2.21,
+      "epsEstimate": 2.2845,
       "status": "reported",
       "trackingTier": "core-index",
       "source": "Finnhub Company Earnings"
